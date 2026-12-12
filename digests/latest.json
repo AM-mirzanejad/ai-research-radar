@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "total": 49,
   "hf_count": 25,
   "code_count": 2,
@@ -20,7 +20,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-10",
-      "upvotes": 116,
+      "upvotes": 128,
       "keywords": [
         "3D generative models",
         "meshes",
@@ -54,7 +54,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-10",
-      "upvotes": 83,
+      "upvotes": 86,
       "keywords": [
         "large foundation models",
         "latent knowledge",
@@ -86,7 +86,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-10",
-      "upvotes": 35,
+      "upvotes": 36,
       "keywords": [
         "vision-language-action models",
         "VLA models",
@@ -118,7 +118,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-09",
-      "upvotes": 32,
+      "upvotes": 33,
       "keywords": [],
       "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores underm...",
       "abs_url": "https://arxiv.org/abs/2612.15230",
@@ -146,7 +146,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-10",
-      "upvotes": 28,
+      "upvotes": 29,
       "keywords": [
         "3D generative model",
         "Cascaded Semantic Conditioning",
@@ -162,6 +162,76 @@
       "bibtex": "@article{kim2026_2612_16851,\n  title={Planopolis: From a Single Layout to a Realistic 3D Urban World},\n  author={Sangoh Kim and Jinhyeok Choi and Soojong Jeon and Youngjin Shin and Yoonchan Kim},\n  journal={arXiv preprint arXiv:2612.16851},\n  year={2026},\n  url={https://arxiv.org/abs/2612.16851}\n}",
       "matched_topics": [
         "Diffusion"
+      ]
+    },
+    {
+      "id": "2611.38678",
+      "source": "Hugging Face Daily",
+      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "authors": [
+        "Jingyang Ou",
+        "Ziheng Chen",
+        "Hongzhou Zhu",
+        "Liangyu Yuan",
+        "Yicheng Ji"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-11-28",
+      "upvotes": 27,
+      "keywords": [
+        "Distribution Matching Distillation (DMD)",
+        "autoregressive video world models",
+        "bidirectional teachers",
+        "causal students",
+        "causal teachers"
+      ],
+      "summary": "Causal Self Forcing trains few-step autoregressive video world models by having a Diffusion-Forcing teacher score on-policy student rollouts under noised history, improving long video generation over matched distillation baselines and larger models.",
+      "abs_url": "https://arxiv.org/abs/2611.38678",
+      "pdf_url": "https://arxiv.org/pdf/2611.38678.pdf",
+      "hf_url": "https://huggingface.co/papers/2611.38678",
+      "code_url": null,
+      "bibtex": "@article{ou2026_2611_38678,\n  title={Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation},\n  author={Jingyang Ou and Ziheng Chen and Hongzhou Zhu and Liangyu Yuan and Yicheng Ji},\n  journal={arXiv preprint arXiv:2611.38678},\n  year={2026},\n  url={https://arxiv.org/abs/2611.38678}\n}",
+      "matched_topics": [
+        "Diffusion"
+      ]
+    },
+    {
+      "id": "2612.17336",
+      "source": "Hugging Face Daily",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "authors": [
+        "Cheng-De Fan",
+        "Mian-Heng Shan",
+        "Ming-Lun Lee",
+        "Kun-Ru Wu",
+        "Yu-Chee Tseng"
+      ],
+      "categories": [
+        "Trending HF",
+        "cs.CV",
+        "cs.AI"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-10",
+      "upvotes": 24,
+      "keywords": [
+        "text-driven video motion editing",
+        "agentic framework",
+        "coding agent",
+        "point tracks",
+        "vision tools"
+      ],
+      "summary": "An agentic framework edits video motion from text by converting source point tracks into target tracks and using a track-conditioned video-to-video model to generate and review the result.",
+      "abs_url": "https://arxiv.org/abs/2612.17336",
+      "pdf_url": "https://arxiv.org/pdf/2612.17336.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.17336",
+      "code_url": null,
+      "bibtex": "@article{fan2026_2612_17336,\n  title={Agentic Video Motion Editing with Point Tracks},\n  author={Cheng-De Fan and Mian-Heng Shan and Ming-Lun Lee and Kun-Ru Wu and Yu-Chee Tseng},\n  journal={arXiv preprint arXiv:2612.17336},\n  year={2026},\n  url={https://arxiv.org/abs/2612.17336}\n}",
+      "matched_topics": [
+        "Agent"
       ]
     },
     {
@@ -197,42 +267,6 @@
       "matched_topics": []
     },
     {
-      "id": "2612.17336",
-      "source": "Hugging Face Daily",
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "authors": [
-        "Cheng-De Fan",
-        "Mian-Heng Shan",
-        "Ming-Lun Lee",
-        "Kun-Ru Wu",
-        "Yu-Chee Tseng"
-      ],
-      "categories": [
-        "Trending HF",
-        "cs.CV",
-        "cs.AI"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-10",
-      "upvotes": 23,
-      "keywords": [
-        "text-driven video motion editing",
-        "agentic framework",
-        "coding agent",
-        "point tracks",
-        "vision tools"
-      ],
-      "summary": "An agentic framework edits video motion from text by converting source point tracks into target tracks and using a track-conditioned video-to-video model to generate and review the result.",
-      "abs_url": "https://arxiv.org/abs/2612.17336",
-      "pdf_url": "https://arxiv.org/pdf/2612.17336.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.17336",
-      "code_url": null,
-      "bibtex": "@article{fan2026_2612_17336,\n  title={Agentic Video Motion Editing with Point Tracks},\n  author={Cheng-De Fan and Mian-Heng Shan and Ming-Lun Lee and Kun-Ru Wu and Yu-Chee Tseng},\n  journal={arXiv preprint arXiv:2612.17336},\n  year={2026},\n  url={https://arxiv.org/abs/2612.17336}\n}",
-      "matched_topics": [
-        "Agent"
-      ]
-    },
-    {
       "id": "2612.17132",
       "source": "Hugging Face Daily",
       "title": "Real-Time VLAs with World Model Foresight",
@@ -248,7 +282,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-10",
-      "upvotes": 19,
+      "upvotes": 20,
       "keywords": [
         "vision-language-action (VLA) policies",
         "asynchronous action chunking",
@@ -280,7 +314,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-08-11",
-      "upvotes": 15,
+      "upvotes": 16,
       "keywords": [],
       "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse MoE fine-tuning. We present KTransformers-FineTune (KT-FT), a heterogeneous fine-tuning system that replaces offloading ...",
       "abs_url": "https://arxiv.org/abs/2612.13730",
@@ -308,7 +342,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-10",
-      "upvotes": 6,
+      "upvotes": 7,
       "keywords": [],
       "summary": "Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an external state model. We present DONK, a multiplayer world mode...",
       "abs_url": "https://arxiv.org/abs/2612.17162",
@@ -316,6 +350,75 @@
       "hf_url": "https://huggingface.co/papers/2612.17162",
       "code_url": null,
       "bibtex": "@article{fang2026_2612_17162,\n  title={DONK: Multiplayer World Models with Generative World State},\n  author={Guian Fang and Dongyue Lu and Shengju Qian and Xin Wang and Mike Zheng Shou},\n  journal={arXiv preprint arXiv:2612.17162},\n  year={2026},\n  url={https://arxiv.org/abs/2612.17162}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2611.40844",
+      "source": "Hugging Face Daily",
+      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "authors": [
+        "Weizhi Zhang",
+        "Wei-Chieh Huang",
+        "Yueqing Liang",
+        "Liwei Jiang",
+        "Zhengxiang Wang"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-11-30",
+      "upvotes": 6,
+      "keywords": [
+        "personal intelligence agents",
+        "LLM personalization",
+        "long-horizon user memory",
+        "multimodal self-tracking logs",
+        "implicit preference reasoning"
+      ],
+      "summary": "JARVIS-Bench evaluates personal intelligence agents using real long-term multimodal user traces, personas, and implicit-preference surveys across four tasks, showing that memory and model scaling improve personalization but current LLMs remain far from robust personal intelligence.",
+      "abs_url": "https://arxiv.org/abs/2611.40844",
+      "pdf_url": "https://arxiv.org/pdf/2611.40844.pdf",
+      "hf_url": "https://huggingface.co/papers/2611.40844",
+      "code_url": null,
+      "bibtex": "@article{zhang2026_2611_40844,\n  title={JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces},\n  author={Weizhi Zhang and Wei-Chieh Huang and Yueqing Liang and Liwei Jiang and Zhengxiang Wang},\n  journal={arXiv preprint arXiv:2611.40844},\n  year={2026},\n  url={https://arxiv.org/abs/2611.40844}\n}",
+      "matched_topics": [
+        "LLM",
+        "Agent",
+        "Multimodal",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.17284",
+      "source": "Hugging Face Daily",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "authors": [
+        "Jessica Bader",
+        "Mateusz Pach",
+        "Serge Belongie",
+        "Bartosz Zieliński",
+        "Dawid Rymarczyk"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-10",
+      "upvotes": 5,
+      "keywords": [
+        "Arrow of Time (AoT)",
+        "video models",
+        "world models",
+        "temporal understanding",
+        "video codec artifacts"
+      ],
+      "summary": "Arrow of Time evaluation in video and world models is sensitive to asymmetric video codec artifacts, indicating that apparent temporal understanding can stem from codec shortcuts.",
+      "abs_url": "https://arxiv.org/abs/2612.17284",
+      "pdf_url": "https://arxiv.org/pdf/2612.17284.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.17284",
+      "code_url": "https://github.com/gmum/aot-cheat",
+      "bibtex": "@article{bader2026_2612_17284,\n  title={Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead},\n  author={Jessica Bader and Mateusz Pach and Serge Belongie and Bartosz Zieliński and Dawid Rymarczyk},\n  journal={arXiv preprint arXiv:2612.17284},\n  year={2026},\n  url={https://arxiv.org/abs/2612.17284}\n}",
       "matched_topics": []
     },
     {
@@ -383,38 +486,6 @@
       ]
     },
     {
-      "id": "2612.17284",
-      "source": "Hugging Face Daily",
-      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-      "authors": [
-        "Jessica Bader",
-        "Mateusz Pach",
-        "Serge Belongie",
-        "Bartosz Zieliński",
-        "Dawid Rymarczyk"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-10",
-      "upvotes": 4,
-      "keywords": [
-        "Arrow of Time (AoT)",
-        "video models",
-        "world models",
-        "temporal understanding",
-        "video codec artifacts"
-      ],
-      "summary": "Arrow of Time evaluation in video and world models is sensitive to asymmetric video codec artifacts, indicating that apparent temporal understanding can stem from codec shortcuts.",
-      "abs_url": "https://arxiv.org/abs/2612.17284",
-      "pdf_url": "https://arxiv.org/pdf/2612.17284.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.17284",
-      "code_url": "https://github.com/gmum/aot-cheat",
-      "bibtex": "@article{bader2026_2612_17284,\n  title={Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead},\n  author={Jessica Bader and Mateusz Pach and Serge Belongie and Bartosz Zieliński and Dawid Rymarczyk},\n  journal={arXiv preprint arXiv:2612.17284},\n  year={2026},\n  url={https://arxiv.org/abs/2612.17284}\n}",
-      "matched_topics": []
-    },
-    {
       "id": "2612.13194",
       "source": "Hugging Face Daily",
       "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
@@ -441,39 +512,32 @@
       "matched_topics": []
     },
     {
-      "id": "2611.40844",
+      "id": "2612.07307",
       "source": "Hugging Face Daily",
-      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
       "authors": [
-        "Weizhi Zhang",
-        "Wei-Chieh Huang",
-        "Yueqing Liang",
-        "Liwei Jiang",
-        "Zhengxiang Wang"
+        "Peiyang Liu",
+        "Liang Wang",
+        "Nan Yang",
+        "Furu Wei",
+        "Xi Wang"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
-      "published": "2026-11-30",
-      "upvotes": 4,
-      "keywords": [
-        "personal intelligence agents",
-        "LLM personalization",
-        "long-horizon user memory",
-        "multimodal self-tracking logs",
-        "implicit preference reasoning"
-      ],
-      "summary": "JARVIS-Bench evaluates personal intelligence agents using real long-term multimodal user traces, personas, and implicit-preference surveys across four tasks, showing that memory and model scaling improve personalization but current LLMs remain far from robust personal intelligence.",
-      "abs_url": "https://arxiv.org/abs/2611.40844",
-      "pdf_url": "https://arxiv.org/pdf/2611.40844.pdf",
-      "hf_url": "https://huggingface.co/papers/2611.40844",
+      "published": "2026-12-08",
+      "upvotes": 3,
+      "keywords": [],
+      "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches wh...",
+      "abs_url": "https://arxiv.org/abs/2612.07307",
+      "pdf_url": "https://arxiv.org/pdf/2612.07307.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.07307",
       "code_url": null,
-      "bibtex": "@article{zhang2026_2611_40844,\n  title={JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces},\n  author={Weizhi Zhang and Wei-Chieh Huang and Yueqing Liang and Liwei Jiang and Zhengxiang Wang},\n  journal={arXiv preprint arXiv:2611.40844},\n  year={2026},\n  url={https://arxiv.org/abs/2611.40844}\n}",
+      "bibtex": "@article{liu2026_2612_07307,\n  title={GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews},\n  author={Peiyang Liu and Liang Wang and Nan Yang and Furu Wei and Xi Wang},\n  journal={arXiv preprint arXiv:2612.07307},\n  year={2026},\n  url={https://arxiv.org/abs/2612.07307}\n}",
       "matched_topics": [
         "LLM",
         "Agent",
-        "Multimodal",
         "Benchmark"
       ]
     },
@@ -506,37 +570,38 @@
       ]
     },
     {
-      "id": "2611.38678",
+      "id": "2612.08451",
       "source": "Hugging Face Daily",
-      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
       "authors": [
-        "Jingyang Ou",
-        "Ziheng Chen",
-        "Hongzhou Zhu",
-        "Liangyu Yuan",
-        "Yicheng Ji"
+        "Hongjun Liu",
+        "Shuyu Chen",
+        "Kaiser Sun",
+        "Ruohao Li",
+        "Chen Zhao"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
-      "published": "2026-11-28",
+      "published": "2026-12-05",
       "upvotes": 2,
       "keywords": [
-        "Distribution Matching Distillation (DMD)",
-        "autoregressive video world models",
-        "bidirectional teachers",
-        "causal students",
-        "causal teachers"
+        "multimodal agents",
+        "historical visual observations",
+        "long-horizon decisions",
+        "key-value (KV) cache",
+        "memory management"
       ],
-      "summary": "Causal Self Forcing trains few-step autoregressive video world models by having a Diffusion-Forcing teacher score on-policy student rollouts under noised history, improving long video generation over matched distillation baselines and larger models.",
-      "abs_url": "https://arxiv.org/abs/2611.38678",
-      "pdf_url": "https://arxiv.org/pdf/2611.38678.pdf",
-      "hf_url": "https://huggingface.co/papers/2611.38678",
+      "summary": "EffiMem reduces the cost of long-horizon multimodal agents by jointly optimizing compressed visual memory fidelity and cache-aware execution while preserving task performance.",
+      "abs_url": "https://arxiv.org/abs/2612.08451",
+      "pdf_url": "https://arxiv.org/pdf/2612.08451.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.08451",
       "code_url": null,
-      "bibtex": "@article{ou2026_2611_38678,\n  title={Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation},\n  author={Jingyang Ou and Ziheng Chen and Hongzhou Zhu and Liangyu Yuan and Yicheng Ji},\n  journal={arXiv preprint arXiv:2611.38678},\n  year={2026},\n  url={https://arxiv.org/abs/2611.38678}\n}",
+      "bibtex": "@article{liu2026_2612_08451,\n  title={EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization},\n  author={Hongjun Liu and Shuyu Chen and Kaiser Sun and Ruohao Li and Chen Zhao},\n  journal={arXiv preprint arXiv:2612.08451},\n  year={2026},\n  url={https://arxiv.org/abs/2612.08451}\n}",
       "matched_topics": [
-        "Diffusion"
+        "Agent",
+        "Multimodal"
       ]
     },
     {
@@ -575,36 +640,6 @@
       ]
     },
     {
-      "id": "2612.07307",
-      "source": "Hugging Face Daily",
-      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
-      "authors": [
-        "Peiyang Liu",
-        "Liang Wang",
-        "Nan Yang",
-        "Furu Wei",
-        "Xi Wang"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-08",
-      "upvotes": 2,
-      "keywords": [],
-      "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches wh...",
-      "abs_url": "https://arxiv.org/abs/2612.07307",
-      "pdf_url": "https://arxiv.org/pdf/2612.07307.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.07307",
-      "code_url": null,
-      "bibtex": "@article{liu2026_2612_07307,\n  title={GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews},\n  author={Peiyang Liu and Liang Wang and Nan Yang and Furu Wei and Xi Wang},\n  journal={arXiv preprint arXiv:2612.07307},\n  year={2026},\n  url={https://arxiv.org/abs/2612.07307}\n}",
-      "matched_topics": [
-        "LLM",
-        "Agent",
-        "Benchmark"
-      ]
-    },
-    {
       "id": "2609.38492",
       "source": "Hugging Face Daily",
       "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
@@ -634,41 +669,6 @@
       "code_url": null,
       "bibtex": "@article{dagli2026_2609_38492,\n  title={Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions},\n  author={Volkan Dagli and Zerrin Dagli and Daghan Dagli and Volkan Dağlı},\n  journal={arXiv preprint arXiv:2609.38492},\n  year={2026},\n  url={https://arxiv.org/abs/2609.38492}\n}",
       "matched_topics": []
-    },
-    {
-      "id": "2612.08451",
-      "source": "Hugging Face Daily",
-      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-      "authors": [
-        "Hongjun Liu",
-        "Shuyu Chen",
-        "Kaiser Sun",
-        "Ruohao Li",
-        "Chen Zhao"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-05",
-      "upvotes": 1,
-      "keywords": [
-        "multimodal agents",
-        "historical visual observations",
-        "long-horizon decisions",
-        "key-value (KV) cache",
-        "memory management"
-      ],
-      "summary": "EffiMem reduces the cost of long-horizon multimodal agents by jointly optimizing compressed visual memory fidelity and cache-aware execution while preserving task performance.",
-      "abs_url": "https://arxiv.org/abs/2612.08451",
-      "pdf_url": "https://arxiv.org/pdf/2612.08451.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.08451",
-      "code_url": null,
-      "bibtex": "@article{liu2026_2612_08451,\n  title={EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization},\n  author={Hongjun Liu and Shuyu Chen and Kaiser Sun and Ruohao Li and Chen Zhao},\n  journal={arXiv preprint arXiv:2612.08451},\n  year={2026},\n  url={https://arxiv.org/abs/2612.08451}\n}",
-      "matched_topics": [
-        "Agent",
-        "Multimodal"
-      ]
     },
     {
       "id": "2612.14114",

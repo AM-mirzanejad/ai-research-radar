@@ -4,9 +4,7 @@
   <p>
     <a href="https://am-mirzanejad.github.io/ai-research-radar/"><img src="https://img.shields.io/badge/Live_Web_App-Search_%26_Copy_BibTeX-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Web App" /></a>
     <a href="./feed.xml"><img src="https://img.shields.io/badge/RSS_Feed-Subscribe-F59E0B?style=for-the-badge&logo=rss&logoColor=white" alt="RSS Feed" /></a>
-    <a href="./digests/2026-12-11.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>
-    <img src="https://komarev.com/ghpvc/?username=AM-mirzanejad-ai-research-radar&label=Repo+Views&color=0F294A&style=for-the-badge" alt="Repo Views" />
-    <a href="https://github.com/AM-mirzanejad/ai-research-radar/graphs/traffic"><img src="https://img.shields.io/badge/Traffic-Insights-10B981?style=for-the-badge&logo=github" alt="Traffic Insights" /></a>
+    <a href="./digests/2026-12-12.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>
   </p>
 </div>
 
@@ -19,24 +17,24 @@
 - 🌐 **Interactive Web Radar (`docs/index.html`):** Instant search, topic filters, and `Has Code` filtering on GitHub Pages.
 - 📡 **Zero-Dependency CLI & Forkable Config:** Edit `config.json` to track your own research keywords (`LLM`, `Agent`, `Diffusion`, `ECG`, etc.).
 
-## 🔥 Top Trending AI Papers (2026-12-11)
+## 🔥 Top Trending AI Papers (2026-12-12)
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://arxiv.org/abs/2612.17181) | `Trending HF` | ▲ 116 | — | [PDF](https://arxiv.org/pdf/2612.17181.pdf) |
-| [Understanding and Harnessing Latent Knowledge in Large Foundation Models](https://arxiv.org/abs/2612.17246) | `Trending HF` | ▲ 83 | — | [PDF](https://arxiv.org/pdf/2612.17246.pdf) |
-| [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](https://arxiv.org/abs/2612.16918) | `Trending HF` | ▲ 35 | — | [PDF](https://arxiv.org/pdf/2612.16918.pdf) |
-| [Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](https://arxiv.org/abs/2612.15230) | `Trending HF` | ▲ 32 | — | [PDF](https://arxiv.org/pdf/2612.15230.pdf) |
-| [Planopolis: From a Single Layout to a Realistic 3D Urban World](https://arxiv.org/abs/2612.16851) | `Trending HF` | ▲ 28 | — | [PDF](https://arxiv.org/pdf/2612.16851.pdf) |
+| [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://arxiv.org/abs/2612.17181) | `Trending HF` | ▲ 128 | — | [PDF](https://arxiv.org/pdf/2612.17181.pdf) |
+| [Understanding and Harnessing Latent Knowledge in Large Foundation Models](https://arxiv.org/abs/2612.17246) | `Trending HF` | ▲ 86 | — | [PDF](https://arxiv.org/pdf/2612.17246.pdf) |
+| [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](https://arxiv.org/abs/2612.16918) | `Trending HF` | ▲ 36 | — | [PDF](https://arxiv.org/pdf/2612.16918.pdf) |
+| [Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](https://arxiv.org/abs/2612.15230) | `Trending HF` | ▲ 33 | — | [PDF](https://arxiv.org/pdf/2612.15230.pdf) |
+| [Planopolis: From a Single Layout to a Realistic 3D Urban World](https://arxiv.org/abs/2612.16851) | `Trending HF` | ▲ 29 | — | [PDF](https://arxiv.org/pdf/2612.16851.pdf) |
+| [Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation](https://arxiv.org/abs/2611.38678) | `Trending HF` | ▲ 27 | — | [PDF](https://arxiv.org/pdf/2611.38678.pdf) |
+| [Agentic Video Motion Editing with Point Tracks](https://arxiv.org/abs/2612.17336) | `Trending HF` | ▲ 24 | — | [PDF](https://arxiv.org/pdf/2612.17336.pdf) |
 | [Edit What Matters: Context-Aware Sparse Inference for Visual Editing](https://arxiv.org/abs/2612.16694) | `Trending HF` | ▲ 23 | — | [PDF](https://arxiv.org/pdf/2612.16694.pdf) |
-| [Agentic Video Motion Editing with Point Tracks](https://arxiv.org/abs/2612.17336) | `Trending HF` | ▲ 23 | — | [PDF](https://arxiv.org/pdf/2612.17336.pdf) |
-| [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132) | `Trending HF` | ▲ 19 | — | [PDF](https://arxiv.org/pdf/2612.17132.pdf) |
 
 ## 💻 Papers with Open-Source Code
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead](https://arxiv.org/abs/2612.17284) | `Trending HF` | ▲ 4 | [💻 Repo](https://github.com/gmum/aot-cheat) | [PDF](https://arxiv.org/pdf/2612.17284.pdf) |
+| [Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead](https://arxiv.org/abs/2612.17284) | `Trending HF` | ▲ 5 | [💻 Repo](https://github.com/gmum/aot-cheat) | [PDF](https://arxiv.org/pdf/2612.17284.pdf) |
 | [Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images](https://arxiv.org/abs/2612.16118) | `Trending HF` | — | [💻 Repo](https://github.com/zxXie-Air/TrustCC) | [PDF](https://arxiv.org/pdf/2612.16118.pdf) |
 
 ## 🆕 Fresh from arXiv
@@ -62,4 +60,4 @@ python3 digest.py --topic "agent" --code-only
 ```
 
 ## 📅 Daily Archive
-[2026-12-11](./digests/2026-12-11.md) • [2026-12-10](./digests/2026-12-10.md)
+[2026-12-12](./digests/2026-12-12.md) • [2026-12-11](./digests/2026-12-11.md) • [2026-12-10](./digests/2026-12-10.md)
