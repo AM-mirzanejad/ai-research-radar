@@ -4,7 +4,7 @@
   <p>
     <a href="https://am-mirzanejad.github.io/ai-research-radar/"><img src="https://img.shields.io/badge/Live_Web_App-Search_%26_Copy_BibTeX-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Web App" /></a>
     <a href="./feed.xml"><img src="https://img.shields.io/badge/RSS_Feed-Subscribe-F59E0B?style=for-the-badge&logo=rss&logoColor=white" alt="RSS Feed" /></a>
-    <a href="./digests/2026-12-12.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>
+    <a href="./digests/2026-12-15.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>
   </p>
 </div>
 
@@ -17,38 +17,40 @@
 - 🌐 **Interactive Web Radar (`docs/index.html`):** Instant search, topic filters, and `Has Code` filtering on GitHub Pages.
 - 📡 **Zero-Dependency CLI & Forkable Config:** Edit `config.json` to track your own research keywords (`LLM`, `Agent`, `Diffusion`, `ECG`, etc.).
 
-## 🔥 Top Trending AI Papers (2026-12-12)
+## 🔥 Top Trending AI Papers (2026-12-15)
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://arxiv.org/abs/2612.17181) | `Trending HF` | ▲ 128 | — | [PDF](https://arxiv.org/pdf/2612.17181.pdf) |
-| [Understanding and Harnessing Latent Knowledge in Large Foundation Models](https://arxiv.org/abs/2612.17246) | `Trending HF` | ▲ 86 | — | [PDF](https://arxiv.org/pdf/2612.17246.pdf) |
-| [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](https://arxiv.org/abs/2612.16918) | `Trending HF` | ▲ 36 | — | [PDF](https://arxiv.org/pdf/2612.16918.pdf) |
-| [Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](https://arxiv.org/abs/2612.15230) | `Trending HF` | ▲ 33 | — | [PDF](https://arxiv.org/pdf/2612.15230.pdf) |
-| [Planopolis: From a Single Layout to a Realistic 3D Urban World](https://arxiv.org/abs/2612.16851) | `Trending HF` | ▲ 29 | — | [PDF](https://arxiv.org/pdf/2612.16851.pdf) |
-| [Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation](https://arxiv.org/abs/2611.38678) | `Trending HF` | ▲ 27 | — | [PDF](https://arxiv.org/pdf/2611.38678.pdf) |
-| [Agentic Video Motion Editing with Point Tracks](https://arxiv.org/abs/2612.17336) | `Trending HF` | ▲ 24 | — | [PDF](https://arxiv.org/pdf/2612.17336.pdf) |
-| [Edit What Matters: Context-Aware Sparse Inference for Visual Editing](https://arxiv.org/abs/2612.16694) | `Trending HF` | ▲ 23 | — | [PDF](https://arxiv.org/pdf/2612.16694.pdf) |
+| [LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](https://arxiv.org/abs/2612.16318) | `Trending HF` | ▲ 127 | [💻 Repo](https://huggingface.co/inclusionAI/LingSante-3.1-flash) | [PDF](https://arxiv.org/pdf/2612.16318.pdf) |
+| [CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information](https://arxiv.org/abs/2612.18226) | `Trending HF` | ▲ 20 | — | [PDF](https://arxiv.org/pdf/2612.18226.pdf) |
+| [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](https://arxiv.org/abs/2612.18769) | `Trending HF` | ▲ 16 | [💻 Repo](https://github.com/hypervolve-ai/rsi-compass) | [PDF](https://arxiv.org/pdf/2612.18769.pdf) |
+| [LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.03355) | `Trending HF` | ▲ 9 | — | [PDF](https://arxiv.org/pdf/2612.03355.pdf) |
+| [EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations](https://arxiv.org/abs/2612.17597) | `Trending HF` | ▲ 7 | — | [PDF](https://arxiv.org/pdf/2612.17597.pdf) |
+| [Self-Awareness in Frontier Language Models](https://arxiv.org/abs/2612.18003) | `Trending HF` | ▲ 6 | — | [PDF](https://arxiv.org/pdf/2612.18003.pdf) |
+| [ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting](https://arxiv.org/abs/2612.12443) | `Trending HF` | ▲ 5 | — | [PDF](https://arxiv.org/pdf/2612.12443.pdf) |
+| [Async Attention](https://arxiv.org/abs/2612.13771) | `Trending HF` | ▲ 5 | — | [PDF](https://arxiv.org/pdf/2612.13771.pdf) |
 
 ## 💻 Papers with Open-Source Code
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead](https://arxiv.org/abs/2612.17284) | `Trending HF` | ▲ 5 | [💻 Repo](https://github.com/gmum/aot-cheat) | [PDF](https://arxiv.org/pdf/2612.17284.pdf) |
-| [Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images](https://arxiv.org/abs/2612.16118) | `Trending HF` | — | [💻 Repo](https://github.com/zxXie-Air/TrustCC) | [PDF](https://arxiv.org/pdf/2612.16118.pdf) |
+| [LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](https://arxiv.org/abs/2612.16318) | `Trending HF` | ▲ 127 | [💻 Repo](https://huggingface.co/inclusionAI/LingSante-3.1-flash) | [PDF](https://arxiv.org/pdf/2612.16318.pdf) |
+| [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](https://arxiv.org/abs/2612.18769) | `Trending HF` | ▲ 16 | [💻 Repo](https://github.com/hypervolve-ai/rsi-compass) | [PDF](https://arxiv.org/pdf/2612.18769.pdf) |
+| [TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection](https://arxiv.org/abs/2612.18922) | `Trending HF` | ▲ 2 | [💻 Repo](https://github.com/LangShiyun/TRACER) | [PDF](https://arxiv.org/pdf/2612.18922.pdf) |
+| [ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038) | `Computer Vision` | — | [💻 Repo](https://github.com/ArcheOne-AI/ArcheOne-3D) | [PDF](https://arxiv.org/pdf/2612.19038.pdf) |
 
 ## 🆕 Fresh from arXiv
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.17347.pdf) |
-| [Code as Pixels: Language Model Programs for Better Image Diffusion](https://arxiv.org/abs/2612.17346) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.17346.pdf) |
-| [VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing](https://arxiv.org/abs/2612.17345) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.17345.pdf) |
-| [SoPhy: Physically Plausible Video Generation via Self-Distillation](https://arxiv.org/abs/2612.17344) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.17344.pdf) |
-| [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.17342.pdf) |
-| [SoundingBoxes: What, When, and Where Sounds Occur in Videos](https://arxiv.org/abs/2612.17343) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.17343.pdf) |
-| [Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](https://arxiv.org/abs/2612.17340) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.17340.pdf) |
-| [Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations](https://arxiv.org/abs/2612.17334) | `Robotics & Agents` | — | — | [PDF](https://arxiv.org/pdf/2612.17334.pdf) |
+| [ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038) | `Computer Vision` | — | [💻 Repo](https://github.com/ArcheOne-AI/ArcheOne-3D) | [PDF](https://arxiv.org/pdf/2612.19038.pdf) |
+| [SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](https://arxiv.org/abs/2612.19037) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.19037.pdf) |
+| [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034) | `Robotics & Agents` | — | — | [PDF](https://arxiv.org/pdf/2612.19034.pdf) |
+| [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.19032) | `Robotics & Agents` | — | — | [PDF](https://arxiv.org/pdf/2612.19032.pdf) |
+| [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](https://arxiv.org/abs/2612.19031) | `AI & Reasoning` | — | — | [PDF](https://arxiv.org/pdf/2612.19031.pdf) |
+| [EigenMark : Robust and Undetectable Image Watermarking](https://arxiv.org/abs/2612.19030) | `AI & Reasoning` | — | — | [PDF](https://arxiv.org/pdf/2612.19030.pdf) |
+| [Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs](https://arxiv.org/abs/2612.19029) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.19029.pdf) |
+| [True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models](https://arxiv.org/abs/2612.19027) | `LLMs & NLP` | — | — | [PDF](https://arxiv.org/pdf/2612.19027.pdf) |
 
 ## 🛠️ CLI Usage & Customization
 ```bash
@@ -60,4 +62,4 @@ python3 digest.py --topic "agent" --code-only
 ```
 
 ## 📅 Daily Archive
-[2026-12-12](./digests/2026-12-12.md) • [2026-12-11](./digests/2026-12-11.md) • [2026-12-10](./digests/2026-12-10.md)
+[2026-12-15](./digests/2026-12-15.md) • [2026-12-12](./digests/2026-12-12.md) • [2026-12-11](./digests/2026-12-11.md) • [2026-12-10](./digests/2026-12-10.md)
