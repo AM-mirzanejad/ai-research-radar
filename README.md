@@ -4,7 +4,7 @@
   <p>
     <a href="https://am-mirzanejad.github.io/ai-research-radar/"><img src="https://img.shields.io/badge/Live_Web_App-Search_%26_Copy_BibTeX-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Web App" /></a>
     <a href="./feed.xml"><img src="https://img.shields.io/badge/RSS_Feed-Subscribe-F59E0B?style=for-the-badge&logo=rss&logoColor=white" alt="RSS Feed" /></a>
-    <a href="./digests/2026-12-15.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>
+    <a href="./digests/2026-12-16.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>
   </p>
 </div>
 
@@ -17,40 +17,38 @@
 - 🌐 **Interactive Web Radar (`docs/index.html`):** Instant search, topic filters, and `Has Code` filtering on GitHub Pages.
 - 📡 **Zero-Dependency CLI & Forkable Config:** Edit `config.json` to track your own research keywords (`LLM`, `Agent`, `Diffusion`, `ECG`, etc.).
 
-## 🔥 Top Trending AI Papers (2026-12-15)
+## 🔥 Top Trending AI Papers (2026-12-16)
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](https://arxiv.org/abs/2612.16318) | `Trending HF` | ▲ 127 | [💻 Repo](https://huggingface.co/inclusionAI/LingSante-3.1-flash) | [PDF](https://arxiv.org/pdf/2612.16318.pdf) |
-| [CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information](https://arxiv.org/abs/2612.18226) | `Trending HF` | ▲ 20 | — | [PDF](https://arxiv.org/pdf/2612.18226.pdf) |
-| [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](https://arxiv.org/abs/2612.18769) | `Trending HF` | ▲ 16 | [💻 Repo](https://github.com/hypervolve-ai/rsi-compass) | [PDF](https://arxiv.org/pdf/2612.18769.pdf) |
-| [LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.03355) | `Trending HF` | ▲ 9 | — | [PDF](https://arxiv.org/pdf/2612.03355.pdf) |
-| [EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations](https://arxiv.org/abs/2612.17597) | `Trending HF` | ▲ 7 | — | [PDF](https://arxiv.org/pdf/2612.17597.pdf) |
-| [Self-Awareness in Frontier Language Models](https://arxiv.org/abs/2612.18003) | `Trending HF` | ▲ 6 | — | [PDF](https://arxiv.org/pdf/2612.18003.pdf) |
-| [ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting](https://arxiv.org/abs/2612.12443) | `Trending HF` | ▲ 5 | — | [PDF](https://arxiv.org/pdf/2612.12443.pdf) |
-| [Async Attention](https://arxiv.org/abs/2612.13771) | `Trending HF` | ▲ 5 | — | [PDF](https://arxiv.org/pdf/2612.13771.pdf) |
+| [CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications](https://arxiv.org/abs/2612.18082) | `Trending HF` | ▲ 37 | — | [PDF](https://arxiv.org/pdf/2612.18082.pdf) |
+| [Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy](https://arxiv.org/abs/2612.22942) | `Trending HF` | ▲ 30 | — | [PDF](https://arxiv.org/pdf/2612.22942.pdf) |
+| [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://arxiv.org/abs/2612.22396) | `Trending HF` | ▲ 28 | — | [PDF](https://arxiv.org/pdf/2612.22396.pdf) |
+| [LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence](https://arxiv.org/abs/2612.18693) | `Trending HF` | ▲ 19 | — | [PDF](https://arxiv.org/pdf/2612.18693.pdf) |
+| [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://arxiv.org/abs/2612.21970) | `Trending HF` | ▲ 18 | — | [PDF](https://arxiv.org/pdf/2612.21970.pdf) |
+| [SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks](https://arxiv.org/abs/2612.21946) | `Trending HF` | ▲ 9 | — | [PDF](https://arxiv.org/pdf/2612.21946.pdf) |
+| [Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation](https://arxiv.org/abs/2612.21036) | `Trending HF` | ▲ 5 | — | [PDF](https://arxiv.org/pdf/2612.21036.pdf) |
+| [Operator Language Model: a world model of PDEs with the precision of numerical solvers](https://arxiv.org/abs/2612.22806) | `Trending HF` | ▲ 3 | — | [PDF](https://arxiv.org/pdf/2612.22806.pdf) |
 
 ## 💻 Papers with Open-Source Code
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](https://arxiv.org/abs/2612.16318) | `Trending HF` | ▲ 127 | [💻 Repo](https://huggingface.co/inclusionAI/LingSante-3.1-flash) | [PDF](https://arxiv.org/pdf/2612.16318.pdf) |
-| [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](https://arxiv.org/abs/2612.18769) | `Trending HF` | ▲ 16 | [💻 Repo](https://github.com/hypervolve-ai/rsi-compass) | [PDF](https://arxiv.org/pdf/2612.18769.pdf) |
-| [TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection](https://arxiv.org/abs/2612.18922) | `Trending HF` | ▲ 2 | [💻 Repo](https://github.com/LangShiyun/TRACER) | [PDF](https://arxiv.org/pdf/2612.18922.pdf) |
-| [ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038) | `Computer Vision` | — | [💻 Repo](https://github.com/ArcheOne-AI/ArcheOne-3D) | [PDF](https://arxiv.org/pdf/2612.19038.pdf) |
+| [MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation](https://arxiv.org/abs/2612.17933) | `Trending HF` | ▲ 1 | [💻 Repo](https://github.com/jimmylihui/MinCPSD) | [PDF](https://arxiv.org/pdf/2612.17933.pdf) |
+| [Rigid Positional Encoding for Multi-View Transformers](https://arxiv.org/abs/2612.23668) | `Computer Vision` | — | [💻 Repo](https://github.com/Previsior/RigidPE) | [PDF](https://arxiv.org/pdf/2612.23668.pdf) |
 
 ## 🆕 Fresh from arXiv
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038) | `Computer Vision` | — | [💻 Repo](https://github.com/ArcheOne-AI/ArcheOne-3D) | [PDF](https://arxiv.org/pdf/2612.19038.pdf) |
-| [SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](https://arxiv.org/abs/2612.19037) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.19037.pdf) |
-| [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034) | `Robotics & Agents` | — | — | [PDF](https://arxiv.org/pdf/2612.19034.pdf) |
-| [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.19032) | `Robotics & Agents` | — | — | [PDF](https://arxiv.org/pdf/2612.19032.pdf) |
-| [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](https://arxiv.org/abs/2612.19031) | `AI & Reasoning` | — | — | [PDF](https://arxiv.org/pdf/2612.19031.pdf) |
-| [EigenMark : Robust and Undetectable Image Watermarking](https://arxiv.org/abs/2612.19030) | `AI & Reasoning` | — | — | [PDF](https://arxiv.org/pdf/2612.19030.pdf) |
-| [Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs](https://arxiv.org/abs/2612.19029) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.19029.pdf) |
-| [True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models](https://arxiv.org/abs/2612.19027) | `LLMs & NLP` | — | — | [PDF](https://arxiv.org/pdf/2612.19027.pdf) |
+| [Computed Torque Controls Any Chain Through Implicit Force-Sensorless Actuation Models](https://arxiv.org/abs/2612.23672) | `Robotics & Agents` | — | — | [PDF](https://arxiv.org/pdf/2612.23672.pdf) |
+| [StrWAEs to Invariant Representations](https://arxiv.org/abs/2612.23671) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.23671.pdf) |
+| [LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors](https://arxiv.org/abs/2612.23670) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.23670.pdf) |
+| [Rigid Positional Encoding for Multi-View Transformers](https://arxiv.org/abs/2612.23668) | `Computer Vision` | — | [💻 Repo](https://github.com/Previsior/RigidPE) | [PDF](https://arxiv.org/pdf/2612.23668.pdf) |
+| [How Context Shapes Linguistic Judgment by Humans and Models](https://arxiv.org/abs/2612.23666) | `LLMs & NLP` | — | — | [PDF](https://arxiv.org/pdf/2612.23666.pdf) |
+| [ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow](https://arxiv.org/abs/2612.23665) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.23665.pdf) |
+| [InDIM: Compact Encoders for Indian Languages](https://arxiv.org/abs/2612.23664) | `LLMs & NLP` | — | — | [PDF](https://arxiv.org/pdf/2612.23664.pdf) |
+| [STAR-EEG: Sparse-to-Dense Topology-Aware Residual Learning for EEG Reconstruction](https://arxiv.org/abs/2612.23663) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.23663.pdf) |
 
 ## 🛠️ CLI Usage & Customization
 ```bash
@@ -62,4 +60,4 @@ python3 digest.py --topic "agent" --code-only
 ```
 
 ## 📅 Daily Archive
-[2026-12-15](./digests/2026-12-15.md) • [2026-12-12](./digests/2026-12-12.md) • [2026-12-11](./digests/2026-12-11.md) • [2026-12-10](./digests/2026-12-10.md)
+[2026-12-16](./digests/2026-12-16.md) • [2026-12-15](./digests/2026-12-15.md) • [2026-12-12](./digests/2026-12-12.md) • [2026-12-11](./digests/2026-12-11.md) • [2026-12-10](./digests/2026-12-10.md)

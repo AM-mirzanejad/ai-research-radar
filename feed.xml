@@ -4,156 +4,156 @@
     <title>AI Research Radar — Daily ML &amp; AI Digest</title>
     <link>https://github.com/AM-mirzanejad/ai-research-radar</link>
     <description>Daily curated Hugging Face Trending &amp; arXiv AI/ML papers with BibTeX &amp; code links.</description>
-    <lastBuildDate>2026-12-15</lastBuildDate>
+    <lastBuildDate>2026-12-16</lastBuildDate>
     <item>
-      <title>LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence</title>
-      <link>https://arxiv.org/abs/2612.16318</link>
-      <guid isPermaLink="false">2612.16318</guid>
-      <description>[Trending HF] We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what t... (PDF: https://arxiv.org/pdf/2612.16318.pdf)</description>
+      <title>CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications</title>
+      <link>https://arxiv.org/abs/2612.18082</link>
+      <guid isPermaLink="false">2612.18082</guid>
+      <description>[Trending HF] CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks. (PDF: https://arxiv.org/pdf/2612.18082.pdf)</description>
     </item>
     <item>
-      <title>CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information</title>
-      <link>https://arxiv.org/abs/2612.18226</link>
-      <guid isPermaLink="false">2612.18226</guid>
-      <description>[Trending HF] CoWISE jointly trains a shared-backbone world model and agent so task outcomes shape the world model’s predictions, improving agent decisions and robustness with small 7B/9B models. (PDF: https://arxiv.org/pdf/2612.18226.pdf)</description>
+      <title>Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy</title>
+      <link>https://arxiv.org/abs/2612.22942</link>
+      <guid isPermaLink="false">2612.22942</guid>
+      <description>[Trending HF] A pretrained video-diffusion 3D point tracker is repurposed as a manipulation policy that forecasts dense 3D scene motion and predicts robot actions, enabling zero-shot real-world transfer and adaptation from few demonstrations. (PDF: https://arxiv.org/pdf/2612.22942.pdf)</description>
     </item>
     <item>
-      <title>RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement</title>
-      <link>https://arxiv.org/abs/2612.18769</link>
-      <guid isPermaLink="false">2612.18769</guid>
-      <description>[Trending HF] RSI-Compass is an open evaluation framework and benchmark suite that measures autonomous research, self-improvement, and recursive self-improvement under leakage-free controls, revealing that outer-loop self-improvement can boost long-horizon research but naive evolution is brittle. (PDF: https://arxiv.org/pdf/2612.18769.pdf)</description>
+      <title>HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds</title>
+      <link>https://arxiv.org/abs/2612.22396</link>
+      <guid isPermaLink="false">2612.22396</guid>
+      <description>[Trending HF] Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level c... (PDF: https://arxiv.org/pdf/2612.22396.pdf)</description>
     </item>
     <item>
-      <title>LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems</title>
-      <link>https://arxiv.org/abs/2612.03355</link>
-      <guid isPermaLink="false">2612.03355</guid>
-      <description>[Trending HF] While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains unclear. Although existing studies report accuracy gains and speedups, these gains are difficult to interpret, primarily bec... (PDF: https://arxiv.org/pdf/2612.03355.pdf)</description>
+      <title>LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence</title>
+      <link>https://arxiv.org/abs/2612.18693</link>
+      <guid isPermaLink="false">2612.18693</guid>
+      <description>[Trending HF] LiveSpace is a training-free framework that incrementally builds online spatial memory from continuous video and uses query-aware plan-retrieve-answer with a frozen MLLM to answer spatial questions accurately and with low latency. (PDF: https://arxiv.org/pdf/2612.18693.pdf)</description>
     </item>
     <item>
-      <title>EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations</title>
-      <link>https://arxiv.org/abs/2612.17597</link>
-      <guid isPermaLink="false">2612.17597</guid>
-      <description>[Trending HF] EfficientJev is a data-free framework that reduces option-order bias in large language model agent decisions with O(log K) balanced layouts and cross-layout key-value reuse plus permutation-aware sparse inference, achieving higher accuracy at substantially lower latency. (PDF: https://arxiv.org/pdf/2612.17597.pdf)</description>
+      <title>ArtRL: Adaptively Rewriting Tasks Online for Agentic RL</title>
+      <link>https://arxiv.org/abs/2612.21970</link>
+      <guid isPermaLink="false">2612.21970</guid>
+      <description>[Trending HF] Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new p... (PDF: https://arxiv.org/pdf/2612.21970.pdf)</description>
     </item>
     <item>
-      <title>Self-Awareness in Frontier Language Models</title>
-      <link>https://arxiv.org/abs/2612.18003</link>
-      <guid isPermaLink="false">2612.18003</guid>
-      <description>[Trending HF] A scalable index measures how well models predict their own behavior across tasks and reveals stable model rankings and a general self-awareness component. (PDF: https://arxiv.org/pdf/2612.18003.pdf)</description>
+      <title>SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks</title>
+      <link>https://arxiv.org/abs/2612.21946</link>
+      <guid isPermaLink="false">2612.21946</guid>
+      <description>[Trending HF] As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields plausible outputs while violating mathemat... (PDF: https://arxiv.org/pdf/2612.21946.pdf)</description>
     </item>
     <item>
-      <title>ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting</title>
-      <link>https://arxiv.org/abs/2612.12443</link>
-      <guid isPermaLink="false">2612.12443</guid>
-      <description>[Trending HF] ProbTraj provides a benchmark and post-training approach for probabilistic forecasters, using trajectory-based distillation and outcome-dominated reinforcement learning to improve accuracy and Brier scores. (PDF: https://arxiv.org/pdf/2612.12443.pdf)</description>
+      <title>Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation</title>
+      <link>https://arxiv.org/abs/2612.21036</link>
+      <guid isPermaLink="false">2612.21036</guid>
+      <description>[Trending HF] A high pass rate can hide large differences in the speed of generated GPU programs. We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. Its public grader checks outputs on hidden inputs and times each submission against a direct CUDA port on an NVIDIA H100. Timing covers the entire program,... (PDF: https://arxiv.org/pdf/2612.21036.pdf)</description>
     </item>
     <item>
-      <title>Async Attention</title>
-      <link>https://arxiv.org/abs/2612.13771</link>
-      <guid isPermaLink="false">2612.13771</guid>
-      <description>[Trending HF] Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in p... (PDF: https://arxiv.org/pdf/2612.13771.pdf)</description>
+      <title>Operator Language Model: a world model of PDEs with the precision of numerical solvers</title>
+      <link>https://arxiv.org/abs/2612.22806</link>
+      <guid isPermaLink="false">2612.22806</guid>
+      <description>[Trending HF] An operator language model trained with a joint-embedding predictive architecture learns a latent space of PDE operators, enabling fast predictions from descriptions, measurements, or examples that classical solvers correct to high precision. (PDF: https://arxiv.org/pdf/2612.22806.pdf)</description>
     </item>
     <item>
-      <title>Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration</title>
-      <link>https://arxiv.org/abs/2612.18396</link>
-      <guid isPermaLink="false">2612.18396</guid>
-      <description>[Trending HF] Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing interfaces tie each demonstration to how it was collected: hardware-matched geometric interfaces such as UMI transfer across robots only when ... (PDF: https://arxiv.org/pdf/2612.18396.pdf)</description>
+      <title>How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation</title>
+      <link>https://arxiv.org/abs/2612.06975</link>
+      <guid isPermaLink="false">2612.06975</guid>
+      <description>[Trending HF] Operation-specific signals for visual KV-cache deletion and precision allocation, rather than a shared attention ranking, enable a training-free method to preserve navigation success at about 18x compression. (PDF: https://arxiv.org/pdf/2612.06975.pdf)</description>
     </item>
     <item>
-      <title>MAGE: Metric Agentic Geometry Estimation using Accidental Rulers</title>
-      <link>https://arxiv.org/abs/2612.17342</link>
-      <guid isPermaLink="false">2612.17342</guid>
-      <description>[Trending HF] An agentic pipeline uses objects with known physical dimensions in images and videos as scale references to curate a large metric depth dataset and train a monocular metric depth model that reduces error on diverse indoor and outdoor benchmarks. (PDF: https://arxiv.org/pdf/2612.17342.pdf)</description>
+      <title>Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions</title>
+      <link>https://arxiv.org/abs/2612.04027</link>
+      <guid isPermaLink="false">2612.04027</guid>
+      <description>[Trending HF] Audio models are increasingly asked for decisions rather than text: which of these labels fits the clip, is this the same speaker, how good is this recording. System One models such as Jev answer such questions in a single forward pass with calibrated probabilities, read from typed output heads, and Qwen-Audio-Jev brought this interface t... (PDF: https://arxiv.org/pdf/2612.04027.pdf)</description>
     </item>
     <item>
-      <title>SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions</title>
-      <link>https://arxiv.org/abs/2612.17741</link>
-      <guid isPermaLink="false">2612.17741</guid>
-      <description>[Trending HF] SwingState evaluates AI forecasting agents on 2026 U.S. midterm elections, showing that prediction market prices outperform all language models and that agent forecasts can be improved by additional search and model pairing. (PDF: https://arxiv.org/pdf/2612.17741.pdf)</description>
+      <title>SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions</title>
+      <link>https://arxiv.org/abs/2607.27955</link>
+      <guid isPermaLink="false">2607.27955</guid>
+      <description>[Trending HF] Scientific processes are often described in heterogeneous article discourse, with details needed for comparison, reproducibility, reuse, and automation dispersed across prose, tables, figures, protocols, and supplementary files. We present SciSchema.org, a multidisciplinary collection of 16 expert-annotated schemas spanning Biology &amp; Biot... (PDF: https://arxiv.org/pdf/2607.27955.pdf)</description>
     </item>
     <item>
-      <title>EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents</title>
-      <link>https://arxiv.org/abs/2612.16826</link>
-      <guid isPermaLink="false">2612.16826</guid>
-      <description>[Trending HF] Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental ... (PDF: https://arxiv.org/pdf/2612.16826.pdf)</description>
+      <title>CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops</title>
+      <link>https://arxiv.org/abs/2612.19911</link>
+      <guid isPermaLink="false">2612.19911</guid>
+      <description>[Trending HF] Consumer laptops can now keep a small and a large language model resident on one GPU, but answering every request with the large model costs 4.6 times more energy. Routers that pick the model from the prompt barely help: across five benchmarks they gain less than 0.6 points over random routing, because for two models of the same family th... (PDF: https://arxiv.org/pdf/2612.19911.pdf)</description>
     </item>
     <item>
-      <title>DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding</title>
-      <link>https://arxiv.org/abs/2612.15199</link>
-      <guid isPermaLink="false">2612.15199</guid>
-      <description>[Trending HF] DejaWorld trains action-conditioned video world models to ground actions using in-context examples, enabling cross-robot learning and adaptation to unseen setups while improving robot task success through action-outcome previews. (PDF: https://arxiv.org/pdf/2612.15199.pdf)</description>
+      <title>Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data</title>
+      <link>https://arxiv.org/abs/2612.19892</link>
+      <guid isPermaLink="false">2612.19892</guid>
+      <description>[Trending HF] Ego-MINT learns a vision-language-action policy from heterogeneous robot and human data by encoding actions and videos into shared behavior tokens, improving multi-task and out-of-distribution robot performance. (PDF: https://arxiv.org/pdf/2612.19892.pdf)</description>
     </item>
     <item>
-      <title>DecisionScore: Exploring Decision Models for Summarization Evaluation</title>
-      <link>https://arxiv.org/abs/2612.15773</link>
-      <guid isPermaLink="false">2612.15773</guid>
-      <description>[Trending HF] A decision-model-based framework for summarization evaluation achieves strong faithfulness and coverage judgments with lower cost and efficient single-pass inference. (PDF: https://arxiv.org/pdf/2612.15773.pdf)</description>
+      <title>Coarse-to-Sparse Diffusion for Efficient Image and Video Generation</title>
+      <link>https://arxiv.org/abs/2612.10446</link>
+      <guid isPermaLink="false">2612.10446</guid>
+      <description>[Trending HF] Diffusion models have been widely used for visual content generation, but self-attention in diffusion transformers scales quadratically with the number of generated tokens, making it substantially more costly to scale to higher resolutions and longer videos. The power-law spectra of images and videos suggest that diffusion models resolve ... (PDF: https://arxiv.org/pdf/2612.10446.pdf)</description>
     </item>
     <item>
-      <title>Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams</title>
-      <link>https://arxiv.org/abs/2612.12697</link>
-      <guid isPermaLink="false">2612.12697</guid>
-      <description>[Trending HF] We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image while preserving the motion and scene. A key challenge is to faithfully follow the motion of each incoming frame while maintaining consistent character appearance across time, achievi... (PDF: https://arxiv.org/pdf/2612.12697.pdf)</description>
+      <title>HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?</title>
+      <link>https://arxiv.org/abs/2612.20086</link>
+      <guid isPermaLink="false">2612.20086</guid>
+      <description>[Trending HF] HighSchoolBench is a multimodal benchmark of 9,856 authentic high school questions across 11 subjects, with a reusable pipeline and evaluation of 22 language and vision-language models showing reasoning models excel on multiple-choice but struggle on open-ended and image-based tasks. (PDF: https://arxiv.org/pdf/2612.20086.pdf)</description>
     </item>
     <item>
-      <title>Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding</title>
-      <link>https://arxiv.org/abs/2612.17323</link>
-      <guid isPermaLink="false">2612.17323</guid>
-      <description>[Trending HF] A framework supervises vision-language models to ground task-driven 3D evidence and reason over it for video spatial question answering, improving accuracy over answer-only training. (PDF: https://arxiv.org/pdf/2612.17323.pdf)</description>
+      <title>Continual Facial Deepfake Detection Using Relative Representations</title>
+      <link>https://arxiv.org/abs/2612.18270</link>
+      <guid isPermaLink="false">2612.18270</guid>
+      <description>[Trending HF] Facial deepfake detection is increasingly challenged by the rapid emergence of new generative models, whose artifacts may differ substantially from those observed during training. While existing detectors often achieve strong closed-set performance, adapting them to new forgery domains can cause catastrophic forgetting. In this work, we f... (PDF: https://arxiv.org/pdf/2612.18270.pdf)</description>
     </item>
     <item>
-      <title>Self-Supervised Camera-Controllable World Models with Latent Transform Attention</title>
-      <link>https://arxiv.org/abs/2612.15909</link>
-      <guid isPermaLink="false">2612.15909</guid>
-      <description>[Trending HF] Latent Transform Attention models latent actions as orthogonal matrices used as relative transformations in attention, yielding compositional camera-controllable video world models trained via reconstruction and transferable to pretrained video diffusion models. (PDF: https://arxiv.org/pdf/2612.15909.pdf)</description>
+      <title>Dual Stream Visual Perception for High-Frame-Rate Video Understanding</title>
+      <link>https://arxiv.org/abs/2612.21727</link>
+      <guid isPermaLink="false">2612.21727</guid>
+      <description>[Trending HF] A dual-stream visual perception framework for Video-LLMs, inspired by ventral and dorsal pathways, interleaves low-frame-rate semantic and high-frame-rate motion streams to improve video comprehension, action recognition, and lip reading. (PDF: https://arxiv.org/pdf/2612.21727.pdf)</description>
     </item>
     <item>
-      <title>Mosaic4D: Ray-Anchored 4D Mesh Generation</title>
-      <link>https://arxiv.org/abs/2612.18685</link>
-      <guid isPermaLink="false">2612.18685</guid>
-      <description>[Trending HF] Mosaic4D generates each video frame in its own camera-ray-anchored tight box and jointly solves all box placements, producing high-quality 4D meshes and scenes that remain accurate under large deformations. (PDF: https://arxiv.org/pdf/2612.18685.pdf)</description>
+      <title>ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling</title>
+      <link>https://arxiv.org/abs/2612.22746</link>
+      <guid isPermaLink="false">2612.22746</guid>
+      <description>[Trending HF] ReWAM provides a unified framework for analyzing how diverse world representations influence autonomous driving planning, compares world-action interaction paradigms, and introduces a training strategy that improves planning while allowing fast action-only inference. (PDF: https://arxiv.org/pdf/2612.22746.pdf)</description>
     </item>
     <item>
-      <title>TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection</title>
-      <link>https://arxiv.org/abs/2612.18922</link>
-      <guid isPermaLink="false">2612.18922</guid>
-      <description>[Trending HF] TRACER detects diverse image forgeries by jointly modeling fine-grained and logical deviations from real-image distributions, achieving strong generalization to unseen synthetic images and videos. (PDF: https://arxiv.org/pdf/2612.18922.pdf)</description>
+      <title>Direct Text-Driven Humanoid Control as Motion Diffusion</title>
+      <link>https://arxiv.org/abs/2612.22772</link>
+      <guid isPermaLink="false">2612.22772</guid>
+      <description>[Trending HF] DIRECT trains a direct text-driven humanoid controller in motion space with a composite denoiser, removing separate tracking policies and enabling efficient, stable, text-aligned one-step generation and zero-shot tracking. (PDF: https://arxiv.org/pdf/2612.22772.pdf)</description>
     </item>
     <item>
-      <title>Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs</title>
-      <link>https://arxiv.org/abs/2612.02471</link>
-      <guid isPermaLink="false">2612.02471</guid>
-      <description>[Trending HF] Language models&#x27; decisions to keep, revise, or reject candidate proofs are influenced by fabricated error or success reports, and their initial choices do not always predict final proof correctness. (PDF: https://arxiv.org/pdf/2612.02471.pdf)</description>
+      <title>Agent Memory Scaling Laws for Verified Trainium Kernel Generation</title>
+      <link>https://arxiv.org/abs/2612.04978</link>
+      <guid isPermaLink="false">2612.04978</guid>
+      <description>[Trending HF] In verified coding-agent tasks, task-relevant in-context curricula reduce search cost and improve solve rates, with a likelihood-based score predicting downstream speedup. (PDF: https://arxiv.org/pdf/2612.04978.pdf)</description>
     </item>
     <item>
-      <title>Config2Weights: Generating LLM Initializations from Architecture Configurations</title>
-      <link>https://arxiv.org/abs/2612.18451</link>
-      <guid isPermaLink="false">2612.18451</guid>
-      <description>[Trending HF] Config2Weights is a generative initialization framework that uses pretrained LLM weights and architecture/task conditioning to synthesize initial weights for new models, improving training and enabling functional policies without fine-tuning. (PDF: https://arxiv.org/pdf/2612.18451.pdf)</description>
+      <title>MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation</title>
+      <link>https://arxiv.org/abs/2612.17933</link>
+      <guid isPermaLink="false">2612.17933</guid>
+      <description>[Trending HF] The strongest reasoning models are served as black boxes that expose neither token probabilities nor their chains of thought, so distilling them usually means fine-tuning a student on text it did not generate. For a student that already thinks step by step, off-policy imitation disrupts its reasoning process, whereas on-policy self-distil... (PDF: https://arxiv.org/pdf/2612.17933.pdf)</description>
     </item>
     <item>
-      <title>Not Where You Think: Which Steps Matter to Robot Policies</title>
-      <link>https://arxiv.org/abs/2612.03212</link>
-      <guid isPermaLink="false">2612.03212</guid>
-      <description>[Trending HF] In closed-loop vision-language-action and world action models, errors before contact are more costly than at grasp, and corrections are hardest at grasp because the gripper closes before alignment. (PDF: https://arxiv.org/pdf/2612.03212.pdf)</description>
+      <title>Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL</title>
+      <link>https://arxiv.org/abs/2612.18291</link>
+      <guid isPermaLink="false">2612.18291</guid>
+      <description>[Trending HF] Reinforcement-learning post-training can be performed end to end in a model&#x27;s released low-precision format by replacing round-to-nearest weight synchronization with stochastic rounding, matching 16-bit training while reducing memory and increasing decoding speed. (PDF: https://arxiv.org/pdf/2612.18291.pdf)</description>
     </item>
     <item>
-      <title>PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?</title>
-      <link>https://arxiv.org/abs/2612.13924</link>
-      <guid isPermaLink="false">2612.13924</guid>
-      <description>[Trending HF] When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the ad... (PDF: https://arxiv.org/pdf/2612.13924.pdf)</description>
+      <title>OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport</title>
+      <link>https://arxiv.org/abs/2612.16641</link>
+      <guid isPermaLink="false">2612.16641</guid>
+      <description>[Trending HF] OT-steering uses optimal transport to steer particle-based diffusion and flow-matching generation toward reward-tilted distributions while preserving particle geometry, improving quality across several models. (PDF: https://arxiv.org/pdf/2612.16641.pdf)</description>
     </item>
     <item>
-      <title>Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views</title>
-      <link>https://arxiv.org/abs/2612.16782</link>
-      <guid isPermaLink="false">2612.16782</guid>
-      <description>[Trending HF] Grog3D grounds a voxel-based 3D generator in points from a feed-forward reconstructor to produce complete textured scene meshes from unposed images and generalize to real captures. (PDF: https://arxiv.org/pdf/2612.16782.pdf)</description>
+      <title>Auditing Rank-Based Evaluation with Finite Reference Banks</title>
+      <link>https://arxiv.org/abs/2612.21959</link>
+      <guid isPermaLink="false">2612.21959</guid>
+      <description>[Trending HF] An earthquake rank test is audited for unsupported catalogs, revealing invalidity from sparse spatial support and grid refinement, with a derived support diagnostic and applications to anomaly detection and posterior inference. (PDF: https://arxiv.org/pdf/2612.21959.pdf)</description>
     </item>
     <item>
-      <title>Can AI Agents Repair Patient World Models?</title>
-      <link>https://arxiv.org/abs/2612.13763</link>
-      <guid isPermaLink="false">2612.13763</guid>
-      <description>[Trending HF] AI agents that edit a patient world model&#x27;s weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated intensive care units with known drug effects, Claude and Codex edited trained models, without gradients or the truth, to correct their predicted... (PDF: https://arxiv.org/pdf/2612.13763.pdf)</description>
+      <title>RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales</title>
+      <link>https://arxiv.org/abs/2612.19103</link>
+      <guid isPermaLink="false">2612.19103</guid>
+      <description>[Trending HF] TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar plateaus earlier than narrative consistency. Whether that order holds in Arabic is less clear: clitic attachment, gender agreement, and positional orthography make even the surface string costly ... (PDF: https://arxiv.org/pdf/2612.19103.pdf)</description>
     </item>
   </channel>
 </rss>
