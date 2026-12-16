@@ -28,9 +28,9 @@
     "bibtex": "digests/2026-12-15.bib"
   },
   "2026-12-16": {
-    "count": 50,
+    "count": 49,
     "hf_count": 25,
-    "code_count": 2,
+    "code_count": 9,
     "markdown": "digests/2026-12-16.md",
     "bibtex": "digests/2026-12-16.bib"
   }
