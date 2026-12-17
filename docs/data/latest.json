@@ -1,1398 +1,1324 @@
 {
-  "updated_at": "2026-12-16",
-  "total": 49,
+  "updated_at": "2026-12-17",
+  "total": 45,
   "hf_count": 25,
-  "code_count": 9,
+  "code_count": 1,
   "papers": [
     {
-      "id": "2612.22573",
+      "id": "2612.11568",
       "source": "Hugging Face Daily",
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
       "authors": [
-        "Yao Zhang",
-        "Shijie Lian",
-        "Bin Yu",
-        "Haishan Liu",
-        "Changti Wu"
+        "Yang Liu",
+        "Bo Wang",
+        "Enxi Wang",
+        "Luozhijie Jin",
+        "Yuqian Yao"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
-      "published": "2026-12-14",
-      "upvotes": 200,
+      "published": "2026-12-07",
+      "upvotes": 91,
       "keywords": [
-        "visual encoders",
-        "latent prediction",
-        "360° panoramic geometry",
-        "equirectangular grid",
-        "ray correspondence"
+        "User Attention Prediction",
+        "large language models",
+        "LLMs",
+        "supervised fine-tuning",
+        "catastrophic forgetting"
       ],
-      "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
-      "abs_url": "https://arxiv.org/abs/2612.22573",
-      "pdf_url": "https://arxiv.org/pdf/2612.22573.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.22573",
+      "summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
+      "abs_url": "https://arxiv.org/abs/2612.11568",
+      "pdf_url": "https://arxiv.org/pdf/2612.11568.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.11568",
       "code_url": null,
-      "bibtex": "@article{zhang2026_2612_22573,\n  title={360°-JEPA: Latent Prediction Is All You Need},\n  author={Yao Zhang and Shijie Lian and Bin Yu and Haishan Liu and Changti Wu},\n  journal={arXiv preprint arXiv:2612.22573},\n  year={2026},\n  url={https://arxiv.org/abs/2612.22573}\n}",
+      "bibtex": "@article{liu2026_2612_11568,\n  title={What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction},\n  author={Yang Liu and Bo Wang and Enxi Wang and Luozhijie Jin and Yuqian Yao},\n  journal={arXiv preprint arXiv:2612.11568},\n  year={2026},\n  url={https://arxiv.org/abs/2612.11568}\n}",
+      "matched_topics": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "2612.25958",
+      "source": "Hugging Face Daily",
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "authors": [
+        "Lionel Deng",
+        "Muyuan Lin",
+        "Jason Chen",
+        "Muyao Chen",
+        "Xiran Chen"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-16",
+      "upvotes": 52,
+      "keywords": [],
+      "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimo...",
+      "abs_url": "https://arxiv.org/abs/2612.25958",
+      "pdf_url": "https://arxiv.org/pdf/2612.25958.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.25958",
+      "code_url": null,
+      "bibtex": "@article{deng2026_2612_25958,\n  title={Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation},\n  author={Lionel Deng and Muyuan Lin and Jason Chen and Muyao Chen and Xiran Chen},\n  journal={arXiv preprint arXiv:2612.25958},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25958}\n}",
+      "matched_topics": [
+        "Multimodal"
+      ]
+    },
+    {
+      "id": "2612.26075",
+      "source": "Hugging Face Daily",
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "authors": [
+        "Junwei Chen",
+        "Jinrui Zhang",
+        "Zhiyuan Qi",
+        "Lei Zhang"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-16",
+      "upvotes": 40,
+      "keywords": [
+        "streaming video understanding",
+        "multimodal large language models",
+        "memory budget",
+        "historical memory",
+        "recent frames"
+      ],
+      "summary": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory.",
+      "abs_url": "https://arxiv.org/abs/2612.26075",
+      "pdf_url": "https://arxiv.org/pdf/2612.26075.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.26075",
+      "code_url": null,
+      "bibtex": "@article{chen2026_2612_26075,\n  title={Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation},\n  author={Junwei Chen and Jinrui Zhang and Zhiyuan Qi and Lei Zhang},\n  journal={arXiv preprint arXiv:2612.26075},\n  year={2026},\n  url={https://arxiv.org/abs/2612.26075}\n}",
       "matched_topics": []
     },
     {
-      "id": "2612.22951",
+      "id": "2612.21769",
       "source": "Hugging Face Daily",
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
       "authors": [
-        "Canyu Zhao",
-        "Xunzhi Xiang",
-        "Zhu Yu",
-        "Wenbo Hu",
-        "Kunhao Liu"
+        "Joowon Kim",
+        "Jung Hyun Lee",
+        "Joonsuk Park",
+        "Eunho Yang",
+        "Jeonghoon Kim"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-15",
+      "upvotes": 36,
+      "keywords": [
+        "Autoregressive image generators",
+        "vector-quantized tokenizer",
+        "discrete tokens",
+        "nearest-code assignment",
+        "codebook"
+      ],
+      "summary": "Pull-Push Vector Quantization replaces auxiliary codebook and commitment losses by passing reconstruction gradients to all codes through a Gaussian kernel, improving VQ tokenizer training and autoregressive image generation.",
+      "abs_url": "https://arxiv.org/abs/2612.21769",
+      "pdf_url": "https://arxiv.org/pdf/2612.21769.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.21769",
+      "code_url": null,
+      "bibtex": "@article{kim2026_2612_21769,\n  title={Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses},\n  author={Joowon Kim and Jung Hyun Lee and Joonsuk Park and Eunho Yang and Jeonghoon Kim},\n  journal={arXiv preprint arXiv:2612.21769},\n  year={2026},\n  url={https://arxiv.org/abs/2612.21769}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.26709",
+      "source": "Hugging Face Daily",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "authors": [
+        "Yaqi Zhao",
+        "Zeyue Tian",
+        "Lin Wang",
+        "Mingzhe Zheng",
+        "Mengtian Li"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-16",
+      "upvotes": 32,
+      "keywords": [],
+      "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We ...",
+      "abs_url": "https://arxiv.org/abs/2612.26709",
+      "pdf_url": "https://arxiv.org/pdf/2612.26709.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.26709",
+      "code_url": null,
+      "bibtex": "@article{zhao2026_2612_26709,\n  title={AuraWorld: An Agent Harness for Self-Evolving Code to World},\n  author={Yaqi Zhao and Zeyue Tian and Lin Wang and Mingzhe Zheng and Mengtian Li},\n  journal={arXiv preprint arXiv:2612.26709},\n  year={2026},\n  url={https://arxiv.org/abs/2612.26709}\n}",
+      "matched_topics": [
+        "Agent",
+        "Diffusion"
+      ]
+    },
+    {
+      "id": "2612.23913",
+      "source": "Hugging Face Daily",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "authors": [
+        "Ziyu Shan",
+        "Xiao Ma",
+        "Gaoyuan Wu",
+        "Dikai Liu",
+        "Yatian Pang"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-15",
+      "upvotes": 29,
+      "keywords": [
+        "World-action models (WAMs)",
+        "video world model",
+        "latent states",
+        "motion priors",
+        "policy"
+      ],
+      "summary": "Cosmos-Latent-Policy uses a lightweight latent gateway and action expert within a frozen video world model to enable efficient robotic control without video generation, achieving strong simulated and real-world performance.",
+      "abs_url": "https://arxiv.org/abs/2612.23913",
+      "pdf_url": "https://arxiv.org/pdf/2612.23913.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.23913",
+      "code_url": null,
+      "bibtex": "@article{shan2026_2612_23913,\n  title={Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space},\n  author={Ziyu Shan and Xiao Ma and Gaoyuan Wu and Dikai Liu and Yatian Pang},\n  journal={arXiv preprint arXiv:2612.23913},\n  year={2026},\n  url={https://arxiv.org/abs/2612.23913}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2611.09218",
+      "source": "Hugging Face Daily",
+      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+      "authors": [
+        "Yuhao Tan",
+        "Hanyun Jiang",
+        "Fangkai Yang",
+        "Yuan Yao",
+        "Taolue Chen"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
       "published": "2026-12-14",
-      "upvotes": 56,
-      "keywords": [
-        "agentic world model",
-        "coding agents",
-        "streaming video model",
-        "video priors",
-        "2D boxes"
-      ],
-      "summary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
-      "abs_url": "https://arxiv.org/abs/2612.22951",
-      "pdf_url": "https://arxiv.org/pdf/2612.22951.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.22951",
+      "upvotes": 25,
+      "keywords": [],
+      "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs expose new difficulties that offline-optimized harnesses may not address. To study ...",
+      "abs_url": "https://arxiv.org/abs/2611.09218",
+      "pdf_url": "https://arxiv.org/pdf/2611.09218.pdf",
+      "hf_url": "https://huggingface.co/papers/2611.09218",
       "code_url": null,
-      "bibtex": "@article{zhao2026_2612_22951,\n  title={Just-in-Time Worlds: An Agentic World Model That Grows Where You Go},\n  author={Canyu Zhao and Xunzhi Xiang and Zhu Yu and Wenbo Hu and Kunhao Liu},\n  journal={arXiv preprint arXiv:2612.22951},\n  year={2026},\n  url={https://arxiv.org/abs/2612.22951}\n}",
+      "bibtex": "@article{tan2026_2611_09218,\n  title={BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization},\n  author={Yuhao Tan and Hanyun Jiang and Fangkai Yang and Yuan Yao and Taolue Chen},\n  journal={arXiv preprint arXiv:2611.09218},\n  year={2026},\n  url={https://arxiv.org/abs/2611.09218}\n}",
       "matched_topics": [
         "Agent"
       ]
     },
     {
-      "id": "2612.13532",
+      "id": "2612.26190",
       "source": "Hugging Face Daily",
-      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
       "authors": [
-        "Moyang Liu",
-        "Chen Gao",
-        "Yuhang Zheng",
-        "Yujie Zang",
-        "Qingda Hu"
+        "Seohyun Lee",
+        "Dohwan Ko",
+        "Jihwan Park",
+        "Jinyoung Park",
+        "Sihyeon Kim"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
-      "published": "2026-12-08",
-      "upvotes": 27,
+      "published": "2026-12-16",
+      "upvotes": 18,
       "keywords": [
-        "vision-tactile-language-action dataset",
-        "multimodal trajectories",
-        "contact behaviors",
-        "hierarchical visuo-tactile world action modeling",
-        "tactile feedback loop"
+        "Video Large Language Models (VideoLLMs)",
+        "agentic pipelines",
+        "LLM-based agents",
+        "self-evolving agentic data engine",
+        "video collection"
       ],
-      "summary": "A large-scale vision-tactile-language-action dataset and a hierarchical visuo-tactile world action model with tactile feedback at execution and prediction levels improve real-world manipulation success, robustness, and generalization.",
-      "abs_url": "https://arxiv.org/abs/2612.13532",
-      "pdf_url": "https://arxiv.org/pdf/2612.13532.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.13532",
+      "summary": "VideoFoundry is a self-evolving agentic data engine that automates video collection and annotation using verifier feedback to improve target VideoLLM performance across diverse domains, outperforming human annotation at lower cost and faster speed.",
+      "abs_url": "https://arxiv.org/abs/2612.26190",
+      "pdf_url": "https://arxiv.org/pdf/2612.26190.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.26190",
       "code_url": null,
-      "bibtex": "@article{liu2026_2612_13532,\n  title={Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation},\n  author={Moyang Liu and Chen Gao and Yuhang Zheng and Yujie Zang and Qingda Hu},\n  journal={arXiv preprint arXiv:2612.13532},\n  year={2026},\n  url={https://arxiv.org/abs/2612.13532}\n}",
-      "matched_topics": []
+      "bibtex": "@article{lee2026_2612_26190,\n  title={VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation},\n  author={Seohyun Lee and Dohwan Ko and Jihwan Park and Jinyoung Park and Sihyeon Kim},\n  journal={arXiv preprint arXiv:2612.26190},\n  year={2026},\n  url={https://arxiv.org/abs/2612.26190}\n}",
+      "matched_topics": [
+        "LLM",
+        "Agent"
+      ]
     },
     {
-      "id": "2612.23625",
+      "id": "2612.23105",
       "source": "Hugging Face Daily",
-      "title": "Finding scientific opportunities for artificial intelligence",
+      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
       "authors": [
-        "Zhongxiang Sun",
-        "Jiahao Zhao",
-        "Haolang Lu",
-        "Jiayuan Ding",
-        "Qi Li"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-15",
-      "upvotes": 19,
-      "keywords": [],
-      "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research pla...",
-      "abs_url": "https://arxiv.org/abs/2612.23625",
-      "pdf_url": "https://arxiv.org/pdf/2612.23625.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.23625",
-      "code_url": null,
-      "bibtex": "@article{sun2026_2612_23625,\n  title={Finding scientific opportunities for artificial intelligence},\n  author={Zhongxiang Sun and Jiahao Zhao and Haolang Lu and Jiayuan Ding and Qi Li},\n  journal={arXiv preprint arXiv:2612.23625},\n  year={2026},\n  url={https://arxiv.org/abs/2612.23625}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.15996",
-      "source": "Hugging Face Daily",
-      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
-      "authors": [
-        "Sohyun An",
-        "Jieyu Lin",
-        "Anxhelo Diko",
-        "Ziyun Li",
-        "Vikas Natesh"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-10",
-      "upvotes": 15,
-      "keywords": [
-        "Vision-Language-Action (VLA) models",
-        "multi-view processing",
-        "visual encoding",
-        "visual tokens",
-        "Vision-Language Model (VLM)"
-      ],
-      "summary": "EE-VLA assigns lightweight visual experts to additional camera views, producing compact tokens for action generation and reducing computation while matching or improving robotic manipulation performance.",
-      "abs_url": "https://arxiv.org/abs/2612.15996",
-      "pdf_url": "https://arxiv.org/pdf/2612.15996.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.15996",
-      "code_url": null,
-      "bibtex": "@article{an2026_2612_15996,\n  title={Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models},\n  author={Sohyun An and Jieyu Lin and Anxhelo Diko and Ziyun Li and Vikas Natesh},\n  journal={arXiv preprint arXiv:2612.15996},\n  year={2026},\n  url={https://arxiv.org/abs/2612.15996}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.24999",
-      "source": "Hugging Face Daily",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "authors": [
-        "Yunsong Zhou",
-        "Kailin Li",
-        "Xiaosong Jia",
-        "Xuekun Jiang",
-        "Hangxu Liu"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-15",
-      "upvotes": 13,
-      "keywords": [
-        "multi-fingered dexterous hands",
-        "embodied manipulation",
-        "simulation-based reinforcement learning",
-        "learning from demonstration",
-        "foundation models"
-      ],
-      "summary": "Dexterous manipulation systems can be organized into task decision-making, motion generation, and contact execution layers, with contact execution and contact data emerging as the key bottleneck for future progress.",
-      "abs_url": "https://arxiv.org/abs/2612.24999",
-      "pdf_url": "https://arxiv.org/pdf/2612.24999.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.24999",
-      "code_url": null,
-      "bibtex": "@article{zhou2026_2612_24999,\n  title={Hierarchical Policy Learning for Dexterous Manipulation: Status and Future},\n  author={Yunsong Zhou and Kailin Li and Xiaosong Jia and Xuekun Jiang and Hangxu Liu},\n  journal={arXiv preprint arXiv:2612.24999},\n  year={2026},\n  url={https://arxiv.org/abs/2612.24999}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.24502",
-      "source": "Hugging Face Daily",
-      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
-      "authors": [
-        "Kaichen Zhang",
-        "Wei Liu",
-        "Wei Huang",
-        "Peixian Chen",
-        "Weibo Gu"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-15",
-      "upvotes": 10,
-      "keywords": [
-        "codec-based omni VLM",
-        "offline video QA",
-        "streaming audio-visual interaction",
-        "visual tiles",
-        "aligned audio"
-      ],
-      "summary": "TileStream, a codec-based omni vision-language model, interleaves visual tiles, aligned audio, and text in causal one-second windows and uses codec bitcost to set spatial granularity, enabling efficient offline video QA and streaming audio-visual interaction with fewer visual tokens.",
-      "abs_url": "https://arxiv.org/abs/2612.24502",
-      "pdf_url": "https://arxiv.org/pdf/2612.24502.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.24502",
-      "code_url": null,
-      "bibtex": "@article{zhang2026_2612_24502,\n  title={TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding},\n  author={Kaichen Zhang and Wei Liu and Wei Huang and Peixian Chen and Weibo Gu},\n  journal={arXiv preprint arXiv:2612.24502},\n  year={2026},\n  url={https://arxiv.org/abs/2612.24502}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.21700",
-      "source": "Hugging Face Daily",
-      "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
-      "authors": [
-        "Zhengyang Liang",
-        "Ming Li",
-        "Kun Zhu",
-        "Lizi Liao"
+        "Shuai Liu",
+        "Jiawei Gu",
+        "Li Siyao",
+        "Lingdong Kong",
+        "Jingkang Yang"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
       "published": "2026-12-14",
+      "upvotes": 16,
+      "keywords": [
+        "vision-language model (VLM)",
+        "vision-language-action (VLA) model",
+        "agentic robotic systems",
+        "context conditioning",
+        "perception"
+      ],
+      "summary": "For vision-language-action models, passing concise, action-relevant information that the policy cannot see or infer and matching training context to deployment context improves robotic task success.",
+      "abs_url": "https://arxiv.org/abs/2612.23105",
+      "pdf_url": "https://arxiv.org/pdf/2612.23105.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.23105",
+      "code_url": null,
+      "bibtex": "@article{liu2026_2612_23105,\n  title={What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models},\n  author={Shuai Liu and Jiawei Gu and Li Siyao and Lingdong Kong and Jingkang Yang},\n  journal={arXiv preprint arXiv:2612.23105},\n  year={2026},\n  url={https://arxiv.org/abs/2612.23105}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.26249",
+      "source": "Hugging Face Daily",
+      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+      "authors": [
+        "Junsong Zhang",
+        "Ziyang Wang",
+        "Zhijie Shen",
+        "Yinxi He",
+        "Chunyu Lin"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-16",
+      "upvotes": 11,
+      "keywords": [
+        "multimodal model",
+        "prompt-guided generation",
+        "equirectangular projection (ERP)",
+        "ERP canvas",
+        "panoramic vision tasks"
+      ],
+      "summary": "Lorikeet unifies 13 panoramic photography, perception, and editing tasks in a single multimodal framework that accepts both unstitched dual-fisheye and equirectangular inputs and uses prompt-guided generation and view-consistent text generation without task-specific heads or adapters.",
+      "abs_url": "https://arxiv.org/abs/2612.26249",
+      "pdf_url": "https://arxiv.org/pdf/2612.26249.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.26249",
+      "code_url": null,
+      "bibtex": "@article{zhang2026_2612_26249,\n  title={Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing},\n  author={Junsong Zhang and Ziyang Wang and Zhijie Shen and Yinxi He and Chunyu Lin},\n  journal={arXiv preprint arXiv:2612.26249},\n  year={2026},\n  url={https://arxiv.org/abs/2612.26249}\n}",
+      "matched_topics": [
+        "Multimodal"
+      ]
+    },
+    {
+      "id": "2612.10899",
+      "source": "Hugging Face Daily",
+      "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+      "authors": [
+        "Cheng Wan",
+        "Yongsen Mao",
+        "Zhiyang Dou",
+        "Haiping Wang",
+        "Yiheng Zhang"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-07",
       "upvotes": 8,
       "keywords": [],
-      "summary": "Video understanding systems answer questions about individual videos and retrieve evidence across large collections. Learning from educational collections requires coherent, illustrated resources that connect dispersed knowledge. Generating such reports presents two challenges: organizing this dispersed knowledge and recovering fine-grain...",
-      "abs_url": "https://arxiv.org/abs/2612.21700",
-      "pdf_url": "https://arxiv.org/pdf/2612.21700.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.21700",
+      "summary": "Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observations, leading to frequent spatial inconsistency, missing details, and physical implausibility. Specialized 3D modules can help bridge this 2D-3...",
+      "abs_url": "https://arxiv.org/abs/2612.10899",
+      "pdf_url": "https://arxiv.org/pdf/2612.10899.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.10899",
       "code_url": null,
-      "bibtex": "@article{liang2026_2612_21700,\n  title={Connecting the Dots: Turning Video Collections into Illustrated Learning Reports},\n  author={Zhengyang Liang and Ming Li and Kun Zhu and Lizi Liao},\n  journal={arXiv preprint arXiv:2612.21700},\n  year={2026},\n  url={https://arxiv.org/abs/2612.21700}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.24625",
-      "source": "Hugging Face Daily",
-      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
-      "authors": [
-        "Enhao Huang",
-        "Kaichun Hu",
-        "Yiming Li",
-        "Mengze Hong",
-        "Di Jiang"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-15",
-      "upvotes": 7,
-      "keywords": [],
-      "summary": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the model pick one version, overwrite older entries with newer ones,...",
-      "abs_url": "https://arxiv.org/abs/2612.24625",
-      "pdf_url": "https://arxiv.org/pdf/2612.24625.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.24625",
-      "code_url": "https://github.com/EonHao/CertMem",
-      "bibtex": "@article{huang2026_2612_24625,\n  title={CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers},\n  author={Enhao Huang and Kaichun Hu and Yiming Li and Mengze Hong and Di Jiang},\n  journal={arXiv preprint arXiv:2612.24625},\n  year={2026},\n  url={https://arxiv.org/abs/2612.24625}\n}",
-      "matched_topics": [
-        "LLM",
-        "Agent"
-      ]
-    },
-    {
-      "id": "2612.24271",
-      "source": "Hugging Face Daily",
-      "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
-      "authors": [
-        "Zhihao Xie",
-        "Yuanhao Wang",
-        "Jingxin Wang",
-        "Yuxin Cheng",
-        "Ziyang Ye"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-15",
-      "upvotes": 7,
-      "keywords": [
-        "World-Action Models",
-        "pretrained video generators",
-        "robot manipulation",
-        "pixel-level future prediction",
-        "visual distribution shifts"
-      ],
-      "summary": "DRAWAM uses learnable action queries to match latent action targets from a pretrained Unified Latent Action Model, separating physical dynamics from visual appearance and improving robot manipulation under distribution shifts.",
-      "abs_url": "https://arxiv.org/abs/2612.24271",
-      "pdf_url": "https://arxiv.org/pdf/2612.24271.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.24271",
-      "code_url": null,
-      "bibtex": "@article{xie2026_2612_24271,\n  title={From States to Transitions: Revisiting Representation Alignment in World-Action Models},\n  author={Zhihao Xie and Yuanhao Wang and Jingxin Wang and Yuxin Cheng and Ziyang Ye},\n  journal={arXiv preprint arXiv:2612.24271},\n  year={2026},\n  url={https://arxiv.org/abs/2612.24271}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.24370",
-      "source": "Hugging Face Daily",
-      "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
-      "authors": [
-        "Jingyi Liu",
-        "Ge-Peng Ji",
-        "Yulian Wu",
-        "Chong-Chong He",
-        "Salman Khan"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-14",
-      "upvotes": 7,
-      "keywords": [
-        "world model",
-        "recursive update-predict loop",
-        "bounded memory layer",
-        "short-term buffering",
-        "long-term consolidation"
-      ],
-      "summary": "AstroWM is an astronomical world model that forecasts transients by using a bounded memory and self-consistency constraints on latent dynamics, achieving superior performance on Zwicky Transient Facility benchmark tasks.",
-      "abs_url": "https://arxiv.org/abs/2612.24370",
-      "pdf_url": "https://arxiv.org/pdf/2612.24370.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.24370",
-      "code_url": null,
-      "bibtex": "@article{liu2026_2612_24370,\n  title={AstroWM: Recursive World Modeling for Astronomical Transient Forecasting},\n  author={Jingyi Liu and Ge-Peng Ji and Yulian Wu and Chong-Chong He and Salman Khan},\n  journal={arXiv preprint arXiv:2612.24370},\n  year={2026},\n  url={https://arxiv.org/abs/2612.24370}\n}",
-      "matched_topics": [
-        "Benchmark"
-      ]
-    },
-    {
-      "id": "2612.12933",
-      "source": "Hugging Face Daily",
-      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
-      "authors": [
-        "Jiang Wu",
-        "Yutong Song",
-        "Hongbo Wang",
-        "Guanghe Cao",
-        "Jeff Lei Liang"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-08",
-      "upvotes": 7,
-      "keywords": [],
-      "summary": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW. We address this issue with a simple, hyperparameter-free multi-scale attention initialization based on the Pois...",
-      "abs_url": "https://arxiv.org/abs/2612.12933",
-      "pdf_url": "https://arxiv.org/pdf/2612.12933.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.12933",
-      "code_url": null,
-      "bibtex": "@article{wu2026_2612_12933,\n  title={Poisson-Kernel Attention Initialization for Sparse MoE Pretraining},\n  author={Jiang Wu and Yutong Song and Hongbo Wang and Guanghe Cao and Jeff Lei Liang},\n  journal={arXiv preprint arXiv:2612.12933},\n  year={2026},\n  url={https://arxiv.org/abs/2612.12933}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.15111",
-      "source": "Hugging Face Daily",
-      "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
-      "authors": [
-        "Karam Daaboul",
-        "Viktor Wiberg",
-        "Erik Wallin",
-        "Daniel Lindmark",
-        "Anna Johansson"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-09",
-      "upvotes": 6,
-      "keywords": [],
-      "summary": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact, and material deformation. Integrating such models into learning environments, however, demands expertise in both computational physics and robotics. AGX Cave is a framework that connects physics-based simulation with co...",
-      "abs_url": "https://arxiv.org/abs/2612.15111",
-      "pdf_url": "https://arxiv.org/pdf/2612.15111.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.15111",
-      "code_url": "https://github.com/Algoryx/agxcave",
-      "bibtex": "@article{daaboul2026_2612_15111,\n  title={AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots},\n  author={Karam Daaboul and Viktor Wiberg and Erik Wallin and Daniel Lindmark and Anna Johansson},\n  journal={arXiv preprint arXiv:2612.15111},\n  year={2026},\n  url={https://arxiv.org/abs/2612.15111}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.24280",
-      "source": "Hugging Face Daily",
-      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
-      "authors": [
-        "Enhao Huang",
-        "Nanjun Zhou",
-        "Yiming Li",
-        "Mengze Hong",
-        "Benying Tan"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-15",
-      "upvotes": 6,
-      "keywords": [
-        "LLM multi-agent systems",
-        "hidden-profile trap",
-        "echo dependence",
-        "back-channel",
-        "8-byte fingerprints"
-      ],
-      "summary": "A training-free back-channel that reveals which facts each agent lacks prevents LLM multi-agent systems from over-weighting shared information, greatly improving decision accuracy and scalability.",
-      "abs_url": "https://arxiv.org/abs/2612.24280",
-      "pdf_url": "https://arxiv.org/pdf/2612.24280.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.24280",
-      "code_url": "https://github.com/EonHao/AgentEcho",
-      "bibtex": "@article{huang2026_2612_24280,\n  title={More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows},\n  author={Enhao Huang and Nanjun Zhou and Yiming Li and Mengze Hong and Benying Tan},\n  journal={arXiv preprint arXiv:2612.24280},\n  year={2026},\n  url={https://arxiv.org/abs/2612.24280}\n}",
-      "matched_topics": [
-        "LLM",
-        "Agent"
-      ]
-    },
-    {
-      "id": "2612.24780",
-      "source": "Hugging Face Daily",
-      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-      "authors": [
-        "Fanfan Liu",
-        "Youyang Yin",
-        "Mingxin Huang",
-        "Jinyue Chen",
-        "Xin Zhao"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-15",
-      "upvotes": 6,
-      "keywords": [
-        "Mixture-of-Experts (MoE)",
-        "active parameters",
-        "fine-grained visual perception",
-        "explicit visual logic",
-        "quality-guided recursive improvement framework"
-      ],
-      "summary": "Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that converts complex visual scenes into structured SVG representations through fine-grained visual perception, explicit visual logic, and a quality-guided recursive improvement framework.",
-      "abs_url": "https://arxiv.org/abs/2612.24780",
-      "pdf_url": "https://arxiv.org/pdf/2612.24780.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.24780",
-      "code_url": null,
-      "bibtex": "@article{liu2026_2612_24780,\n  title={Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything},\n  author={Fanfan Liu and Youyang Yin and Mingxin Huang and Jinyue Chen and Xin Zhao},\n  journal={arXiv preprint arXiv:2612.24780},\n  year={2026},\n  url={https://arxiv.org/abs/2612.24780}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.24932",
-      "source": "Hugging Face Daily",
-      "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
-      "authors": [
-        "Hao Wu"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-15",
-      "upvotes": 4,
-      "keywords": [
-        "Delta N-gram",
-        "language model",
-        "sparse N-gram table",
-        "forward passes",
-        "frozen backbone weights"
-      ],
-      "summary": "A frozen language model can write facts into sparse N-gram tables and retrieve them by using autoregressive generation as the memory address, improving memory question answering without updating backbone weights.",
-      "abs_url": "https://arxiv.org/abs/2612.24932",
-      "pdf_url": "https://arxiv.org/pdf/2612.24932.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.24932",
-      "code_url": null,
-      "bibtex": "@article{wu2026_2612_24932,\n  title={Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory},\n  author={Hao Wu},\n  journal={arXiv preprint arXiv:2612.24932},\n  year={2026},\n  url={https://arxiv.org/abs/2612.24932}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.21921",
-      "source": "Hugging Face Daily",
-      "title": "Fish Audio Automatic Turn Detection Technical Report",
-      "authors": [
-        "Yifan Cheng",
-        "Shijia Liao",
-        "Jiahua Liu",
-        "Qingzheng Wang",
-        "Chang Zeng"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-14",
-      "upvotes": 3,
-      "keywords": [
-        "automatic turn detection",
-        "streaming turn detector",
-        "voice-agent pipelines",
-        "causal audio encoder",
-        "hybrid language-model backbone"
-      ],
-      "summary": "Fish Audio Automatic Turn Detection is an open-weight multilingual streaming turn detector that uses a causal audio encoder and hybrid language-model backbone to decide when a voice agent should speak, wait, or yield during conversations.",
-      "abs_url": "https://arxiv.org/abs/2612.21921",
-      "pdf_url": "https://arxiv.org/pdf/2612.21921.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.21921",
-      "code_url": "https://huggingface.co/fishaudio/realtime1-mini-atd",
-      "bibtex": "@article{cheng2026_2612_21921,\n  title={Fish Audio Automatic Turn Detection Technical Report},\n  author={Yifan Cheng and Shijia Liao and Jiahua Liu and Qingzheng Wang and Chang Zeng},\n  journal={arXiv preprint arXiv:2612.21921},\n  year={2026},\n  url={https://arxiv.org/abs/2612.21921}\n}",
+      "bibtex": "@article{wan2026_2612_10899,\n  title={Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction},\n  author={Cheng Wan and Yongsen Mao and Zhiyang Dou and Haiping Wang and Yiheng Zhang},\n  journal={arXiv preprint arXiv:2612.10899},\n  year={2026},\n  url={https://arxiv.org/abs/2612.10899}\n}",
       "matched_topics": [
         "Agent"
       ]
     },
     {
-      "id": "2612.24195",
+      "id": "2612.27215",
       "source": "Hugging Face Daily",
-      "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
       "authors": [
-        "Dara Varam",
-        "Taraneh Aminosharieh Najafi",
-        "David Atienza"
+        "Chao Liu",
+        "Ying Shen",
+        "Shaowei Liu",
+        "Julius Berner",
+        "Amirmojtaba Sabour"
       ],
       "categories": [
-        "Trending HF"
+        "Trending HF",
+        "cs.CV",
+        "cs.LG"
       ],
       "domain": "Trending HF",
-      "published": "2026-12-15",
-      "upvotes": 3,
+      "published": "2026-12-16",
+      "upvotes": 7,
       "keywords": [
-        "3D human mesh recovery",
-        "SAM 3D Body",
-        "Fast SAM 3D Body",
-        "single-decoder design",
-        "hand decoder"
+        "autoregressive",
+        "few-step video diffusion models",
+        "low-latency streaming",
+        "key-value (KV) cache",
+        "causal generation"
       ],
-      "summary": "UniBody unifies body and hand estimation into a single decoder, enabling faster and more energy-efficient multi-person 3D human mesh recovery while maintaining accuracy.",
-      "abs_url": "https://arxiv.org/abs/2612.24195",
-      "pdf_url": "https://arxiv.org/pdf/2612.24195.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.24195",
+      "summary": "Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector to maintain long-horizon consistency in real time.",
+      "abs_url": "https://arxiv.org/abs/2612.27215",
+      "pdf_url": "https://arxiv.org/pdf/2612.27215.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.27215",
       "code_url": null,
-      "bibtex": "@article{varam2026_2612_24195,\n  title={UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body},\n  author={Dara Varam and Taraneh Aminosharieh Najafi and David Atienza},\n  journal={arXiv preprint arXiv:2612.24195},\n  year={2026},\n  url={https://arxiv.org/abs/2612.24195}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.12963",
-      "source": "Hugging Face Daily",
-      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
-      "authors": [
-        "Weikai Huang",
-        "Jieyu Zhang",
-        "Sijun Li",
-        "Bowen Wen",
-        "Baicheng Wu"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-08",
-      "upvotes": 2,
-      "keywords": [],
-      "summary": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve through 3D space and time. Although it is possible today to track 3D objects by combining 2D tracking methods with single-frame 3D detection, independently estimating geometry in each fr...",
-      "abs_url": "https://arxiv.org/abs/2612.12963",
-      "pdf_url": "https://arxiv.org/pdf/2612.12963.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.12963",
-      "code_url": null,
-      "bibtex": "@article{huang2026_2612_12963,\n  title={WildTrack3D: Metric 3D Tracking in the Wild},\n  author={Weikai Huang and Jieyu Zhang and Sijun Li and Bowen Wen and Baicheng Wu},\n  journal={arXiv preprint arXiv:2612.12963},\n  year={2026},\n  url={https://arxiv.org/abs/2612.12963}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.20089",
-      "source": "Hugging Face Daily",
-      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
-      "authors": [
-        "Xu Lin",
-        "Zhifeng Shen",
-        "Weifu Fu",
-        "Jinlong Peng",
-        "Zixu Wang"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-12",
-      "upvotes": 2,
-      "keywords": [
-        "visual reasoning",
-        "compute-constrained active perceptual inference",
-        "multimodal training",
-        "latent reasoning",
-        "agentic vision"
-      ],
-      "summary": "Visual reasoning is framed as compute-constrained active perceptual inference, where models decide what to observe, retain, and when to answer, and evaluation should test responsiveness to visual evidence under matched compute budgets.",
-      "abs_url": "https://arxiv.org/abs/2612.20089",
-      "pdf_url": "https://arxiv.org/pdf/2612.20089.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.20089",
-      "code_url": "https://github.com/isLinXu/awesome-visual-reasoning",
-      "bibtex": "@article{lin2026_2612_20089,\n  title={Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap},\n  author={Xu Lin and Zhifeng Shen and Weifu Fu and Jinlong Peng and Zixu Wang},\n  journal={arXiv preprint arXiv:2612.20089},\n  year={2026},\n  url={https://arxiv.org/abs/2612.20089}\n}",
+      "bibtex": "@article{liu2026_2612_27215,\n  title={Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation},\n  author={Chao Liu and Ying Shen and Shaowei Liu and Julius Berner and Amirmojtaba Sabour},\n  journal={arXiv preprint arXiv:2612.27215},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27215}\n}",
       "matched_topics": [
-        "Reasoning"
+        "Diffusion"
       ]
     },
     {
-      "id": "2612.18018",
+      "id": "2612.19034",
       "source": "Hugging Face Daily",
-      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
       "authors": [
-        "Ting Sun",
-        "Yixuan Qiu",
-        "Yanru Li",
-        "Quzhe Huang",
-        "Miaolei Zhang"
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic",
+        "Shizhe Chen",
+        "Cordelia Schmid"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
       "published": "2026-12-11",
-      "upvotes": 2,
+      "upvotes": 6,
       "keywords": [
-        "large language models (LLMs)",
-        "inference engines",
-        "model-agnostic ad hoc inference",
-        "operator semantics",
-        "forward computation"
+        "vision-language-action models",
+        "VLA policy",
+        "frozen policy",
+        "long-horizon reasoning",
+        "failure recovery"
       ],
-      "summary": "InferGen is a compiler and runtime that enables model-agnostic ad hoc inference by automatically transforming training forward computations into efficient incremental execution and lowering them to existing inference engines without modifying original model implementations.",
-      "abs_url": "https://arxiv.org/abs/2612.18018",
-      "pdf_url": "https://arxiv.org/pdf/2612.18018.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.18018",
+      "summary": "PLAMI is an agentic framework that plans, monitors, and intervenes with a frozen vision-language-action policy to improve long-horizon robot task success while reducing inference cost.",
+      "abs_url": "https://arxiv.org/abs/2612.19034",
+      "pdf_url": "https://arxiv.org/pdf/2612.19034.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.19034",
       "code_url": null,
-      "bibtex": "@article{sun2026_2612_18018,\n  title={No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference},\n  author={Ting Sun and Yixuan Qiu and Yanru Li and Quzhe Huang and Miaolei Zhang},\n  journal={arXiv preprint arXiv:2612.18018},\n  year={2026},\n  url={https://arxiv.org/abs/2612.18018}\n}",
+      "bibtex": "@article{pieri2026_2612_19034,\n  title={PLAMI: Efficient Robot Agents for Long-Horizon Manipulation},\n  author={Sara Pieri and Paul Pacaud and Josef Sivic and Shizhe Chen and Cordelia Schmid},\n  journal={arXiv preprint arXiv:2612.19034},\n  year={2026},\n  url={https://arxiv.org/abs/2612.19034}\n}",
       "matched_topics": [
-        "LLM"
+        "Agent"
       ]
     },
     {
-      "id": "2612.07945",
+      "id": "2612.27231",
       "source": "Hugging Face Daily",
-      "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
       "authors": [
-        "Heyuan Li",
-        "Xiaoning Huang",
-        "Shujian Yu",
-        "Fan Yang",
-        "Xiao Cao"
+        "Shilong Zhang",
+        "Shoufa Chen",
+        "Yatai Ji",
+        "Hui Ding",
+        "Wei Peng"
+      ],
+      "categories": [
+        "Trending HF",
+        "cs.CV",
+        "cs.AI"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-16",
+      "upvotes": 6,
+      "keywords": [
+        "variational autoencoder",
+        "VAE",
+        "latent diffusion models",
+        "reconstruction-diffusability dilemma",
+        "clean latents"
+      ],
+      "summary": "A variational autoencoder method aligns noisy latents with pretrained representations using a semantic denoiser to improve the reconstruction-diffusability trade-off across images, videos, and speech.",
+      "abs_url": "https://arxiv.org/abs/2612.27231",
+      "pdf_url": "https://arxiv.org/pdf/2612.27231.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.27231",
+      "code_url": null,
+      "bibtex": "@article{zhang2026_2612_27231,\n  title={Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis},\n  author={Shilong Zhang and Shoufa Chen and Yatai Ji and Hui Ding and Wei Peng},\n  journal={arXiv preprint arXiv:2612.27231},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27231}\n}",
+      "matched_topics": [
+        "Multimodal"
+      ]
+    },
+    {
+      "id": "2612.26255",
+      "source": "Hugging Face Daily",
+      "title": "JevAgent: Bringing Decision Models into Agent Systems",
+      "authors": [
+        "Tao Zhang",
+        "Ziqi Zhang",
+        "Zongyang Ma",
+        "Kang Rong",
+        "Yuxin Yang"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
-      "published": "2026-12-04",
-      "upvotes": 2,
-      "keywords": [],
-      "summary": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses sig...",
-      "abs_url": "https://arxiv.org/abs/2612.07945",
-      "pdf_url": "https://arxiv.org/pdf/2612.07945.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.07945",
-      "code_url": "https://github.com/lhyfst/CutTex",
-      "bibtex": "@article{li2026_2612_07945,\n  title={CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights},\n  author={Heyuan Li and Xiaoning Huang and Shujian Yu and Fan Yang and Xiao Cao},\n  journal={arXiv preprint arXiv:2612.07945},\n  year={2026},\n  url={https://arxiv.org/abs/2612.07945}\n}",
-      "matched_topics": []
+      "published": "2026-12-16",
+      "upvotes": 5,
+      "keywords": [
+        "Large Language Models",
+        "chain of thought",
+        "sequential token generation",
+        "System 1 decision-making",
+        "System 2-like decision-making"
+      ],
+      "summary": "JevAgent replaces a pretrained vision-language model's vocabulary head with a linear decision head and applies reinforcement learning to enable fast, System 1-like action selection, achieving top results on interactive game and mobile GUI benchmarks.",
+      "abs_url": "https://arxiv.org/abs/2612.26255",
+      "pdf_url": "https://arxiv.org/pdf/2612.26255.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.26255",
+      "code_url": null,
+      "bibtex": "@article{zhang2026_2612_26255,\n  title={JevAgent: Bringing Decision Models into Agent Systems},\n  author={Tao Zhang and Ziqi Zhang and Zongyang Ma and Kang Rong and Yuxin Yang},\n  journal={arXiv preprint arXiv:2612.26255},\n  year={2026},\n  url={https://arxiv.org/abs/2612.26255}\n}",
+      "matched_topics": [
+        "Agent",
+        "Reinforcement Learning",
+        "Benchmark"
+      ]
     },
     {
-      "id": "2612.25078",
+      "id": "2612.22300",
       "source": "Hugging Face Daily",
-      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
       "authors": [
-        "Yasmin Moslem",
-        "John D. Kelleher"
+        "Tao Cheng",
+        "Xingxuan Li",
+        "Yuanhang Lei",
+        "Weiran Shi",
+        "Minghao Feng"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-14",
+      "upvotes": 5,
+      "keywords": [
+        "multimodal novel-view synthesis",
+        "pose-aligned Gaussian splatting",
+        "spectrum-response rendering",
+        "sensor spectral responses",
+        "alpha-composited shared Gaussian spectral features"
+      ],
+      "summary": "PoseSpecGS aligns cameras and renders modality-specific images from shared Gaussian spectral features and response operators, enabling accurate multimodal novel-view synthesis with efficient zero-shot transfer.",
+      "abs_url": "https://arxiv.org/abs/2612.22300",
+      "pdf_url": "https://arxiv.org/pdf/2612.22300.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.22300",
+      "code_url": null,
+      "bibtex": "@article{cheng2026_2612_22300,\n  title={PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering},\n  author={Tao Cheng and Xingxuan Li and Yuanhang Lei and Weiran Shi and Minghao Feng},\n  journal={arXiv preprint arXiv:2612.22300},\n  year={2026},\n  url={https://arxiv.org/abs/2612.22300}\n}",
+      "matched_topics": [
+        "Multimodal",
+        "ECG"
+      ]
+    },
+    {
+      "id": "2612.26213",
+      "source": "Hugging Face Daily",
+      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+      "authors": [
+        "Annah Augier",
+        "Arthur Chevalier",
+        "Benjamin Rey",
+        "Tony Tung"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-16",
+      "upvotes": 4,
+      "keywords": [],
+      "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing solutions rely on obs...",
+      "abs_url": "https://arxiv.org/abs/2612.26213",
+      "pdf_url": "https://arxiv.org/pdf/2612.26213.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.26213",
+      "code_url": null,
+      "bibtex": "@article{augier2026_2612_26213,\n  title={Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure},\n  author={Annah Augier and Arthur Chevalier and Benjamin Rey and Tony Tung},\n  journal={arXiv preprint arXiv:2612.26213},\n  year={2026},\n  url={https://arxiv.org/abs/2612.26213}\n}",
+      "matched_topics": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "2612.26601",
+      "source": "Hugging Face Daily",
+      "title": "Implicit Neural Tokenizers",
+      "authors": [
+        "Benjamin Minixhofer",
+        "Clara Meister",
+        "Omer Goldman",
+        "Anna Korhonen",
+        "Edoardo M. Ponti"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-16",
+      "upvotes": 2,
+      "keywords": [],
+      "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a...",
+      "abs_url": "https://arxiv.org/abs/2612.26601",
+      "pdf_url": "https://arxiv.org/pdf/2612.26601.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.26601",
+      "code_url": null,
+      "bibtex": "@article{minixhofer2026_2612_26601,\n  title={Implicit Neural Tokenizers},\n  author={Benjamin Minixhofer and Clara Meister and Omer Goldman and Anna Korhonen and Edoardo M. Ponti},\n  journal={arXiv preprint arXiv:2612.26601},\n  year={2026},\n  url={https://arxiv.org/abs/2612.26601}\n}",
+      "matched_topics": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "2612.25663",
+      "source": "Hugging Face Daily",
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "authors": [
+        "Chengzhi Liu",
+        "Zhuo Liu",
+        "Yichen Guo",
+        "Yanqing Liu",
+        "Yuxiang Lai"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-16",
+      "upvotes": 2,
+      "keywords": [
+        "recursive self-improvement",
+        "large language model agents",
+        "harness optimization",
+        "multi-objective Agent RSI",
+        "Pareto frontier"
+      ],
+      "summary": "A closed-loop multi-objective framework uses an evolving Pareto frontier and a lightweight skill base to guide harness modifications for LLM agents, improving task utility, safety, token consumption, and tool-call cost under matched budgets.",
+      "abs_url": "https://arxiv.org/abs/2612.25663",
+      "pdf_url": "https://arxiv.org/pdf/2612.25663.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.25663",
+      "code_url": null,
+      "bibtex": "@article{liu2026_2612_25663,\n  title={NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses},\n  author={Chengzhi Liu and Zhuo Liu and Yichen Guo and Yanqing Liu and Yuxiang Lai},\n  journal={arXiv preprint arXiv:2612.25663},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25663}\n}",
+      "matched_topics": [
+        "LLM",
+        "Agent"
+      ]
+    },
+    {
+      "id": "2612.27220",
+      "source": "Hugging Face Daily",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "authors": [
+        "Or Tal",
+        "Yossi Adi"
       ],
       "categories": [
         "Trending HF",
         "cs.LG"
       ],
       "domain": "Trending HF",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "upvotes": 1,
       "keywords": [
-        "large language model (LLM)",
-        "time per output token (TPOT)",
-        "roofline bound",
-        "learned corrections",
-        "InferenceX benchmark"
+        "music source separation",
+        "DeFormer",
+        "instrument group tracks",
+        "stems",
+        "four-stem convention"
       ],
-      "summary": "A roofline-based estimator with learned corrections can predict LLM serving latency for unseen GPUs and models, and a single measurement on the target GPU substantially improves accuracy.",
-      "abs_url": "https://arxiv.org/abs/2612.25078",
-      "pdf_url": "https://arxiv.org/pdf/2612.25078.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.25078",
+      "summary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
+      "abs_url": "https://arxiv.org/abs/2612.27220",
+      "pdf_url": "https://arxiv.org/pdf/2612.27220.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.27220",
       "code_url": null,
-      "bibtex": "@article{moslem2026_2612_25078,\n  title={Estimating LLM Serving Latency Near and Beyond the Training Data},\n  author={Yasmin Moslem and John D. Kelleher},\n  journal={arXiv preprint arXiv:2612.25078},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25078}\n}",
+      "bibtex": "@article{tal2026_2612_27220,\n  title={DeFormer: Latent-Based Music Source Separation Beyond Four Stems},\n  author={Or Tal and Yossi Adi},\n  journal={arXiv preprint arXiv:2612.27220},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27220}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.27224",
+      "source": "Hugging Face Daily",
+      "title": "NanoRelive: Interactive Video Replay in Real Time",
+      "authors": [
+        "Yue Chen",
+        "Xingyu Chen",
+        "Kaicheng Yu",
+        "Gerard Pons-Moll",
+        "Yuliang Xiu"
+      ],
+      "categories": [
+        "Trending HF",
+        "cs.CV"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-16",
+      "upvotes": 1,
+      "keywords": [
+        "editable scene proxy",
+        "compact scene tokens",
+        "shared scene builder",
+        "Gaussian proxy",
+        "one-step synthesis"
+      ],
+      "summary": "A framework stores scenes as editable Gaussian proxies and compact tokens to enable real-time, high-fidelity video replay and object editing across static and dynamic scenes.",
+      "abs_url": "https://arxiv.org/abs/2612.27224",
+      "pdf_url": "https://arxiv.org/pdf/2612.27224.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.27224",
+      "code_url": null,
+      "bibtex": "@article{chen2026_2612_27224,\n  title={NanoRelive: Interactive Video Replay in Real Time},\n  author={Yue Chen and Xingyu Chen and Kaicheng Yu and Gerard Pons-Moll and Yuliang Xiu},\n  journal={arXiv preprint arXiv:2612.27224},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27224}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.09835",
+      "source": "Hugging Face Daily",
+      "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+      "authors": [
+        "Kaixiang Shu"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-06",
+      "upvotes": 1,
+      "keywords": [],
+      "summary": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-trai...",
+      "abs_url": "https://arxiv.org/abs/2612.09835",
+      "pdf_url": "https://arxiv.org/pdf/2612.09835.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.09835",
+      "code_url": null,
+      "bibtex": "@article{shu2026_2612_09835,\n  title={Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases},\n  author={Kaixiang Shu},\n  journal={arXiv preprint arXiv:2612.09835},\n  year={2026},\n  url={https://arxiv.org/abs/2612.09835}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.27229",
+      "source": "Hugging Face Daily",
+      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+      "authors": [
+        "Xiuyu Yang",
+        "Haoyu Zhen",
+        "Yuncong Yang",
+        "Junyi Cao",
+        "Xueyang Yu"
+      ],
+      "categories": [
+        "Trending HF",
+        "cs.RO",
+        "cs.CV"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-16",
+      "upvotes": 1,
+      "keywords": [
+        "joint video-action models",
+        "world action models",
+        "action chunk",
+        "joint-modeling policy",
+        "video-free policy"
+      ],
+      "summary": "A learned state-dependent gate scales attention from action tokens to an imagined future, enabling a robot policy to adapt between fully using and ignoring that future and improving task success.",
+      "abs_url": "https://arxiv.org/abs/2612.27229",
+      "pdf_url": "https://arxiv.org/pdf/2612.27229.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.27229",
+      "code_url": null,
+      "bibtex": "@article{yang2026_2612_27229,\n  title={Cardea: Learning How Much Robot Policies Should Rely on Imagination},\n  author={Xiuyu Yang and Haoyu Zhen and Yuncong Yang and Junyi Cao and Xueyang Yu},\n  journal={arXiv preprint arXiv:2612.27229},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27229}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.07094",
+      "source": "Hugging Face Daily",
+      "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+      "authors": [
+        "Hongyi Yang",
+        "Ke Ma",
+        "Yanshan Li",
+        "Linhui Dai",
+        "Yangxue Li"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-04",
+      "upvotes": 1,
+      "keywords": [
+        "large language models",
+        "small language models",
+        "LLM-SLM collaboration",
+        "response-level confidence",
+        "fixed escalation rules"
+      ],
+      "summary": "A risk-aware framework for small-large language model collaboration dynamically decides when and how to intervene at the step level, improving reasoning accuracy while balancing computation.",
+      "abs_url": "https://arxiv.org/abs/2612.07094",
+      "pdf_url": "https://arxiv.org/pdf/2612.07094.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.07094",
+      "code_url": null,
+      "bibtex": "@article{yang2026_2612_07094,\n  title={Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration},\n  author={Hongyi Yang and Ke Ma and Yanshan Li and Linhui Dai and Yangxue Li},\n  journal={arXiv preprint arXiv:2612.07094},\n  year={2026},\n  url={https://arxiv.org/abs/2612.07094}\n}",
+      "matched_topics": [
+        "LLM",
+        "Reasoning"
+      ]
+    },
+    {
+      "id": "2612.25838",
+      "source": "Hugging Face Daily",
+      "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+      "authors": [
+        "Arjhun Swaminathan",
+        "Alex Kreischer",
+        "Justin Szczepaniak",
+        "Joel Naoki Christoph"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-16",
+      "upvotes": 1,
+      "keywords": [],
+      "summary": "Compute thresholds are central to emerging AI regulations, yet training compute is largely estimated by the developers themselves. Risk-weighted compute permits are a proposed regulatory instrument modelled after emissions permits, in which a developer has to retire permits for each training run, and the number is determined by both the c...",
+      "abs_url": "https://arxiv.org/abs/2612.25838",
+      "pdf_url": "https://arxiv.org/pdf/2612.25838.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.25838",
+      "code_url": null,
+      "bibtex": "@article{swaminathan2026_2612_25838,\n  title={Joint Hiddenness in Risk-Weighted Compute Permit Enforcement},\n  author={Arjhun Swaminathan and Alex Kreischer and Justin Szczepaniak and Joel Naoki Christoph},\n  journal={arXiv preprint arXiv:2612.25838},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25838}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.27228",
+      "source": "arXiv",
+      "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+      "authors": [
+        "Zhongxiao Cong",
+        "Alan Z. Song",
+        "Andrew Owens",
+        "Shubham Tulsiani"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "domain": "Computer Vision",
+      "published": "2026-12-16",
+      "upvotes": 0,
+      "keywords": [],
+      "summary": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry predic...",
+      "abs_url": "https://arxiv.org/abs/2612.27228",
+      "pdf_url": "https://arxiv.org/pdf/2612.27228.pdf",
+      "hf_url": null,
+      "code_url": null,
+      "bibtex": "@article{cong2026_2612_27228,\n  title={OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning},\n  author={Zhongxiao Cong and Alan Z. Song and Andrew Owens and Shubham Tulsiani},\n  journal={arXiv preprint arXiv:2612.27228},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27228}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.27227",
+      "source": "arXiv",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "authors": [
+        "Akshat Gupta",
+        "Alexander Lu",
+        "Janice May Lin",
+        "Marquita Ellis",
+        "Leshem Choshen"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "domain": "AI & Reasoning",
+      "published": "2026-12-16",
+      "upvotes": 0,
+      "keywords": [],
+      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution...",
+      "abs_url": "https://arxiv.org/abs/2612.27227",
+      "pdf_url": "https://arxiv.org/pdf/2612.27227.pdf",
+      "hf_url": null,
+      "code_url": null,
+      "bibtex": "@article{gupta2026_2612_27227,\n  title={Sampling a Language Model by Perturbing Its Weights},\n  author={Akshat Gupta and Alexander Lu and Janice May Lin and Marquita Ellis and Leshem Choshen},\n  journal={arXiv preprint arXiv:2612.27227},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27227}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.27226",
+      "source": "arXiv",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "authors": [
+        "Tingyi Yang",
+        "Yinghua Zhou",
+        "Hao Gu",
+        "Hao Dong",
+        "Maulik Bhatt"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "domain": "Robotics & Agents",
+      "published": "2026-12-16",
+      "upvotes": 0,
+      "keywords": [],
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful....",
+      "abs_url": "https://arxiv.org/abs/2612.27226",
+      "pdf_url": "https://arxiv.org/pdf/2612.27226.pdf",
+      "hf_url": null,
+      "code_url": null,
+      "bibtex": "@article{yang2026_2612_27226,\n  title={MOSAIC: Benchmarking Late-Bound Robotic Manipulation},\n  author={Tingyi Yang and Yinghua Zhou and Hao Gu and Hao Dong and Maulik Bhatt},\n  journal={arXiv preprint arXiv:2612.27226},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27226}\n}",
+      "matched_topics": [
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.27214",
+      "source": "arXiv",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "authors": [
+        "Mantas Mazeika",
+        "Addison J. Wu",
+        "Richard Ren",
+        "Matei Anghel",
+        "Zhengyang Shan"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "domain": "Machine Learning",
+      "published": "2026-12-16",
+      "upvotes": 0,
+      "keywords": [],
+      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researc...",
+      "abs_url": "https://arxiv.org/abs/2612.27214",
+      "pdf_url": "https://arxiv.org/pdf/2612.27214.pdf",
+      "hf_url": null,
+      "code_url": null,
+      "bibtex": "@article{mazeika2026_2612_27214,\n  title={Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development},\n  author={Mantas Mazeika and Addison J. Wu and Richard Ren and Matei Anghel and Zhengyang Shan},\n  journal={arXiv preprint arXiv:2612.27214},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27214}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.27211",
+      "source": "arXiv",
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "authors": [
+        "Ruirong Huang",
+        "Zhe Ou",
+        "Jienan Chen",
+        "Zihan Wang",
+        "Renjie Zhao"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "domain": "AI & Reasoning",
+      "published": "2026-12-16",
+      "upvotes": 0,
+      "keywords": [],
+      "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key o...",
+      "abs_url": "https://arxiv.org/abs/2612.27211",
+      "pdf_url": "https://arxiv.org/pdf/2612.27211.pdf",
+      "hf_url": null,
+      "code_url": null,
+      "bibtex": "@article{huang2026_2612_27211,\n  title={Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design},\n  author={Ruirong Huang and Zhe Ou and Jienan Chen and Zihan Wang and Renjie Zhao},\n  journal={arXiv preprint arXiv:2612.27211},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27211}\n}",
+      "matched_topics": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "2612.27210",
+      "source": "arXiv",
+      "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
+      "authors": [
+        "Jiacheng Cui",
+        "Xinyue Bi",
+        "Jiacheng Liu",
+        "Xiaohan Zhao",
+        "Zhiqiang Shen"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "domain": "Computer Vision",
+      "published": "2026-12-16",
+      "upvotes": 0,
+      "keywords": [],
+      "summary": "Modern image generation relies on implicit visual representations by GANs, diffusion or autoregressive models, which synthesize pixels without explicit objects, lights or camera, so their output cannot be verified or corrected except by generating again. We explore an alternative paradigm: code as an executable visual representation (CEVR...",
+      "abs_url": "https://arxiv.org/abs/2612.27210",
+      "pdf_url": "https://arxiv.org/pdf/2612.27210.pdf",
+      "hf_url": null,
+      "code_url": "https://github.com/Jiacheng8/CEVR",
+      "bibtex": "@article{cui2026_2612_27210,\n  title={Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness},\n  author={Jiacheng Cui and Xinyue Bi and Jiacheng Liu and Xiaohan Zhao and Zhiqiang Shen},\n  journal={arXiv preprint arXiv:2612.27210},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27210}\n}",
+      "matched_topics": [
+        "Agent",
+        "Diffusion"
+      ]
+    },
+    {
+      "id": "2612.27206",
+      "source": "arXiv",
+      "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+      "authors": [
+        "Anastasiia Lelekova",
+        "Alexandra Ovsyannikova",
+        "Anastasiia Leskova",
+        "Daniil Baryshev",
+        "Maksim Petukhov"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "domain": "Computer Vision",
+      "published": "2026-12-16",
+      "upvotes": 0,
+      "keywords": [],
+      "summary": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which require large training budgets, extensive tuning, and have unclear failure modes. In contrast, LidarCity us...",
+      "abs_url": "https://arxiv.org/abs/2612.27206",
+      "pdf_url": "https://arxiv.org/pdf/2612.27206.pdf",
+      "hf_url": null,
+      "code_url": null,
+      "bibtex": "@article{lelekova2026_2612_27206,\n  title={LidarCity: LiDAR Simulation in a Procedurally Generated World},\n  author={Anastasiia Lelekova and Alexandra Ovsyannikova and Anastasiia Leskova and Daniil Baryshev and Maksim Petukhov},\n  journal={arXiv preprint arXiv:2612.27206},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27206}\n}",
       "matched_topics": [
         "LLM"
       ]
     },
     {
-      "id": "2612.20218",
-      "source": "Hugging Face Daily",
-      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+      "id": "2612.27198",
+      "source": "arXiv",
+      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
       "authors": [
-        "Faisal Ahmed",
-        "John Quarles",
-        "Kevin Desai"
+        "Tom Hickling",
+        "Justin Sirignano",
+        "Jonathan MacArt"
       ],
       "categories": [
-        "Trending HF"
+        "cs.LG"
       ],
-      "domain": "Trending HF",
-      "published": "2026-12-12",
-      "upvotes": 1,
+      "domain": "Machine Learning",
+      "published": "2026-12-16",
+      "upvotes": 0,
       "keywords": [],
-      "summary": "Robots and augmented-reality systems must track objects as their cameras move. A model may name an object correctly yet place it in the wrong direction after the camera turns. Recent benchmarks test this ability. They report one pooled accuracy per model, and guard against guessing with balanced answers, human references and text-only con...",
-      "abs_url": "https://arxiv.org/abs/2612.20218",
-      "pdf_url": "https://arxiv.org/pdf/2612.20218.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.20218",
-      "code_url": "https://github.com/UTSA-VIRLab/EgoShift",
-      "bibtex": "@article{ahmed2026_2612_20218,\n  title={EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models},\n  author={Faisal Ahmed and John Quarles and Kevin Desai},\n  journal={arXiv preprint arXiv:2612.20218},\n  year={2026},\n  url={https://arxiv.org/abs/2612.20218}\n}",
-      "matched_topics": [
-        "Benchmark"
-      ]
-    },
-    {
-      "id": "2612.24482",
-      "source": "Hugging Face Daily",
-      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
-      "authors": [
-        "Filip Wolf",
-        "Blaž Rolih",
-        "Luka Čehovin Zajc"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-15",
-      "upvotes": 1,
-      "keywords": [
-        "foundation models",
-        "pretrained backbones",
-        "dense prediction",
-        "Earth observation semantic segmentation",
-        "downstream adaptation"
-      ],
-      "summary": "A lightweight adaptation framework for Earth observation semantic segmentation improves over UPerNet-based fine-tuning by using efficient feature upsampling and detail-oriented input encoding with fewer parameters and less compute.",
-      "abs_url": "https://arxiv.org/abs/2612.24482",
-      "pdf_url": "https://arxiv.org/pdf/2612.24482.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.24482",
-      "code_url": "https://github.com/wolfilip/FMRefineSeg",
-      "bibtex": "@article{wolf2026_2612_24482,\n  title={Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models},\n  author={Filip Wolf and Blaž Rolih and Luka Čehovin Zajc},\n  journal={arXiv preprint arXiv:2612.24482},\n  year={2026},\n  url={https://arxiv.org/abs/2612.24482}\n}",
+      "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \\emp...",
+      "abs_url": "https://arxiv.org/abs/2612.27198",
+      "pdf_url": "https://arxiv.org/pdf/2612.27198.pdf",
+      "hf_url": null,
+      "code_url": null,
+      "bibtex": "@article{hickling2026_2612_27198,\n  title={Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity},\n  author={Tom Hickling and Justin Sirignano and Jonathan MacArt},\n  journal={arXiv preprint arXiv:2612.27198},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27198}\n}",
       "matched_topics": []
     },
     {
-      "id": "2612.25148",
+      "id": "2612.27192",
       "source": "arXiv",
-      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "title": "Perceptually Uniform Sliders for 3D Editing",
       "authors": [
-        "Ardalan Aryashad",
-        "Parsa Razmara",
-        "Tina Khezresmaeilzadeh",
-        "Sajjad Ghiasvand",
-        "Seyedarmin Azizi"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "domain": "Computer Vision",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework ...",
-      "abs_url": "https://arxiv.org/abs/2612.25148",
-      "pdf_url": "https://arxiv.org/pdf/2612.25148.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{aryashad2026_2612_25148,\n  title={ReSight: Agentic Tracking for Referring Video Object Segmentation},\n  author={Ardalan Aryashad and Parsa Razmara and Tina Khezresmaeilzadeh and Sajjad Ghiasvand and Seyedarmin Azizi},\n  journal={arXiv preprint arXiv:2612.25148},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25148}\n}",
-      "matched_topics": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "2612.25145",
-      "source": "arXiv",
-      "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
-      "authors": [
-        "Mehar Khurana",
-        "Nikhil Keetha",
-        "Khiem Vuong",
-        "Marcel Schreiber",
-        "Tarasha Khurana"
+        "David Serrano-Lozano",
+        "Duygu Ceylan",
+        "Yannick Hold-Geoffroy",
+        "Iliyan Georgiev",
+        "Javier Vazquez-Corral"
       ],
       "categories": [
         "cs.CV"
       ],
       "domain": "Computer Vision",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "upvotes": 0,
       "keywords": [],
-      "summary": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no signal to infer occluded geometry. We intro...",
-      "abs_url": "https://arxiv.org/abs/2612.25145",
-      "pdf_url": "https://arxiv.org/pdf/2612.25145.pdf",
+      "summary": "Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3D editing, a training-free method that turns a 3D asset and a text instruction into a continuous sequence of assets, whe...",
+      "abs_url": "https://arxiv.org/abs/2612.27192",
+      "pdf_url": "https://arxiv.org/pdf/2612.27192.pdf",
       "hf_url": null,
       "code_url": null,
-      "bibtex": "@article{khurana2026_2612_25145,\n  title={MapSplat: Feed-Forward Geometry Beyond Visible Surfaces},\n  author={Mehar Khurana and Nikhil Keetha and Khiem Vuong and Marcel Schreiber and Tarasha Khurana},\n  journal={arXiv preprint arXiv:2612.25145},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25145}\n}",
+      "bibtex": "@article{serranolozano2026_2612_27192,\n  title={Perceptually Uniform Sliders for 3D Editing},\n  author={David Serrano-Lozano and Duygu Ceylan and Yannick Hold-Geoffroy and Iliyan Georgiev and Javier Vazquez-Corral},\n  journal={arXiv preprint arXiv:2612.27192},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27192}\n}",
       "matched_topics": []
     },
     {
-      "id": "2612.25144",
+      "id": "2612.27189",
       "source": "arXiv",
-      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
       "authors": [
-        "Yuze Cai",
-        "Zehao Wen",
-        "Justin Ely",
-        "Tuhin Basu",
-        "Yash Jangir"
+        "Renjitha Kulavil",
+        "Hari Prasad"
       ],
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
       ],
-      "domain": "Robotics & Agents",
-      "published": "2026-12-15",
+      "domain": "LLMs & NLP",
+      "published": "2026-12-16",
       "upvotes": 0,
       "keywords": [],
-      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into simulator assets rich in...",
-      "abs_url": "https://arxiv.org/abs/2612.25144",
-      "pdf_url": "https://arxiv.org/pdf/2612.25144.pdf",
+      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through...",
+      "abs_url": "https://arxiv.org/abs/2612.27189",
+      "pdf_url": "https://arxiv.org/pdf/2612.27189.pdf",
       "hf_url": null,
       "code_url": null,
-      "bibtex": "@article{cai2026_2612_25144,\n  title={PokeBot: Physics-Ready Digital Twins from a Phone and a Poke},\n  author={Yuze Cai and Zehao Wen and Justin Ely and Tuhin Basu and Yash Jangir},\n  journal={arXiv preprint arXiv:2612.25144},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25144}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.25141",
-      "source": "arXiv",
-      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
-      "authors": [
-        "Viet Nguyen",
-        "Chi Tran",
-        "Anh Nguyen",
-        "Vishal M. Patel"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.CL"
-      ],
-      "domain": "Computer Vision",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve i...",
-      "abs_url": "https://arxiv.org/abs/2612.25141",
-      "pdf_url": "https://arxiv.org/pdf/2612.25141.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{nguyen2026_2612_25141,\n  title={SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards},\n  author={Viet Nguyen and Chi Tran and Anh Nguyen and Vishal M. Patel},\n  journal={arXiv preprint arXiv:2612.25141},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25141}\n}",
-      "matched_topics": [
-        "Multimodal"
-      ]
-    },
-    {
-      "id": "2612.25140",
-      "source": "arXiv",
-      "title": "Tour the World Using Internet Photos",
-      "authors": [
-        "Laith Tahboub",
-        "Vinayak Gupta",
-        "Hadi Alzayer",
-        "Jia-Bin Huang"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "domain": "Computer Vision",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a meth...",
-      "abs_url": "https://arxiv.org/abs/2612.25140",
-      "pdf_url": "https://arxiv.org/pdf/2612.25140.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{tahboub2026_2612_25140,\n  title={Tour the World Using Internet Photos},\n  author={Laith Tahboub and Vinayak Gupta and Hadi Alzayer and Jia-Bin Huang},\n  journal={arXiv preprint arXiv:2612.25140},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25140}\n}",
+      "bibtex": "@article{kulavil2026_2612_27189,\n  title={Conformal Prediction Under Calibration Data Leakage in Language Models},\n  author={Renjitha Kulavil and Hari Prasad},\n  journal={arXiv preprint arXiv:2612.27189},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27189}\n}",
       "matched_topics": [
         "RAG"
       ]
     },
     {
-      "id": "2612.25139",
+      "id": "2612.27171",
       "source": "arXiv",
-      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "title": "InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance",
       "authors": [
-        "Walter Simoncini",
-        "Dheeraj Varghese",
-        "Pedro M. P. Curvo",
-        "Gertjan J. Burghouts",
-        "Cees G. M. Snoek"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "domain": "Computer Vision",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT),...",
-      "abs_url": "https://arxiv.org/abs/2612.25139",
-      "pdf_url": "https://arxiv.org/pdf/2612.25139.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{simoncini2026_2612_25139,\n  title={BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget},\n  author={Walter Simoncini and Dheeraj Varghese and Pedro M. P. Curvo and Gertjan J. Burghouts and Cees G. M. Snoek},\n  journal={arXiv preprint arXiv:2612.25139},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25139}\n}",
-      "matched_topics": [
-        "Diffusion",
-        "Transformer"
-      ]
-    },
-    {
-      "id": "2612.25137",
-      "source": "arXiv",
-      "title": "SELFPro: Single Image to Editable Element-Level Facade Programs",
-      "authors": [
-        "Jiyeon Han",
-        "Hiroo Maruyama",
-        "Lang Sheng Yun",
-        "Ali Mahdavi-Amiri",
-        "Hao Richard Zhang"
+        "Dong Han",
+        "Yong Li",
+        "Joachim Denzler"
       ],
       "categories": [
         "cs.CV"
       ],
       "domain": "Computer Vision",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "upvotes": 0,
       "keywords": [],
-      "summary": "We present SELFPro, an inverse procedural modeling method that recovers an editable facade program from a single image, capturing both the global layout and the detailed structure of individual elements. Unlike prior approaches limited to predefined assets or restricted parametric forms, SELFPro introduces a hierarchical representation co...",
-      "abs_url": "https://arxiv.org/abs/2612.25137",
-      "pdf_url": "https://arxiv.org/pdf/2612.25137.pdf",
+      "summary": "Facial Recognition (FR) technology is widely used in large-scale image retrieval systems, which allow users to upload facial photos and retrieve a vast amount of online contents related to that individual. This technology not only infers identity but may also expose users' digital footprints (such as social media activities, private photo...",
+      "abs_url": "https://arxiv.org/abs/2612.27171",
+      "pdf_url": "https://arxiv.org/pdf/2612.27171.pdf",
       "hf_url": null,
       "code_url": null,
-      "bibtex": "@article{han2026_2612_25137,\n  title={SELFPro: Single Image to Editable Element-Level Facade Programs},\n  author={Jiyeon Han and Hiroo Maruyama and Lang Sheng Yun and Ali Mahdavi-Amiri and Hao Richard Zhang},\n  journal={arXiv preprint arXiv:2612.25137},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25137}\n}",
+      "bibtex": "@article{han2026_2612_27171,\n  title={InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance},\n  author={Dong Han and Yong Li and Joachim Denzler},\n  journal={arXiv preprint arXiv:2612.27171},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27171}\n}",
       "matched_topics": []
     },
     {
-      "id": "2612.25136",
+      "id": "2612.27170",
       "source": "arXiv",
-      "title": "OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy",
+      "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
       "authors": [
-        "Tianye Ding",
-        "Qixing Huang",
-        "Georgios Pavlakos"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "domain": "Computer Vision",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Animal pose estimation typically localizes predefined anatomical landmarks, but the diversity of animal anatomy makes this assumption limiting. Different animals require different landmarks, connections, and skeletal representations. We introduce open-schema skeleton construction, a task in which the anatomical skeleton itself must be inf...",
-      "abs_url": "https://arxiv.org/abs/2612.25136",
-      "pdf_url": "https://arxiv.org/pdf/2612.25136.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{ding2026_2612_25136,\n  title={OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy},\n  author={Tianye Ding and Qixing Huang and Georgios Pavlakos},\n  journal={arXiv preprint arXiv:2612.25136},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25136}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.25135",
-      "source": "arXiv",
-      "title": "The Case for Machine Cognition",
-      "authors": [
-        "Adrian de Wynter",
-        "Mervat Abassy",
-        "Dominika Agnieszka Długosz",
-        "Xiangjue Dong",
-        "Karolina Drożdż"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "domain": "AI & Reasoning",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with its own methods, definitions, and standa...",
-      "abs_url": "https://arxiv.org/abs/2612.25135",
-      "pdf_url": "https://arxiv.org/pdf/2612.25135.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{wynter2026_2612_25135,\n  title={The Case for Machine Cognition},\n  author={Adrian de Wynter and Mervat Abassy and Dominika Agnieszka Długosz and Xiangjue Dong and Karolina Drożdż},\n  journal={arXiv preprint arXiv:2612.25135},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25135}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.25133",
-      "source": "arXiv",
-      "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
-      "authors": [
-        "Benjamin Huth",
-        "Daniel Murnane"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "domain": "Machine Learning",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definit...",
-      "abs_url": "https://arxiv.org/abs/2612.25133",
-      "pdf_url": "https://arxiv.org/pdf/2612.25133.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{huth2026_2612_25133,\n  title={Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions},\n  author={Benjamin Huth and Daniel Murnane},\n  journal={arXiv preprint arXiv:2612.25133},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25133}\n}",
-      "matched_topics": [
-        "Benchmark"
-      ]
-    },
-    {
-      "id": "2612.25130",
-      "source": "arXiv",
-      "title": "KAAN: Kolmogorov-Arnold attention network for medical image segmentation",
-      "authors": [
-        "Dalia Alzu'bi",
-        "A. Ben Hamza"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "domain": "Computer Vision",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Medical image segmentation remains a fundamental yet challenging task in computer-assisted diagnosis due to the inherent complexity of anatomical structures, variability in imaging modalities, and the presence of noise and artifacts. These challenges are further exacerbated by heterogeneous backgrounds and irregular object boundaries. To ...",
-      "abs_url": "https://arxiv.org/abs/2612.25130",
-      "pdf_url": "https://arxiv.org/pdf/2612.25130.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{alzubi2026_2612_25130,\n  title={KAAN: Kolmogorov-Arnold attention network for medical image segmentation},\n  author={Dalia Alzu'bi and A. Ben Hamza},\n  journal={arXiv preprint arXiv:2612.25130},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25130}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.25128",
-      "source": "arXiv",
-      "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
-      "authors": [
-        "Haochen Luo Qi Liu"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "domain": "AI & Reasoning",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce Pitch-RoPE,...",
-      "abs_url": "https://arxiv.org/abs/2612.25128",
-      "pdf_url": "https://arxiv.org/pdf/2612.25128.pdf",
-      "hf_url": null,
-      "code_url": "https://github.com/Haochen-Luo/pitch-rope",
-      "bibtex": "@article{liu2026_2612_25128,\n  title={Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry},\n  author={Haochen Luo Qi Liu},\n  journal={arXiv preprint arXiv:2612.25128},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25128}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.25124",
-      "source": "arXiv",
-      "title": "Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation",
-      "authors": [
-        "Kevin Sheridan",
-        "Andrea Cohen",
-        "True Price",
-        "Akash Bapat",
-        "Luc Oth"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "domain": "Computer Vision",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Visual disambiguation ,differentiating images of similar structures or places, remains a critical challenge in 3D reconstruction from photo collections. Recent works have successfully used geometrically pretrained representations as a foundation for pairwise visual disambiguation. However, their effectiveness for the task remains insuffic...",
-      "abs_url": "https://arxiv.org/abs/2612.25124",
-      "pdf_url": "https://arxiv.org/pdf/2612.25124.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{sheridan2026_2612_25124,\n  title={Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation},\n  author={Kevin Sheridan and Andrea Cohen and True Price and Akash Bapat and Luc Oth},\n  journal={arXiv preprint arXiv:2612.25124},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25124}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.25122",
-      "source": "arXiv",
-      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-      "authors": [
-        "Weiye Hu",
-        "Baijun Chen",
-        "Zhangzheng Tu",
-        "Chen Jing",
-        "Zeming Yang"
+        "Haodong Li",
+        "Shaoteng Liu",
+        "Wei Huang",
+        "Tianyu Wang",
+        "Chongjian Ge"
       ],
       "categories": [
         "cs.RO",
-        "cs.AI"
+        "cs.CV"
       ],
       "domain": "Robotics & Agents",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "upvotes": 0,
       "keywords": [],
-      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. ...",
-      "abs_url": "https://arxiv.org/abs/2612.25122",
-      "pdf_url": "https://arxiv.org/pdf/2612.25122.pdf",
+      "summary": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAMs' inference efficiency. Simply reducing action denoising to one step can substantially degrade task success. We introdu...",
+      "abs_url": "https://arxiv.org/abs/2612.27170",
+      "pdf_url": "https://arxiv.org/pdf/2612.27170.pdf",
       "hf_url": null,
       "code_url": null,
-      "bibtex": "@article{hu2026_2612_25122,\n  title={RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents},\n  author={Weiye Hu and Baijun Chen and Zhangzheng Tu and Chen Jing and Zeming Yang},\n  journal={arXiv preprint arXiv:2612.25122},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25122}\n}",
-      "matched_topics": [
-        "Agent",
-        "Benchmark"
-      ]
-    },
-    {
-      "id": "2612.25112",
-      "source": "arXiv",
-      "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
-      "authors": [
-        "Borun Shi",
-        "Alfred Clemedtson"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "domain": "Machine Learning",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models such as graph neural networks have been used to solve such problems. However, they often underperform, are bottlenecked by expressiveness, o...",
-      "abs_url": "https://arxiv.org/abs/2612.25112",
-      "pdf_url": "https://arxiv.org/pdf/2612.25112.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{shi2026_2612_25112,\n  title={NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks},\n  author={Borun Shi and Alfred Clemedtson},\n  journal={arXiv preprint arXiv:2612.25112},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25112}\n}",
+      "bibtex": "@article{li2026_2612_27170,\n  title={You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models},\n  author={Haodong Li and Shaoteng Liu and Wei Huang and Tianyu Wang and Chongjian Ge},\n  journal={arXiv preprint arXiv:2612.27170},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27170}\n}",
       "matched_topics": []
     },
     {
-      "id": "2612.25108",
+      "id": "2612.27167",
       "source": "arXiv",
-      "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
       "authors": [
-        "Yuxin Wu",
-        "Hongteng Xu"
+        "Jiaxing Wu",
+        "Wenqi Zhang",
+        "Yucheng Wang",
+        "Rui Lin",
+        "Guancheng Zhou"
       ],
       "categories": [
-        "cs.AI"
+        "cs.CL"
       ],
-      "domain": "AI & Reasoning",
-      "published": "2026-12-15",
+      "domain": "LLMs & NLP",
+      "published": "2026-12-16",
       "upvotes": 0,
       "keywords": [],
-      "summary": "Continual model merging aims to merge multiple task-specific models in a streaming manner, yielding a merged model that achieves strong overall performance across all tasks. However, existing methods often suffer from the task oblivion issue, where the accuracy on early arrivals collapses as later task-specific models are merged. In this ...",
-      "abs_url": "https://arxiv.org/abs/2612.25108",
-      "pdf_url": "https://arxiv.org/pdf/2612.25108.pdf",
+      "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities....",
+      "abs_url": "https://arxiv.org/abs/2612.27167",
+      "pdf_url": "https://arxiv.org/pdf/2612.27167.pdf",
       "hf_url": null,
       "code_url": null,
-      "bibtex": "@article{wu2026_2612_25108,\n  title={Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking},\n  author={Yuxin Wu and Hongteng Xu},\n  journal={arXiv preprint arXiv:2612.25108},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25108}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.25099",
-      "source": "arXiv",
-      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
-      "authors": [
-        "Xuan Zhong Feng",
-        "Keying Lyu",
-        "Anas H. Alzahrani"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "domain": "AI & Reasoning",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs can hallucinate, obscure the link betwe...",
-      "abs_url": "https://arxiv.org/abs/2612.25099",
-      "pdf_url": "https://arxiv.org/pdf/2612.25099.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{feng2026_2612_25099,\n  title={CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context},\n  author={Xuan Zhong Feng and Keying Lyu and Anas H. Alzahrani},\n  journal={arXiv preprint arXiv:2612.25099},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25099}\n}",
+      "bibtex": "@article{wu2026_2612_27167,\n  title={Object-side Representation Engineering: Social Representations and their Function in Large Language Models},\n  author={Jiaxing Wu and Wenqi Zhang and Yucheng Wang and Rui Lin and Guancheng Zhou},\n  journal={arXiv preprint arXiv:2612.27167},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27167}\n}",
       "matched_topics": [
         "Agent"
       ]
     },
     {
-      "id": "2612.25092",
+      "id": "2612.27166",
       "source": "arXiv",
-      "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
+      "title": "Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking",
       "authors": [
-        "Anastasiia Barkina",
-        "Arsenii Varaksin",
-        "Dmitrii Koptev",
-        "Dmitrii Rovnyago",
-        "Vitalii Antipovich"
+        "Alexander Agroskin",
+        "Hilde Kühne"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "domain": "Computer Vision",
+      "published": "2026-12-16",
+      "upvotes": 0,
+      "keywords": [],
+      "summary": "Discrete diffusion vision-language models (VLMs) have recently shown strong potential in vision-language understanding. However, during training, diffusion models receive a loss signal only for masked tokens, leading to a drop in efficiency compared to autoregressive training. This loss sparsity is exacerbated by the general sparsity inhe...",
+      "abs_url": "https://arxiv.org/abs/2612.27166",
+      "pdf_url": "https://arxiv.org/pdf/2612.27166.pdf",
+      "hf_url": null,
+      "code_url": null,
+      "bibtex": "@article{agroskin2026_2612_27166,\n  title={Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking},\n  author={Alexander Agroskin and Hilde Kühne},\n  journal={arXiv preprint arXiv:2612.27166},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27166}\n}",
+      "matched_topics": [
+        "Diffusion"
+      ]
+    },
+    {
+      "id": "2612.27155",
+      "source": "arXiv",
+      "title": "Quantifying the Violin Channel of Minima to Assess Potential Length Reduction",
+      "authors": [
+        "Philémon Beghin",
+        "Anne-Emmanuelle Ceulemans",
+        "François Glineur"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "domain": "Computer Vision",
+      "published": "2026-12-16",
+      "upvotes": 0,
+      "keywords": [],
+      "summary": "Historical instruments of the violin family have undergone various morphological modifications since the Baroque period. The most common are reductions in width and length, carried out to conform to dimensional standards that emerged during the 18th century. Identifying such alterations is of major interest for organology, yet length redu...",
+      "abs_url": "https://arxiv.org/abs/2612.27155",
+      "pdf_url": "https://arxiv.org/pdf/2612.27155.pdf",
+      "hf_url": null,
+      "code_url": null,
+      "bibtex": "@article{beghin2026_2612_27155,\n  title={Quantifying the Violin Channel of Minima to Assess Potential Length Reduction},\n  author={Philémon Beghin and Anne-Emmanuelle Ceulemans and François Glineur},\n  journal={arXiv preprint arXiv:2612.27155},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27155}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.27153",
+      "source": "arXiv",
+      "title": "SSUP3R: Geometric 3D Vision That Surpasses Its Supervision",
+      "authors": [
+        "Junyu Xie",
+        "Tengda Han",
+        "Viorica Pătrăucean",
+        "Maks Ovsjanikov"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "domain": "Computer Vision",
+      "published": "2026-12-16",
+      "upvotes": 0,
+      "keywords": [],
+      "summary": "We present a novel method for 3D reconstruction, which lifts image features into dense 3D pointmaps and two-view correspondences without relying on 3D ground truth, known camera intrinsics, or pre-trained 3D networks. To achieve this, we distill a self-calibrating multi-view solver operating on self-supervised 2D vision features into a tw...",
+      "abs_url": "https://arxiv.org/abs/2612.27153",
+      "pdf_url": "https://arxiv.org/pdf/2612.27153.pdf",
+      "hf_url": null,
+      "code_url": null,
+      "bibtex": "@article{xie2026_2612_27153,\n  title={SSUP3R: Geometric 3D Vision That Surpasses Its Supervision},\n  author={Junyu Xie and Tengda Han and Viorica Pătrăucean and Maks Ovsjanikov},\n  journal={arXiv preprint arXiv:2612.27153},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27153}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.27150",
+      "source": "arXiv",
+      "title": "Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration",
+      "authors": [
+        "Aleix Francia Albert",
+        "Neil De La Fuente"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "domain": "Computer Vision",
+      "published": "2026-12-16",
+      "upvotes": 0,
+      "keywords": [],
+      "summary": "Robust 3D point cloud registration spends much of its runtime building compatibility structures over large correspondence sets. When the correspondences are sorted by geometric consistency, many pairs can be registered from a short prefix, although the required number of correspondences varies from pair to pair. We propose Correspondence-...",
+      "abs_url": "https://arxiv.org/abs/2612.27150",
+      "pdf_url": "https://arxiv.org/pdf/2612.27150.pdf",
+      "hf_url": null,
+      "code_url": null,
+      "bibtex": "@article{albert2026_2612_27150,\n  title={Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration},\n  author={Aleix Francia Albert and Neil De La Fuente},\n  journal={arXiv preprint arXiv:2612.27150},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27150}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.27149",
+      "source": "arXiv",
+      "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+      "authors": [
+        "Jing Wang",
+        "Jie Shen",
+        "Amar Sra",
+        "Yiming Luo",
+        "Qiaomin Xie"
       ],
       "categories": [
         "cs.LG",
         "cs.CL"
       ],
       "domain": "Machine Learning",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "upvotes": 0,
       "keywords": [],
-      "summary": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary selects very different shares of token occu...",
-      "abs_url": "https://arxiv.org/abs/2612.25092",
-      "pdf_url": "https://arxiv.org/pdf/2612.25092.pdf",
+      "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classif...",
+      "abs_url": "https://arxiv.org/abs/2612.27149",
+      "pdf_url": "https://arxiv.org/pdf/2612.27149.pdf",
       "hf_url": null,
       "code_url": null,
-      "bibtex": "@article{barkina2026_2612_25092,\n  title={Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models},\n  author={Anastasiia Barkina and Arsenii Varaksin and Dmitrii Koptev and Dmitrii Rovnyago and Vitalii Antipovich},\n  journal={arXiv preprint arXiv:2612.25092},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25092}\n}",
-      "matched_topics": []
+      "bibtex": "@article{wang2026_2612_27149,\n  title={Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels},\n  author={Jing Wang and Jie Shen and Amar Sra and Yiming Luo and Qiaomin Xie},\n  journal={arXiv preprint arXiv:2612.27149},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27149}\n}",
+      "matched_topics": [
+        "LLM",
+        "RAG"
+      ]
     },
     {
-      "id": "2612.25088",
+      "id": "2612.27143",
       "source": "arXiv",
-      "title": "Computing, or Even Approximating, Planning Width Is Hard, Really",
+      "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
       "authors": [
-        "Andrzej Kaczmarczyk",
-        "Šimon Schierreich"
+        "Mauricio Gonzalez-Soto"
       ],
       "categories": [
         "cs.AI"
       ],
       "domain": "AI & Reasoning",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "upvotes": 0,
       "keywords": [],
-      "summary": "Given an instance of a STRIPS planning problem, one can capture its difficulty for width-based search in a single number, its planning width. Recently, Song et al. (ICAPS 2026) showed that deciding whether an instance has width at most $ω$ is PSPACE-complete in general, and coNP-complete for every fixed $ω$. Yet they leave open whether in...",
-      "abs_url": "https://arxiv.org/abs/2612.25088",
-      "pdf_url": "https://arxiv.org/pdf/2612.25088.pdf",
+      "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who...",
+      "abs_url": "https://arxiv.org/abs/2612.27143",
+      "pdf_url": "https://arxiv.org/pdf/2612.27143.pdf",
       "hf_url": null,
       "code_url": null,
-      "bibtex": "@article{kaczmarczyk2026_2612_25088,\n  title={Computing, or Even Approximating, Planning Width Is Hard, Really},\n  author={Andrzej Kaczmarczyk and Šimon Schierreich},\n  journal={arXiv preprint arXiv:2612.25088},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25088}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.25084",
-      "source": "arXiv",
-      "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
-      "authors": [
-        "Ribka Tiruneh",
-        "Joseph A. Kilgore",
-        "Gina C. Adam"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "domain": "AI & Reasoning",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic plas...",
-      "abs_url": "https://arxiv.org/abs/2612.25084",
-      "pdf_url": "https://arxiv.org/pdf/2612.25084.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{tiruneh2026_2612_25084,\n  title={Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales},\n  author={Ribka Tiruneh and Joseph A. Kilgore and Gina C. Adam},\n  journal={arXiv preprint arXiv:2612.25084},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25084}\n}",
-      "matched_topics": [
-        "RAG"
-      ]
-    },
-    {
-      "id": "2612.25083",
-      "source": "arXiv",
-      "title": "Recency Decayed Prioritization for Context Estimation in Contextual MDPs",
-      "authors": [
-        "Param Budhraja",
-        "Aditya Gangrade",
-        "Alex Olshevsky",
-        "Venkatesh Saligrama"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "domain": "Machine Learning",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Deploying reinforcement learning policies in the real world requires adapting to environments whose dynamics vary with external conditions. We model this using the contextual Markov Decision Process (cMDP) framework, in which a family of environments is indexed by a low-dimensional context that is unobserved at deployment. The standard ap...",
-      "abs_url": "https://arxiv.org/abs/2612.25083",
-      "pdf_url": "https://arxiv.org/pdf/2612.25083.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{budhraja2026_2612_25083,\n  title={Recency Decayed Prioritization for Context Estimation in Contextual MDPs},\n  author={Param Budhraja and Aditya Gangrade and Alex Olshevsky and Venkatesh Saligrama},\n  journal={arXiv preprint arXiv:2612.25083},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25083}\n}",
-      "matched_topics": [
-        "Reinforcement Learning"
-      ]
-    },
-    {
-      "id": "2612.25079",
-      "source": "arXiv",
-      "title": "Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design",
-      "authors": [
-        "Yuxuan Bao",
-        "Xingyue Zhang",
-        "Mars Liyao Gao",
-        "J. Nathan Kutz"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "domain": "Machine Learning",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Scientific machine learning often models multiscale systems, whose variability spans many interacting time scales. Machine-learning models of such systems are nevertheless compared with aggregate scores, chiefly the root-mean-square error (RMSE) and the Structural Similarity Index Measure (SSIM). We argue that multiscale scientific machin...",
-      "abs_url": "https://arxiv.org/abs/2612.25079",
-      "pdf_url": "https://arxiv.org/pdf/2612.25079.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{bao2026_2612_25079,\n  title={Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design},\n  author={Yuxuan Bao and Xingyue Zhang and Mars Liyao Gao and J. Nathan Kutz},\n  journal={arXiv preprint arXiv:2612.25079},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25079}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.25075",
-      "source": "arXiv",
-      "title": "Theta: A Foundation Model of Neural Networks",
-      "authors": [
-        "Boris Knyazev",
-        "Urban Lutz",
-        "Damian Falk",
-        "David Jin",
-        "Aron Asefaw"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL",
-        "cs.CV"
-      ],
-      "domain": "Machine Learning",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-wei...",
-      "abs_url": "https://arxiv.org/abs/2612.25075",
-      "pdf_url": "https://arxiv.org/pdf/2612.25075.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{knyazev2026_2612_25075,\n  title={Theta: A Foundation Model of Neural Networks},\n  author={Boris Knyazev and Urban Lutz and Damian Falk and David Jin and Aron Asefaw},\n  journal={arXiv preprint arXiv:2612.25075},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25075}\n}",
-      "matched_topics": [
-        "Transformer"
-      ]
-    },
-    {
-      "id": "2612.25069",
-      "source": "arXiv",
-      "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
-      "authors": [
-        "Wei Sun",
-        "Tenzin Gyaltsen",
-        "Ruofeng Liu",
-        "Linh Tran"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "domain": "AI & Reasoning",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies must be designed together, and local modif...",
-      "abs_url": "https://arxiv.org/abs/2612.25069",
-      "pdf_url": "https://arxiv.org/pdf/2612.25069.pdf",
-      "hf_url": null,
-      "code_url": null,
-      "bibtex": "@article{sun2026_2612_25069,\n  title={AnchorOpt: Structured Runtime Optimization in Agent Harnesses},\n  author={Wei Sun and Tenzin Gyaltsen and Ruofeng Liu and Linh Tran},\n  journal={arXiv preprint arXiv:2612.25069},\n  year={2026},\n  url={https://arxiv.org/abs/2612.25069}\n}",
+      "bibtex": "@article{gonzalezsoto2026_2612_27143,\n  title={Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability},\n  author={Mauricio Gonzalez-Soto},\n  journal={arXiv preprint arXiv:2612.27143},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27143}\n}",
       "matched_topics": [
         "Agent"
+      ]
+    },
+    {
+      "id": "2612.27116",
+      "source": "arXiv",
+      "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+      "authors": [
+        "Yupeng Qiu",
+        "Han Fang",
+        "Ee-Chien Chang"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "domain": "LLMs & NLP",
+      "published": "2026-12-16",
+      "upvotes": 0,
+      "keywords": [],
+      "summary": "Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the complete message. Some existing methods incur exponential decoding complexity, while others struggle to recover complet...",
+      "abs_url": "https://arxiv.org/abs/2612.27116",
+      "pdf_url": "https://arxiv.org/pdf/2612.27116.pdf",
+      "hf_url": null,
+      "code_url": null,
+      "bibtex": "@article{qiu2026_2612_27116,\n  title={PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking},\n  author={Yupeng Qiu and Han Fang and Ee-Chien Chang},\n  journal={arXiv preprint arXiv:2612.27116},\n  year={2026},\n  url={https://arxiv.org/abs/2612.27116}\n}",
+      "matched_topics": [
+        "LLM"
       ]
     }
   ]
