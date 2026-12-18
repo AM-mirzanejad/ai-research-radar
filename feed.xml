@@ -4,156 +4,156 @@
     <title>AI Research Radar — Daily ML &amp; AI Digest</title>
     <link>https://github.com/AM-mirzanejad/ai-research-radar</link>
     <description>Daily curated Hugging Face Trending &amp; arXiv AI/ML papers with BibTeX &amp; code links.</description>
-    <lastBuildDate>2026-12-17</lastBuildDate>
+    <lastBuildDate>2026-12-18</lastBuildDate>
     <item>
-      <title>What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction</title>
-      <link>https://arxiv.org/abs/2612.11568</link>
-      <guid isPermaLink="false">2612.11568</guid>
-      <description>[Trending HF] Anticipating the user&#x27;s immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion. (PDF: https://arxiv.org/pdf/2612.11568.pdf)</description>
+      <title>AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks</title>
+      <link>https://arxiv.org/abs/2612.23279</link>
+      <guid isPermaLink="false">2612.23279</guid>
+      <description>[Trending HF] Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 co... (PDF: https://arxiv.org/pdf/2612.23279.pdf)</description>
     </item>
     <item>
-      <title>Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation</title>
-      <link>https://arxiv.org/abs/2612.25958</link>
-      <guid isPermaLink="false">2612.25958</guid>
-      <description>[Trending HF] We introduce PixVerse-Omni, to the best of our knowledge, the world&#x27;s first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimo... (PDF: https://arxiv.org/pdf/2612.25958.pdf)</description>
+      <title>Recurva: Explicit Recursive Self-Improvement via Nested Loops</title>
+      <link>https://arxiv.org/abs/2612.29132</link>
+      <guid isPermaLink="false">2612.29132</guid>
+      <description>[Trending HF] Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when sys... (PDF: https://arxiv.org/pdf/2612.29132.pdf)</description>
     </item>
     <item>
-      <title>Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation</title>
-      <link>https://arxiv.org/abs/2612.26075</link>
-      <guid isPermaLink="false">2612.26075</guid>
-      <description>[Trending HF] StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory. (PDF: https://arxiv.org/pdf/2612.26075.pdf)</description>
+      <title>Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction</title>
+      <link>https://arxiv.org/abs/2612.29005</link>
+      <guid isPermaLink="false">2612.29005</guid>
+      <description>[Trending HF] In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing ... (PDF: https://arxiv.org/pdf/2612.29005.pdf)</description>
     </item>
     <item>
-      <title>Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses</title>
-      <link>https://arxiv.org/abs/2612.21769</link>
-      <guid isPermaLink="false">2612.21769</guid>
-      <description>[Trending HF] Pull-Push Vector Quantization replaces auxiliary codebook and commitment losses by passing reconstruction gradients to all codes through a Gaussian kernel, improving VQ tokenizer training and autoregressive image generation. (PDF: https://arxiv.org/pdf/2612.21769.pdf)</description>
+      <title>AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?</title>
+      <link>https://arxiv.org/abs/2612.29408</link>
+      <guid isPermaLink="false">2612.29408</guid>
+      <description>[Trending HF] Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level c... (PDF: https://arxiv.org/pdf/2612.29408.pdf)</description>
     </item>
     <item>
-      <title>AuraWorld: An Agent Harness for Self-Evolving Code to World</title>
-      <link>https://arxiv.org/abs/2612.26709</link>
-      <guid isPermaLink="false">2612.26709</guid>
-      <description>[Trending HF] In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We ... (PDF: https://arxiv.org/pdf/2612.26709.pdf)</description>
+      <title>ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models</title>
+      <link>https://arxiv.org/abs/2612.21677</link>
+      <guid isPermaLink="false">2612.21677</guid>
+      <description>[Trending HF] ActAlign learns action-aware representations by aligning vision-language model representations with action embeddings and sharing an action decoder with a diffusion action head, improving vision-language-action model performance and generalization. (PDF: https://arxiv.org/pdf/2612.21677.pdf)</description>
     </item>
     <item>
-      <title>Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space</title>
-      <link>https://arxiv.org/abs/2612.23913</link>
-      <guid isPermaLink="false">2612.23913</guid>
-      <description>[Trending HF] Cosmos-Latent-Policy uses a lightweight latent gateway and action expert within a frozen video world model to enable efficient robotic control without video generation, achieving strong simulated and real-world performance. (PDF: https://arxiv.org/pdf/2612.23913.pdf)</description>
+      <title>SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos</title>
+      <link>https://arxiv.org/abs/2612.26210</link>
+      <guid isPermaLink="false">2612.26210</guid>
+      <description>[Trending HF] Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence c... (PDF: https://arxiv.org/pdf/2612.26210.pdf)</description>
     </item>
     <item>
-      <title>BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization</title>
-      <link>https://arxiv.org/abs/2611.09218</link>
-      <guid isPermaLink="false">2611.09218</guid>
-      <description>[Trending HF] Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs expose new difficulties that offline-optimized harnesses may not address. To study ... (PDF: https://arxiv.org/pdf/2611.09218.pdf)</description>
+      <title>Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring</title>
+      <link>https://arxiv.org/abs/2612.25928</link>
+      <guid isPermaLink="false">2612.25928</guid>
+      <description>[Trending HF] In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and ex... (PDF: https://arxiv.org/pdf/2612.25928.pdf)</description>
     </item>
     <item>
-      <title>VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation</title>
-      <link>https://arxiv.org/abs/2612.26190</link>
-      <guid isPermaLink="false">2612.26190</guid>
-      <description>[Trending HF] VideoFoundry is a self-evolving agentic data engine that automates video collection and annotation using verifier feedback to improve target VideoLLM performance across diverse domains, outperforming human annotation at lower cost and faster speed. (PDF: https://arxiv.org/pdf/2612.26190.pdf)</description>
+      <title>StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching</title>
+      <link>https://arxiv.org/abs/2612.29130</link>
+      <guid isPermaLink="false">2612.29130</guid>
+      <description>[Trending HF] StereoGraft converts frozen text-to-video models into stereo video generators without training by branching a right view from the left view&#x27;s sampling trajectory via depth-guided latent warping and a donor chain that maintains cross-view agreement. (PDF: https://arxiv.org/pdf/2612.29130.pdf)</description>
     </item>
     <item>
-      <title>What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models</title>
-      <link>https://arxiv.org/abs/2612.23105</link>
-      <guid isPermaLink="false">2612.23105</guid>
-      <description>[Trending HF] For vision-language-action models, passing concise, action-relevant information that the policy cannot see or infer and matching training context to deployment context improves robotic task success. (PDF: https://arxiv.org/pdf/2612.23105.pdf)</description>
+      <title>DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising</title>
+      <link>https://arxiv.org/abs/2612.29037</link>
+      <guid isPermaLink="false">2612.29037</guid>
+      <description>[Trending HF] Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the condit... (PDF: https://arxiv.org/pdf/2612.29037.pdf)</description>
     </item>
     <item>
-      <title>Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing</title>
-      <link>https://arxiv.org/abs/2612.26249</link>
-      <guid isPermaLink="false">2612.26249</guid>
-      <description>[Trending HF] Lorikeet unifies 13 panoramic photography, perception, and editing tasks in a single multimodal framework that accepts both unstitched dual-fisheye and equirectangular inputs and uses prompt-guided generation and view-consistent text generation without task-specific heads or adapters. (PDF: https://arxiv.org/pdf/2612.26249.pdf)</description>
+      <title>Ageval: Composable and Durable Framework for Evaluating Long-Running Agents</title>
+      <link>https://arxiv.org/abs/2612.28044</link>
+      <guid isPermaLink="false">2612.28044</guid>
+      <description>[Trending HF] As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse. However, existing frameworks often couple interaction control flow to a specif... (PDF: https://arxiv.org/pdf/2612.28044.pdf)</description>
     </item>
     <item>
-      <title>Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction</title>
-      <link>https://arxiv.org/abs/2612.10899</link>
-      <guid isPermaLink="false">2612.10899</guid>
-      <description>[Trending HF] Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observations, leading to frequent spatial inconsistency, missing details, and physical implausibility. Specialized 3D modules can help bridge this 2D-3... (PDF: https://arxiv.org/pdf/2612.10899.pdf)</description>
+      <title>In-Context Learning as a Rehearsal of Recovery for Depth Pruning</title>
+      <link>https://arxiv.org/abs/2612.29360</link>
+      <guid isPermaLink="false">2612.29360</guid>
+      <description>[Trending HF] Scoring transformer block removals by their impact on in-context learning improves depth-pruning selection and post-repair quality across language and vision-language models. (PDF: https://arxiv.org/pdf/2612.29360.pdf)</description>
     </item>
     <item>
-      <title>Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation</title>
-      <link>https://arxiv.org/abs/2612.27215</link>
-      <guid isPermaLink="false">2612.27215</guid>
-      <description>[Trending HF] Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector to maintain long-horizon consistency in real time. (PDF: https://arxiv.org/pdf/2612.27215.pdf)</description>
+      <title>Rethinking Exploration in Online RL with Diffusion-Based Robot Policies</title>
+      <link>https://arxiv.org/abs/2612.17766</link>
+      <guid isPermaLink="false">2612.17766</guid>
+      <description>[Trending HF] Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction. However, exploration spans a high-dimensional space across denoising steps, action chunks, and task episodes, making useful behavioral variations difficult to discover. Guided by an inference-time study o... (PDF: https://arxiv.org/pdf/2612.17766.pdf)</description>
     </item>
     <item>
-      <title>PLAMI: Efficient Robot Agents for Long-Horizon Manipulation</title>
-      <link>https://arxiv.org/abs/2612.19034</link>
-      <guid isPermaLink="false">2612.19034</guid>
-      <description>[Trending HF] PLAMI is an agentic framework that plans, monitors, and intervenes with a frozen vision-language-action policy to improve long-horizon robot task success while reducing inference cost. (PDF: https://arxiv.org/pdf/2612.19034.pdf)</description>
+      <title>What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models</title>
+      <link>https://arxiv.org/abs/2612.29446</link>
+      <guid isPermaLink="false">2612.29446</guid>
+      <description>[Trending HF] In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver&#x27;s most frequent answer serves as a self-defined &quot;golden label&quot;. This avoids human labels but raises a fundamental question:... (PDF: https://arxiv.org/pdf/2612.29446.pdf)</description>
     </item>
     <item>
-      <title>Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis</title>
-      <link>https://arxiv.org/abs/2612.27231</link>
-      <guid isPermaLink="false">2612.27231</guid>
-      <description>[Trending HF] A variational autoencoder method aligns noisy latents with pretrained representations using a semantic denoiser to improve the reconstruction-diffusability trade-off across images, videos, and speech. (PDF: https://arxiv.org/pdf/2612.27231.pdf)</description>
+      <title>ULoC: A Sparse Foundation Model for the Unified Ladder of Causation</title>
+      <link>https://arxiv.org/abs/2612.27545</link>
+      <guid isPermaLink="false">2612.27545</guid>
+      <description>[Trending HF] ULoC is a pretrained prior-data fitted network that unifies causal graph discovery, observational prediction, intervention, data fusion, and individual counterfactual inference for tabular data using sparse row and induced column attention. (PDF: https://arxiv.org/pdf/2612.27545.pdf)</description>
     </item>
     <item>
-      <title>JevAgent: Bringing Decision Models into Agent Systems</title>
-      <link>https://arxiv.org/abs/2612.26255</link>
-      <guid isPermaLink="false">2612.26255</guid>
-      <description>[Trending HF] JevAgent replaces a pretrained vision-language model&#x27;s vocabulary head with a linear decision head and applies reinforcement learning to enable fast, System 1-like action selection, achieving top results on interactive game and mobile GUI benchmarks. (PDF: https://arxiv.org/pdf/2612.26255.pdf)</description>
+      <title>Geometric Decomposition of Reasoning Logic in Latent Spaces</title>
+      <link>https://arxiv.org/abs/2612.28819</link>
+      <guid isPermaLink="false">2612.28819</guid>
+      <description>[Trending HF] A geometric decomposition of latent reasoning chains based on singular value decomposition improves distillation-based latent reasoning by aligning principal directions and expanding orthogonal subspaces, yielding better difficult mathematical reasoning. (PDF: https://arxiv.org/pdf/2612.28819.pdf)</description>
     </item>
     <item>
-      <title>PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering</title>
-      <link>https://arxiv.org/abs/2612.22300</link>
-      <guid isPermaLink="false">2612.22300</guid>
-      <description>[Trending HF] PoseSpecGS aligns cameras and renders modality-specific images from shared Gaussian spectral features and response operators, enabling accurate multimodal novel-view synthesis with efficient zero-shot transfer. (PDF: https://arxiv.org/pdf/2612.22300.pdf)</description>
+      <title>Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden</title>
+      <link>https://arxiv.org/abs/2612.29300</link>
+      <guid isPermaLink="false">2612.29300</guid>
+      <description>[Trending HF] Backdooring language models requires a small constant number of poisoned documents, but clean counter-evidence raises the poisoning threshold while leaving the backdoor latent and reactivatable, with evaluation artifacts and mitigation trade-offs. (PDF: https://arxiv.org/pdf/2612.29300.pdf)</description>
     </item>
     <item>
-      <title>Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure</title>
-      <link>https://arxiv.org/abs/2612.26213</link>
-      <guid isPermaLink="false">2612.26213</guid>
-      <description>[Trending HF] We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing solutions rely on obs... (PDF: https://arxiv.org/pdf/2612.26213.pdf)</description>
+      <title>Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair</title>
+      <link>https://arxiv.org/abs/2612.27258</link>
+      <guid isPermaLink="false">2612.27258</guid>
+      <description>[Trending HF] Understudy prevents text-to-image models from generating protected intellectual property on saturated prompts by auditing early images and selectively rewriting prompts or applying image anchors, while preserving unrelated outputs. (PDF: https://arxiv.org/pdf/2612.27258.pdf)</description>
     </item>
     <item>
-      <title>Implicit Neural Tokenizers</title>
-      <link>https://arxiv.org/abs/2612.26601</link>
-      <guid isPermaLink="false">2612.26601</guid>
-      <description>[Trending HF] We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a... (PDF: https://arxiv.org/pdf/2612.26601.pdf)</description>
+      <title>PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview</title>
+      <link>https://arxiv.org/abs/2612.27478</link>
+      <guid isPermaLink="false">2612.27478</guid>
+      <description>[Trending HF] PixelPrism decouples high-resolution pixel diffusion generation into a frozen low-resolution coarse branch that previews semantic structure and a lightweight high-resolution prism branch that adds fine detail via closed-form timestep matching, enabling faster and preview-consistent sampling. (PDF: https://arxiv.org/pdf/2612.27478.pdf)</description>
     </item>
     <item>
-      <title>NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses</title>
-      <link>https://arxiv.org/abs/2612.25663</link>
-      <guid isPermaLink="false">2612.25663</guid>
-      <description>[Trending HF] A closed-loop multi-objective framework uses an evolving Pareto frontier and a lightweight skill base to guide harness modifications for LLM agents, improving task utility, safety, token consumption, and tool-call cost under matched budgets. (PDF: https://arxiv.org/pdf/2612.25663.pdf)</description>
+      <title>A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth</title>
+      <link>https://arxiv.org/abs/2612.28238</link>
+      <guid isPermaLink="false">2612.28238</guid>
+      <description>[Trending HF] Depth-MOPD improves multi-teacher on-policy distillation by fusing intermediate predictions and dynamically selecting high-loss layers, yielding better specialist fusion and recovery with less training compute. (PDF: https://arxiv.org/pdf/2612.28238.pdf)</description>
     </item>
     <item>
-      <title>DeFormer: Latent-Based Music Source Separation Beyond Four Stems</title>
-      <link>https://arxiv.org/abs/2612.27220</link>
-      <guid isPermaLink="false">2612.27220</guid>
-      <description>[Trending HF] DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision. (PDF: https://arxiv.org/pdf/2612.27220.pdf)</description>
+      <title>WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning</title>
+      <link>https://arxiv.org/abs/2612.09051</link>
+      <guid isPermaLink="false">2612.09051</guid>
+      <description>[Trending HF] Turning a design brief into a geometric shape that can be built and used means supplying what the brief leaves out: the loads, the joints, and whether they will withstand loading. We study this problem for wooden shelving. Frontier agents built upon multimodal large language models (MLLMs) generate plausible 3D shapes; however, even when ... (PDF: https://arxiv.org/pdf/2612.09051.pdf)</description>
     </item>
     <item>
-      <title>NanoRelive: Interactive Video Replay in Real Time</title>
-      <link>https://arxiv.org/abs/2612.27224</link>
-      <guid isPermaLink="false">2612.27224</guid>
-      <description>[Trending HF] A framework stores scenes as editable Gaussian proxies and compact tokens to enable real-time, high-fidelity video replay and object editing across static and dynamic scenes. (PDF: https://arxiv.org/pdf/2612.27224.pdf)</description>
+      <title>Joint Discrete Diffusion</title>
+      <link>https://arxiv.org/abs/2612.29437</link>
+      <guid isPermaLink="false">2612.29437</guid>
+      <description>[Trending HF] Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional ran... (PDF: https://arxiv.org/pdf/2612.29437.pdf)</description>
     </item>
     <item>
-      <title>Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases</title>
-      <link>https://arxiv.org/abs/2612.09835</link>
-      <guid isPermaLink="false">2612.09835</guid>
-      <description>[Trending HF] Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-trai... (PDF: https://arxiv.org/pdf/2612.09835.pdf)</description>
+      <title>PhyState: From RGB to Physics-Grounded 4D Latent World Models</title>
+      <link>https://arxiv.org/abs/2612.28870</link>
+      <guid isPermaLink="false">2612.28870</guid>
+      <description>[Trending HF] We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4D perception and roll it forward to gene... (PDF: https://arxiv.org/pdf/2612.28870.pdf)</description>
     </item>
     <item>
-      <title>Cardea: Learning How Much Robot Policies Should Rely on Imagination</title>
-      <link>https://arxiv.org/abs/2612.27229</link>
-      <guid isPermaLink="false">2612.27229</guid>
-      <description>[Trending HF] A learned state-dependent gate scales attention from action tokens to an imagined future, enabling a robot policy to adapt between fully using and ignoring that future and improving task success. (PDF: https://arxiv.org/pdf/2612.27229.pdf)</description>
+      <title>AMoMo: The Future as a Query for World Motion Models</title>
+      <link>https://arxiv.org/abs/2612.29449</link>
+      <guid isPermaLink="false">2612.29449</guid>
+      <description>[Trending HF] We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse... (PDF: https://arxiv.org/pdf/2612.29449.pdf)</description>
     </item>
     <item>
-      <title>Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration</title>
-      <link>https://arxiv.org/abs/2612.07094</link>
-      <guid isPermaLink="false">2612.07094</guid>
-      <description>[Trending HF] A risk-aware framework for small-large language model collaboration dynamically decides when and how to intervene at the step level, improving reasoning accuracy while balancing computation. (PDF: https://arxiv.org/pdf/2612.07094.pdf)</description>
+      <title>Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation</title>
+      <link>https://arxiv.org/abs/2612.29327</link>
+      <guid isPermaLink="false">2612.29327</guid>
+      <description>[Trending HF] Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We intro... (PDF: https://arxiv.org/pdf/2612.29327.pdf)</description>
     </item>
     <item>
-      <title>Joint Hiddenness in Risk-Weighted Compute Permit Enforcement</title>
-      <link>https://arxiv.org/abs/2612.25838</link>
-      <guid isPermaLink="false">2612.25838</guid>
-      <description>[Trending HF] Compute thresholds are central to emerging AI regulations, yet training compute is largely estimated by the developers themselves. Risk-weighted compute permits are a proposed regulatory instrument modelled after emissions permits, in which a developer has to retire permits for each training run, and the number is determined by both the c... (PDF: https://arxiv.org/pdf/2612.25838.pdf)</description>
+      <title>Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search</title>
+      <link>https://arxiv.org/abs/2612.23820</link>
+      <guid isPermaLink="false">2612.23820</guid>
+      <description>[Trending HF] Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We present RotSTHN, a rotation-aware deep homography estimator whose architecture t... (PDF: https://arxiv.org/pdf/2612.23820.pdf)</description>
     </item>
   </channel>
 </rss>

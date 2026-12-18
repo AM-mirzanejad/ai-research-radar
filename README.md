@@ -4,7 +4,7 @@
   <p>
     <a href="https://am-mirzanejad.github.io/ai-research-radar/"><img src="https://img.shields.io/badge/Live_Web_App-Search_%26_Copy_BibTeX-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Web App" /></a>
     <a href="./feed.xml"><img src="https://img.shields.io/badge/RSS_Feed-Subscribe-F59E0B?style=for-the-badge&logo=rss&logoColor=white" alt="RSS Feed" /></a>
-    <a href="./digests/2026-12-17.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>
+    <a href="./digests/2026-12-18.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>
   </p>
 </div>
 
@@ -17,37 +17,39 @@
 - 🌐 **Interactive Web Radar (`docs/index.html`):** Instant search, topic filters, and `Has Code` filtering on GitHub Pages.
 - 📡 **Zero-Dependency CLI & Forkable Config:** Edit `config.json` to track your own research keywords (`LLM`, `Agent`, `Diffusion`, `ECG`, etc.).
 
-## 🔥 Top Trending AI Papers (2026-12-17)
+## 🔥 Top Trending AI Papers (2026-12-18)
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](https://arxiv.org/abs/2612.11568) | `Trending HF` | ▲ 91 | — | [PDF](https://arxiv.org/pdf/2612.11568.pdf) |
-| [Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](https://arxiv.org/abs/2612.25958) | `Trending HF` | ▲ 52 | — | [PDF](https://arxiv.org/pdf/2612.25958.pdf) |
-| [Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](https://arxiv.org/abs/2612.26075) | `Trending HF` | ▲ 40 | — | [PDF](https://arxiv.org/pdf/2612.26075.pdf) |
-| [Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses](https://arxiv.org/abs/2612.21769) | `Trending HF` | ▲ 36 | — | [PDF](https://arxiv.org/pdf/2612.21769.pdf) |
-| [AuraWorld: An Agent Harness for Self-Evolving Code to World](https://arxiv.org/abs/2612.26709) | `Trending HF` | ▲ 32 | — | [PDF](https://arxiv.org/pdf/2612.26709.pdf) |
-| [Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space](https://arxiv.org/abs/2612.23913) | `Trending HF` | ▲ 29 | — | [PDF](https://arxiv.org/pdf/2612.23913.pdf) |
-| [BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization](https://arxiv.org/abs/2611.09218) | `Trending HF` | ▲ 25 | — | [PDF](https://arxiv.org/pdf/2611.09218.pdf) |
-| [VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation](https://arxiv.org/abs/2612.26190) | `Trending HF` | ▲ 18 | — | [PDF](https://arxiv.org/pdf/2612.26190.pdf) |
+| [AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](https://arxiv.org/abs/2612.23279) | `Trending HF` | ▲ 194 | — | [PDF](https://arxiv.org/pdf/2612.23279.pdf) |
+| [Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://arxiv.org/abs/2612.29132) | `Trending HF` | ▲ 39 | — | [PDF](https://arxiv.org/pdf/2612.29132.pdf) |
+| [Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction](https://arxiv.org/abs/2612.29005) | `Trending HF` | ▲ 23 | — | [PDF](https://arxiv.org/pdf/2612.29005.pdf) |
+| [AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?](https://arxiv.org/abs/2612.29408) | `Trending HF` | ▲ 22 | — | [PDF](https://arxiv.org/pdf/2612.29408.pdf) |
+| [ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models](https://arxiv.org/abs/2612.21677) | `Trending HF` | ▲ 16 | — | [PDF](https://arxiv.org/pdf/2612.21677.pdf) |
+| [SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](https://arxiv.org/abs/2612.26210) | `Trending HF` | ▲ 15 | — | [PDF](https://arxiv.org/pdf/2612.26210.pdf) |
+| [Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring](https://arxiv.org/abs/2612.25928) | `Trending HF` | ▲ 14 | — | [PDF](https://arxiv.org/pdf/2612.25928.pdf) |
+| [StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching](https://arxiv.org/abs/2612.29130) | `Trending HF` | ▲ 13 | — | [PDF](https://arxiv.org/pdf/2612.29130.pdf) |
 
 ## 💻 Papers with Open-Source Code
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness](https://arxiv.org/abs/2612.27210) | `Computer Vision` | — | [💻 Repo](https://github.com/Jiacheng8/CEVR) | [PDF](https://arxiv.org/pdf/2612.27210.pdf) |
+| [Geometric Decomposition of Reasoning Logic in Latent Spaces](https://arxiv.org/abs/2612.28819) | `Trending HF` | ▲ 2 | [💻 Repo](https://github.com/Newiz430/Geometric-Decomposition) | [PDF](https://arxiv.org/pdf/2612.28819.pdf) |
+| [Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation](https://arxiv.org/abs/2612.29327) | `Trending HF` | ▲ 1 | [💻 Repo](https://huggingface.co/datasets/EnergyAI-MBZUAI) | [PDF](https://arxiv.org/pdf/2612.29327.pdf) |
+| [Executable annotations of SAE features](https://arxiv.org/abs/2612.29416) | `Machine Learning` | — | [💻 Repo](https://github.com/ansingh1214/feature-dissection) | [PDF](https://arxiv.org/pdf/2612.29416.pdf) |
 
 ## 🆕 Fresh from arXiv
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning](https://arxiv.org/abs/2612.27228) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.27228.pdf) |
-| [Sampling a Language Model by Perturbing Its Weights](https://arxiv.org/abs/2612.27227) | `AI & Reasoning` | — | — | [PDF](https://arxiv.org/pdf/2612.27227.pdf) |
-| [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](https://arxiv.org/abs/2612.27226) | `Robotics & Agents` | — | — | [PDF](https://arxiv.org/pdf/2612.27226.pdf) |
-| [Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](https://arxiv.org/abs/2612.27214) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.27214.pdf) |
-| [Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](https://arxiv.org/abs/2612.27211) | `AI & Reasoning` | — | — | [PDF](https://arxiv.org/pdf/2612.27211.pdf) |
-| [Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness](https://arxiv.org/abs/2612.27210) | `Computer Vision` | — | [💻 Repo](https://github.com/Jiacheng8/CEVR) | [PDF](https://arxiv.org/pdf/2612.27210.pdf) |
-| [LidarCity: LiDAR Simulation in a Procedurally Generated World](https://arxiv.org/abs/2612.27206) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.27206.pdf) |
-| [Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity](https://arxiv.org/abs/2612.27198) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.27198.pdf) |
+| [On Post-Hoc Dimensionality Reduction of Text Embeddings](https://arxiv.org/abs/2612.29450) | `LLMs & NLP` | — | — | [PDF](https://arxiv.org/pdf/2612.29450.pdf) |
+| [RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](https://arxiv.org/abs/2612.29448) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29448.pdf) |
+| [Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.29447) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29447.pdf) |
+| [Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](https://arxiv.org/abs/2612.29444) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29444.pdf) |
+| [OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation](https://arxiv.org/abs/2612.29445) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29445.pdf) |
+| [Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images](https://arxiv.org/abs/2612.29443) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29443.pdf) |
+| [DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language](https://arxiv.org/abs/2612.29442) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29442.pdf) |
+| [MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](https://arxiv.org/abs/2612.29441) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29441.pdf) |
 
 ## 🛠️ CLI Usage & Customization
 ```bash
@@ -59,4 +61,4 @@ python3 digest.py --topic "agent" --code-only
 ```
 
 ## 📅 Daily Archive
-[2026-12-17](./digests/2026-12-17.md) • [2026-12-16](./digests/2026-12-16.md) • [2026-12-15](./digests/2026-12-15.md) • [2026-12-12](./digests/2026-12-12.md) • [2026-12-11](./digests/2026-12-11.md) • [2026-12-10](./digests/2026-12-10.md)
+[2026-12-18](./digests/2026-12-18.md) • [2026-12-17](./digests/2026-12-17.md) • [2026-12-16](./digests/2026-12-16.md) • [2026-12-15](./digests/2026-12-15.md) • [2026-12-12](./digests/2026-12-12.md) • [2026-12-11](./digests/2026-12-11.md) • [2026-12-10](./digests/2026-12-10.md)
