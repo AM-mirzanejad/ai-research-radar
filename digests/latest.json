@@ -1,37 +1,9 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "total": 46,
   "hf_count": 25,
   "code_count": 3,
   "papers": [
-    {
-      "id": "2612.23279",
-      "source": "Hugging Face Daily",
-      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-      "authors": [
-        "Kirill Borodin",
-        "Maxim Maslov",
-        "Vasilii Kudryavtsev",
-        "German Berezin",
-        "Ksenia Lysikova"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-14",
-      "upvotes": 345,
-      "keywords": [],
-      "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 co...",
-      "abs_url": "https://arxiv.org/abs/2612.23279",
-      "pdf_url": "https://arxiv.org/pdf/2612.23279.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.23279",
-      "code_url": null,
-      "bibtex": "@article{borodin2026_2612_23279,\n  title={AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks},\n  author={Kirill Borodin and Maxim Maslov and Vasilii Kudryavtsev and German Berezin and Ksenia Lysikova},\n  journal={arXiv preprint arXiv:2612.23279},\n  year={2026},\n  url={https://arxiv.org/abs/2612.23279}\n}",
-      "matched_topics": [
-        "Benchmark"
-      ]
-    },
     {
       "id": "2612.28817",
       "source": "Hugging Face Daily",
@@ -48,7 +20,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-17",
-      "upvotes": 75,
+      "upvotes": 84,
       "keywords": [],
       "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and a...",
       "abs_url": "https://arxiv.org/abs/2612.28817",
@@ -58,6 +30,34 @@
       "bibtex": "@article{chen2026_2612_28817,\n  title={ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments},\n  author={Haoyuan Chen and Shuo Liang and Hexin Wang and Yixing Ma and Zhongjie Lao},\n  journal={arXiv preprint arXiv:2612.28817},\n  year={2026},\n  url={https://arxiv.org/abs/2612.28817}\n}",
       "matched_topics": [
         "Agent",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.23279",
+      "source": "Hugging Face Daily",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "authors": [
+        "Kirill Borodin",
+        "Maxim Maslov",
+        "Vasilii Kudryavtsev",
+        "German Berezin",
+        "Ksenia Lysikova"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-14",
+      "upvotes": 82,
+      "keywords": [],
+      "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 co...",
+      "abs_url": "https://arxiv.org/abs/2612.23279",
+      "pdf_url": "https://arxiv.org/pdf/2612.23279.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.23279",
+      "code_url": null,
+      "bibtex": "@article{borodin2026_2612_23279,\n  title={AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks},\n  author={Kirill Borodin and Maxim Maslov and Vasilii Kudryavtsev and German Berezin and Ksenia Lysikova},\n  journal={arXiv preprint arXiv:2612.23279},\n  year={2026},\n  url={https://arxiv.org/abs/2612.23279}\n}",
+      "matched_topics": [
         "Benchmark"
       ]
     },
@@ -77,7 +77,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-15",
-      "upvotes": 41,
+      "upvotes": 52,
       "keywords": [],
       "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zer...",
       "abs_url": "https://arxiv.org/abs/2612.25628",
@@ -105,7 +105,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-16",
-      "upvotes": 20,
+      "upvotes": 21,
       "keywords": [],
       "summary": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence c...",
       "abs_url": "https://arxiv.org/abs/2612.26210",
@@ -133,7 +133,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-14",
-      "upvotes": 17,
+      "upvotes": 19,
       "keywords": [
         "vision-language models (VLMs)",
         "vision-language-action models (VLAs)",
@@ -149,6 +149,42 @@
       "bibtex": "@article{yang2026_2612_21677,\n  title={ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models},\n  author={Yiyuan Yang and Guodong Long and Xiangpeng Yang and Dikai Liu and Qinghua Lu},\n  journal={arXiv preprint arXiv:2612.21677},\n  year={2026},\n  url={https://arxiv.org/abs/2612.21677}\n}",
       "matched_topics": [
         "Diffusion"
+      ]
+    },
+    {
+      "id": "2612.28290",
+      "source": "Hugging Face Daily",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "authors": [
+        "Siqi Miao",
+        "Xuehan Xiong",
+        "Youbao Tang",
+        "Bo Wu",
+        "Pan Li"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-17",
+      "upvotes": 12,
+      "keywords": [
+        "search agents",
+        "post-training",
+        "SFT",
+        "asynchronous RL",
+        "outcome-gated reward"
+      ],
+      "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
+      "abs_url": "https://arxiv.org/abs/2612.28290",
+      "pdf_url": "https://arxiv.org/pdf/2612.28290.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.28290",
+      "code_url": null,
+      "bibtex": "@article{miao2026_2612_28290,\n  title={Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis},\n  author={Siqi Miao and Xuehan Xiong and Youbao Tang and Bo Wu and Pan Li},\n  journal={arXiv preprint arXiv:2612.28290},\n  year={2026},\n  url={https://arxiv.org/abs/2612.28290}\n}",
+      "matched_topics": [
+        "Agent",
+        "Reinforcement Learning",
+        "Benchmark"
       ]
     },
     {
@@ -199,7 +235,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-17",
-      "upvotes": 10,
+      "upvotes": 11,
       "keywords": [
         "video generation models",
         "physical plausibility",
@@ -216,15 +252,15 @@
       "matched_topics": []
     },
     {
-      "id": "2612.28290",
+      "id": "2612.29393",
       "source": "Hugging Face Daily",
-      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "title": "Benchmarking Embodied Fluid Intelligence",
       "authors": [
-        "Siqi Miao",
-        "Xuehan Xiong",
-        "Youbao Tang",
-        "Bo Wu",
-        "Pan Li"
+        "Boyang Deng",
+        "Carl Vondrick",
+        "Raja Giryes",
+        "Santhosh Kumar Ramakrishnan",
+        "Kevin Chen"
       ],
       "categories": [
         "Trending HF"
@@ -232,22 +268,15 @@
       "domain": "Trending HF",
       "published": "2026-12-17",
       "upvotes": 9,
-      "keywords": [
-        "search agents",
-        "post-training",
-        "SFT",
-        "asynchronous RL",
-        "outcome-gated reward"
-      ],
-      "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
-      "abs_url": "https://arxiv.org/abs/2612.28290",
-      "pdf_url": "https://arxiv.org/pdf/2612.28290.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.28290",
+      "keywords": [],
+      "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment fr...",
+      "abs_url": "https://arxiv.org/abs/2612.29393",
+      "pdf_url": "https://arxiv.org/pdf/2612.29393.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.29393",
       "code_url": null,
-      "bibtex": "@article{miao2026_2612_28290,\n  title={Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis},\n  author={Siqi Miao and Xuehan Xiong and Youbao Tang and Bo Wu and Pan Li},\n  journal={arXiv preprint arXiv:2612.28290},\n  year={2026},\n  url={https://arxiv.org/abs/2612.28290}\n}",
+      "bibtex": "@article{deng2026_2612_29393,\n  title={Benchmarking Embodied Fluid Intelligence},\n  author={Boyang Deng and Carl Vondrick and Raja Giryes and Santhosh Kumar Ramakrishnan and Kevin Chen},\n  journal={arXiv preprint arXiv:2612.29393},\n  year={2026},\n  url={https://arxiv.org/abs/2612.29393}\n}",
       "matched_topics": [
         "Agent",
-        "Reinforcement Learning",
         "Benchmark"
       ]
     },
@@ -280,35 +309,6 @@
       ]
     },
     {
-      "id": "2612.29393",
-      "source": "Hugging Face Daily",
-      "title": "Benchmarking Embodied Fluid Intelligence",
-      "authors": [
-        "Boyang Deng",
-        "Carl Vondrick",
-        "Raja Giryes",
-        "Santhosh Kumar Ramakrishnan",
-        "Kevin Chen"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-17",
-      "upvotes": 7,
-      "keywords": [],
-      "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment fr...",
-      "abs_url": "https://arxiv.org/abs/2612.29393",
-      "pdf_url": "https://arxiv.org/pdf/2612.29393.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.29393",
-      "code_url": null,
-      "bibtex": "@article{deng2026_2612_29393,\n  title={Benchmarking Embodied Fluid Intelligence},\n  author={Boyang Deng and Carl Vondrick and Raja Giryes and Santhosh Kumar Ramakrishnan and Kevin Chen},\n  journal={arXiv preprint arXiv:2612.29393},\n  year={2026},\n  url={https://arxiv.org/abs/2612.29393}\n}",
-      "matched_topics": [
-        "Agent",
-        "Benchmark"
-      ]
-    },
-    {
       "id": "2612.28528",
       "source": "Hugging Face Daily",
       "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
@@ -324,7 +324,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-17",
-      "upvotes": 6,
+      "upvotes": 7,
       "keywords": [
         "Joint-embedding predictive architecture (JEPA)",
         "world models",
@@ -357,7 +357,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-17",
-      "upvotes": 6,
+      "upvotes": 7,
       "keywords": [],
       "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question:...",
       "abs_url": "https://arxiv.org/abs/2612.29446",
@@ -367,6 +367,68 @@
       "bibtex": "@article{thawkar2026_2612_29446,\n  title={What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models},\n  author={Ritesh Thawkar and Sara Ghaboura and Omkar Thawakar and Salman Khan and Fahad Shahbaz Khan},\n  journal={arXiv preprint arXiv:2612.29446},\n  year={2026},\n  url={https://arxiv.org/abs/2612.29446}\n}",
       "matched_topics": [
         "Multimodal"
+      ]
+    },
+    {
+      "id": "2612.29367",
+      "source": "Hugging Face Daily",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "authors": [
+        "Shuhong Zheng",
+        "Sushant Veer",
+        "Thomas Tian",
+        "Han Qi",
+        "Yulong Cao"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-17",
+      "upvotes": 5,
+      "keywords": [
+        "world models",
+        "safety-critical world model",
+        "controllable generation",
+        "pretrained world model",
+        "visual history"
+      ],
+      "summary": "A controllable safety-critical world model generates safe and unsafe driving futures from visual history, ego meta-action, and safety labels, enabling safety benchmarking and policy fine-tuning that reduces unsafe behaviors.",
+      "abs_url": "https://arxiv.org/abs/2612.29367",
+      "pdf_url": "https://arxiv.org/pdf/2612.29367.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.29367",
+      "code_url": null,
+      "bibtex": "@article{zheng2026_2612_29367,\n  title={DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies},\n  author={Shuhong Zheng and Sushant Veer and Thomas Tian and Han Qi and Yulong Cao},\n  journal={arXiv preprint arXiv:2612.29367},\n  year={2026},\n  url={https://arxiv.org/abs/2612.29367}\n}",
+      "matched_topics": [
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.29437",
+      "source": "Hugging Face Daily",
+      "title": "Joint Discrete Diffusion",
+      "authors": [
+        "Andreas Bjerregaard",
+        "Ole Winther"
+      ],
+      "categories": [
+        "Trending HF",
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-17",
+      "upvotes": 5,
+      "keywords": [],
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional ran...",
+      "abs_url": "https://arxiv.org/abs/2612.29437",
+      "pdf_url": "https://arxiv.org/pdf/2612.29437.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.29437",
+      "code_url": null,
+      "bibtex": "@article{bjerregaard2026_2612_29437,\n  title={Joint Discrete Diffusion},\n  author={Andreas Bjerregaard and Ole Winther},\n  journal={arXiv preprint arXiv:2612.29437},\n  year={2026},\n  url={https://arxiv.org/abs/2612.29437}\n}",
+      "matched_topics": [
+        "Diffusion"
       ]
     },
     {
@@ -399,63 +461,29 @@
       ]
     },
     {
-      "id": "2612.29437",
+      "id": "2612.28106",
       "source": "Hugging Face Daily",
-      "title": "Joint Discrete Diffusion",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
       "authors": [
-        "Andreas Bjerregaard",
-        "Ole Winther"
-      ],
-      "categories": [
-        "Trending HF",
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-17",
-      "upvotes": 4,
-      "keywords": [],
-      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional ran...",
-      "abs_url": "https://arxiv.org/abs/2612.29437",
-      "pdf_url": "https://arxiv.org/pdf/2612.29437.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.29437",
-      "code_url": null,
-      "bibtex": "@article{bjerregaard2026_2612_29437,\n  title={Joint Discrete Diffusion},\n  author={Andreas Bjerregaard and Ole Winther},\n  journal={arXiv preprint arXiv:2612.29437},\n  year={2026},\n  url={https://arxiv.org/abs/2612.29437}\n}",
-      "matched_topics": [
-        "Diffusion"
-      ]
-    },
-    {
-      "id": "2612.29367",
-      "source": "Hugging Face Daily",
-      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
-      "authors": [
-        "Shuhong Zheng",
-        "Sushant Veer",
-        "Thomas Tian",
-        "Han Qi",
-        "Yulong Cao"
+        "Harsh Pare",
+        "Naman Jain",
+        "Jayakrishna Sahit Patnala",
+        "Sachin Kumar Singh",
+        "Siddharth Batra"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
       "published": "2026-12-17",
-      "upvotes": 3,
-      "keywords": [
-        "world models",
-        "safety-critical world model",
-        "controllable generation",
-        "pretrained world model",
-        "visual history"
-      ],
-      "summary": "A controllable safety-critical world model generates safe and unsafe driving futures from visual history, ego meta-action, and safety labels, enabling safety benchmarking and policy fine-tuning that reduces unsafe behaviors.",
-      "abs_url": "https://arxiv.org/abs/2612.29367",
-      "pdf_url": "https://arxiv.org/pdf/2612.29367.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.29367",
+      "upvotes": 4,
+      "keywords": [],
+      "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech...",
+      "abs_url": "https://arxiv.org/abs/2612.28106",
+      "pdf_url": "https://arxiv.org/pdf/2612.28106.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.28106",
       "code_url": null,
-      "bibtex": "@article{zheng2026_2612_29367,\n  title={DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies},\n  author={Shuhong Zheng and Sushant Veer and Thomas Tian and Han Qi and Yulong Cao},\n  journal={arXiv preprint arXiv:2612.29367},\n  year={2026},\n  url={https://arxiv.org/abs/2612.29367}\n}",
+      "bibtex": "@article{pare2026_2612_28106,\n  title={DECIDE Benchmark: Decision Evaluation in Calls},\n  author={Harsh Pare and Naman Jain and Jayakrishna Sahit Patnala and Sachin Kumar Singh and Siddharth Batra},\n  journal={arXiv preprint arXiv:2612.28106},\n  year={2026},\n  url={https://arxiv.org/abs/2612.28106}\n}",
       "matched_topics": [
         "Benchmark"
       ]
@@ -476,7 +504,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-17",
-      "upvotes": 3,
+      "upvotes": 4,
       "keywords": [
         "LLM-based recommender systems",
         "natural-language user profiles",
@@ -493,6 +521,40 @@
       "matched_topics": [
         "LLM",
         "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.22924",
+      "source": "Hugging Face Daily",
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "authors": [
+        "Khiem Vuong",
+        "Nikhil Keetha",
+        "Johannes Schönberger",
+        "Lorenzo Bertoni",
+        "Christian Richardt"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-14",
+      "upvotes": 3,
+      "keywords": [
+        "camera-controllable 360° video",
+        "perspective images",
+        "novel-view synthesis",
+        "3D reconstruction",
+        "video diffusion priors"
+      ],
+      "summary": "Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator.",
+      "abs_url": "https://arxiv.org/abs/2612.22924",
+      "pdf_url": "https://arxiv.org/pdf/2612.22924.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.22924",
+      "code_url": null,
+      "bibtex": "@article{vuong2026_2612_22924,\n  title={Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning},\n  author={Khiem Vuong and Nikhil Keetha and Johannes Schönberger and Lorenzo Bertoni and Christian Richardt},\n  journal={arXiv preprint arXiv:2612.22924},\n  year={2026},\n  url={https://arxiv.org/abs/2612.22924}\n}",
+      "matched_topics": [
+        "Diffusion"
       ]
     },
     {
@@ -554,68 +616,6 @@
       ]
     },
     {
-      "id": "2612.22924",
-      "source": "Hugging Face Daily",
-      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
-      "authors": [
-        "Khiem Vuong",
-        "Nikhil Keetha",
-        "Johannes Schönberger",
-        "Lorenzo Bertoni",
-        "Christian Richardt"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-14",
-      "upvotes": 2,
-      "keywords": [
-        "camera-controllable 360° video",
-        "perspective images",
-        "novel-view synthesis",
-        "3D reconstruction",
-        "video diffusion priors"
-      ],
-      "summary": "Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator.",
-      "abs_url": "https://arxiv.org/abs/2612.22924",
-      "pdf_url": "https://arxiv.org/pdf/2612.22924.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.22924",
-      "code_url": null,
-      "bibtex": "@article{vuong2026_2612_22924,\n  title={Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning},\n  author={Khiem Vuong and Nikhil Keetha and Johannes Schönberger and Lorenzo Bertoni and Christian Richardt},\n  journal={arXiv preprint arXiv:2612.22924},\n  year={2026},\n  url={https://arxiv.org/abs/2612.22924}\n}",
-      "matched_topics": [
-        "Diffusion"
-      ]
-    },
-    {
-      "id": "2612.28106",
-      "source": "Hugging Face Daily",
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-      "authors": [
-        "Harsh Pare",
-        "Naman Jain",
-        "Jayakrishna Sahit Patnala",
-        "Sachin Kumar Singh",
-        "Siddharth Batra"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-17",
-      "upvotes": 2,
-      "keywords": [],
-      "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech...",
-      "abs_url": "https://arxiv.org/abs/2612.28106",
-      "pdf_url": "https://arxiv.org/pdf/2612.28106.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.28106",
-      "code_url": null,
-      "bibtex": "@article{pare2026_2612_28106,\n  title={DECIDE Benchmark: Decision Evaluation in Calls},\n  author={Harsh Pare and Naman Jain and Jayakrishna Sahit Patnala and Sachin Kumar Singh and Siddharth Batra},\n  journal={arXiv preprint arXiv:2612.28106},\n  year={2026},\n  url={https://arxiv.org/abs/2612.28106}\n}",
-      "matched_topics": [
-        "Benchmark"
-      ]
-    },
-    {
       "id": "2612.28870",
       "source": "Hugging Face Daily",
       "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
@@ -639,6 +639,62 @@
       "hf_url": "https://huggingface.co/papers/2612.28870",
       "code_url": null,
       "bibtex": "@article{wu2026_2612_28870,\n  title={PhyState: From RGB to Physics-Grounded 4D Latent World Models},\n  author={Yuqun Wu and Vikram Voleti and Mallikarjun Byrasandra Ramalinga Reddy and Henry Che and Wei Cao},\n  journal={arXiv preprint arXiv:2612.28870},\n  year={2026},\n  url={https://arxiv.org/abs/2612.28870}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.29449",
+      "source": "Hugging Face Daily",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "authors": [
+        "Xiaoqian Liang",
+        "Hongyuan Chen",
+        "Yongshan Zhu",
+        "Binbin Huang",
+        "Anpei Chen"
+      ],
+      "categories": [
+        "Trending HF",
+        "cs.CV"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-17",
+      "upvotes": 2,
+      "keywords": [],
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse...",
+      "abs_url": "https://arxiv.org/abs/2612.29449",
+      "pdf_url": "https://arxiv.org/pdf/2612.29449.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.29449",
+      "code_url": null,
+      "bibtex": "@article{liang2026_2612_29449,\n  title={AMoMo: The Future as a Query for World Motion Models},\n  author={Xiaoqian Liang and Hongyuan Chen and Yongshan Zhu and Binbin Huang and Anpei Chen},\n  journal={arXiv preprint arXiv:2612.29449},\n  year={2026},\n  url={https://arxiv.org/abs/2612.29449}\n}",
+      "matched_topics": [
+        "Diffusion",
+        "Transformer"
+      ]
+    },
+    {
+      "id": "2612.23707",
+      "source": "Hugging Face Daily",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "authors": [
+        "Mickel Liu",
+        "Arman Zharmagambetov",
+        "Liwei Jiang",
+        "Jacqueline He",
+        "Luke Zettlemoyer"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-15",
+      "upvotes": 1,
+      "keywords": [],
+      "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by gen...",
+      "abs_url": "https://arxiv.org/abs/2612.23707",
+      "pdf_url": "https://arxiv.org/pdf/2612.23707.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.23707",
+      "code_url": null,
+      "bibtex": "@article{liu2026_2612_23707,\n  title={Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety},\n  author={Mickel Liu and Arman Zharmagambetov and Liwei Jiang and Jacqueline He and Luke Zettlemoyer},\n  journal={arXiv preprint arXiv:2612.23707},\n  year={2026},\n  url={https://arxiv.org/abs/2612.23707}\n}",
       "matched_topics": []
     },
     {
@@ -666,36 +722,6 @@
       "matched_topics": []
     },
     {
-      "id": "2612.29449",
-      "source": "Hugging Face Daily",
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "authors": [
-        "Xiaoqian Liang",
-        "Hongyuan Chen",
-        "Yongshan Zhu",
-        "Binbin Huang",
-        "Anpei Chen"
-      ],
-      "categories": [
-        "Trending HF",
-        "cs.CV"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-17",
-      "upvotes": 1,
-      "keywords": [],
-      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse...",
-      "abs_url": "https://arxiv.org/abs/2612.29449",
-      "pdf_url": "https://arxiv.org/pdf/2612.29449.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.29449",
-      "code_url": null,
-      "bibtex": "@article{liang2026_2612_29449,\n  title={AMoMo: The Future as a Query for World Motion Models},\n  author={Xiaoqian Liang and Hongyuan Chen and Yongshan Zhu and Binbin Huang and Anpei Chen},\n  journal={arXiv preprint arXiv:2612.29449},\n  year={2026},\n  url={https://arxiv.org/abs/2612.29449}\n}",
-      "matched_topics": [
-        "Diffusion",
-        "Transformer"
-      ]
-    },
-    {
       "id": "2612.23820",
       "source": "Hugging Face Daily",
       "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
@@ -718,32 +744,6 @@
       "hf_url": "https://huggingface.co/papers/2612.23820",
       "code_url": null,
       "bibtex": "@article{xiao2026_2612_23820,\n  title={Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search},\n  author={Jiuhong Xiao and Ning Zhang and Adrian Bojko and Giuseppe Loianno},\n  journal={arXiv preprint arXiv:2612.23820},\n  year={2026},\n  url={https://arxiv.org/abs/2612.23820}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.23707",
-      "source": "Hugging Face Daily",
-      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
-      "authors": [
-        "Mickel Liu",
-        "Arman Zharmagambetov",
-        "Liwei Jiang",
-        "Jacqueline He",
-        "Luke Zettlemoyer"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-15",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by gen...",
-      "abs_url": "https://arxiv.org/abs/2612.23707",
-      "pdf_url": "https://arxiv.org/pdf/2612.23707.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.23707",
-      "code_url": null,
-      "bibtex": "@article{liu2026_2612_23707,\n  title={Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety},\n  author={Mickel Liu and Arman Zharmagambetov and Liwei Jiang and Jacqueline He and Luke Zettlemoyer},\n  journal={arXiv preprint arXiv:2612.23707},\n  year={2026},\n  url={https://arxiv.org/abs/2612.23707}\n}",
       "matched_topics": []
     },
     {
