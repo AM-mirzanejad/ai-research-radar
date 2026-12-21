@@ -4,7 +4,7 @@
   <p>
     <a href="https://am-mirzanejad.github.io/ai-research-radar/"><img src="https://img.shields.io/badge/Live_Web_App-Search_%26_Copy_BibTeX-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Web App" /></a>
     <a href="./feed.xml"><img src="https://img.shields.io/badge/RSS_Feed-Subscribe-F59E0B?style=for-the-badge&logo=rss&logoColor=white" alt="RSS Feed" /></a>
-    <a href="./digests/2026-12-20.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>
+    <a href="./digests/2026-12-21.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>
   </p>
 </div>
 
@@ -17,39 +17,38 @@
 - 🌐 **Interactive Web Radar (`docs/index.html`):** Instant search, topic filters, and `Has Code` filtering on GitHub Pages.
 - 📡 **Zero-Dependency CLI & Forkable Config:** Edit `config.json` to track your own research keywords (`LLM`, `Agent`, `Diffusion`, `ECG`, etc.).
 
-## 🔥 Top Trending AI Papers (2026-12-20)
+## 🔥 Top Trending AI Papers (2026-12-21)
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://arxiv.org/abs/2612.28817) | `Trending HF` | ▲ 84 | — | [PDF](https://arxiv.org/pdf/2612.28817.pdf) |
-| [AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](https://arxiv.org/abs/2612.23279) | `Trending HF` | ▲ 82 | — | [PDF](https://arxiv.org/pdf/2612.23279.pdf) |
-| [FEAL: The First Exam for Agentic Laboratories](https://arxiv.org/abs/2612.25628) | `Trending HF` | ▲ 52 | — | [PDF](https://arxiv.org/pdf/2612.25628.pdf) |
-| [SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](https://arxiv.org/abs/2612.26210) | `Trending HF` | ▲ 21 | — | [PDF](https://arxiv.org/pdf/2612.26210.pdf) |
-| [ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models](https://arxiv.org/abs/2612.21677) | `Trending HF` | ▲ 19 | — | [PDF](https://arxiv.org/pdf/2612.21677.pdf) |
-| [Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](https://arxiv.org/abs/2612.28290) | `Trending HF` | ▲ 12 | — | [PDF](https://arxiv.org/pdf/2612.28290.pdf) |
-| [In-Context Learning as a Rehearsal of Recovery for Depth Pruning](https://arxiv.org/abs/2612.29360) | `Trending HF` | ▲ 12 | — | [PDF](https://arxiv.org/pdf/2612.29360.pdf) |
-| [OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation](https://arxiv.org/abs/2612.29445) | `Trending HF` | ▲ 11 | — | [PDF](https://arxiv.org/pdf/2612.29445.pdf) |
+| [Demystifying Thinking With Images](https://arxiv.org/abs/2612.12272) | `Trending HF` | ▲ 87 | — | [PDF](https://arxiv.org/pdf/2612.12272.pdf) |
+| [Delta3R: Delta Memory for Streaming 3D Reconstruction](https://arxiv.org/abs/2612.31363) | `Trending HF` | ▲ 66 | — | [PDF](https://arxiv.org/pdf/2612.31363.pdf) |
+| [Can Video Generation Models Really Learn to Reason?](https://arxiv.org/abs/2612.19990) | `Trending HF` | ▲ 50 | — | [PDF](https://arxiv.org/pdf/2612.19990.pdf) |
+| [Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents](https://arxiv.org/abs/2612.10994) | `Trending HF` | ▲ 43 | — | [PDF](https://arxiv.org/pdf/2612.10994.pdf) |
+| [PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?](https://arxiv.org/abs/2612.31262) | `Trending HF` | ▲ 30 | — | [PDF](https://arxiv.org/pdf/2612.31262.pdf) |
+| [Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training](https://arxiv.org/abs/2612.29491) | `Trending HF` | ▲ 27 | — | [PDF](https://arxiv.org/pdf/2612.29491.pdf) |
+| [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](https://arxiv.org/abs/2612.30758) | `Trending HF` | ▲ 20 | — | [PDF](https://arxiv.org/pdf/2612.30758.pdf) |
+| [Native-RUA: Learning to Use Robots Beyond Action Policies](https://arxiv.org/abs/2612.28879) | `Trending HF` | ▲ 20 | — | [PDF](https://arxiv.org/pdf/2612.28879.pdf) |
 
 ## 💻 Papers with Open-Source Code
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation](https://arxiv.org/abs/2612.28814) | `Trending HF` | ▲ 4 | [💻 Repo](https://github.com/ShawnChenn/FaithProfileBench) | [PDF](https://arxiv.org/pdf/2612.28814.pdf) |
-| [Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation](https://arxiv.org/abs/2612.29327) | `Trending HF` | ▲ 3 | [💻 Repo](https://huggingface.co/datasets/EnergyAI-MBZUAI) | [PDF](https://arxiv.org/pdf/2612.29327.pdf) |
-| [Executable annotations of SAE features](https://arxiv.org/abs/2612.29416) | `Machine Learning` | — | [💻 Repo](https://github.com/ansingh1214/feature-dissection) | [PDF](https://arxiv.org/pdf/2612.29416.pdf) |
+| [Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents](https://arxiv.org/abs/2612.22483) | `Trending HF` | ▲ 1 | [💻 Repo](https://github.com/zhaolin-Sun-AI/Uni-MapX) | [PDF](https://arxiv.org/pdf/2612.22483.pdf) |
+| [QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding](https://arxiv.org/abs/2612.31275) | `AI & Reasoning` | — | [💻 Repo](https://github.com/Czzzk/QuotaAccept) | [PDF](https://arxiv.org/pdf/2612.31275.pdf) |
 
 ## 🆕 Fresh from arXiv
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [On Post-Hoc Dimensionality Reduction of Text Embeddings](https://arxiv.org/abs/2612.29450) | `LLMs & NLP` | — | — | [PDF](https://arxiv.org/pdf/2612.29450.pdf) |
-| [RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](https://arxiv.org/abs/2612.29448) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29448.pdf) |
-| [Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.29447) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29447.pdf) |
-| [Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](https://arxiv.org/abs/2612.29444) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29444.pdf) |
-| [Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images](https://arxiv.org/abs/2612.29443) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29443.pdf) |
-| [DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language](https://arxiv.org/abs/2612.29442) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29442.pdf) |
-| [MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](https://arxiv.org/abs/2612.29441) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29441.pdf) |
-| [Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes](https://arxiv.org/abs/2612.29435) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.29435.pdf) |
+| [Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges](https://arxiv.org/abs/2612.31362) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.31362.pdf) |
+| [CaRP: Confidence and Reliability in Parsing](https://arxiv.org/abs/2612.31361) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.31361.pdf) |
+| [WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion](https://arxiv.org/abs/2612.31360) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.31360.pdf) |
+| [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](https://arxiv.org/abs/2612.31359) | `Robotics & Agents` | — | — | [PDF](https://arxiv.org/pdf/2612.31359.pdf) |
+| [Optimal Sequential Calibration](https://arxiv.org/abs/2612.31356) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.31356.pdf) |
+| [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](https://arxiv.org/abs/2612.31348) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.31348.pdf) |
+| [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345) | `Robotics & Agents` | — | — | [PDF](https://arxiv.org/pdf/2612.31345.pdf) |
+| [One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](https://arxiv.org/abs/2612.31335) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.31335.pdf) |
 
 ## 🛠️ CLI Usage & Customization
 ```bash
@@ -61,4 +60,4 @@ python3 digest.py --topic "agent" --code-only
 ```
 
 ## 📅 Daily Archive
-[2026-12-20](./digests/2026-12-20.md) • [2026-12-19](./digests/2026-12-19.md) • [2026-12-18](./digests/2026-12-18.md) • [2026-12-17](./digests/2026-12-17.md) • [2026-12-16](./digests/2026-12-16.md) • [2026-12-15](./digests/2026-12-15.md) • [2026-12-12](./digests/2026-12-12.md) • [2026-12-11](./digests/2026-12-11.md) • [2026-12-10](./digests/2026-12-10.md)
+[2026-12-21](./digests/2026-12-21.md) • [2026-12-20](./digests/2026-12-20.md) • [2026-12-19](./digests/2026-12-19.md) • [2026-12-18](./digests/2026-12-18.md) • [2026-12-17](./digests/2026-12-17.md) • [2026-12-16](./digests/2026-12-16.md) • [2026-12-15](./digests/2026-12-15.md) • [2026-12-12](./digests/2026-12-12.md) • [2026-12-11](./digests/2026-12-11.md) • [2026-12-10](./digests/2026-12-10.md)
