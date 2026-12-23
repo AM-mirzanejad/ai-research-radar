@@ -4,156 +4,156 @@
     <title>AI Research Radar — Daily ML &amp; AI Digest</title>
     <link>https://github.com/AM-mirzanejad/ai-research-radar</link>
     <description>Daily curated Hugging Face Trending &amp; arXiv AI/ML papers with BibTeX &amp; code links.</description>
-    <lastBuildDate>2026-12-22</lastBuildDate>
+    <lastBuildDate>2026-12-23</lastBuildDate>
     <item>
-      <title>Self-Managing Agent Teams Achieve Collective Intelligence</title>
-      <link>https://arxiv.org/abs/2612.34628</link>
-      <guid isPermaLink="false">2612.34628</guid>
-      <description>[Trending HF] Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners. (PDF: https://arxiv.org/pdf/2612.34628.pdf)</description>
+      <title>WorkX: A Privacy-first and Cost-efficient AI Assistant</title>
+      <link>https://arxiv.org/abs/2612.36899</link>
+      <guid isPermaLink="false">2612.36899</guid>
+      <description>[Trending HF] WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performance. (PDF: https://arxiv.org/pdf/2612.36899.pdf)</description>
     </item>
     <item>
-      <title>Keep Moving, Robot</title>
-      <link>https://arxiv.org/abs/2612.35234</link>
-      <guid isPermaLink="false">2612.35234</guid>
-      <description>[Trending HF] AsyncRUA is an asynchronous framework for vision-language robot-use agents that uses speculative forecasting, command correction, and motion blending to improve motion continuity and smoothness while maintaining comparable success rates. (PDF: https://arxiv.org/pdf/2612.35234.pdf)</description>
+      <title>Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE</title>
+      <link>https://arxiv.org/abs/2612.37744</link>
+      <guid isPermaLink="false">2612.37744</guid>
+      <description>[Trending HF] Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventio... (PDF: https://arxiv.org/pdf/2612.37744.pdf)</description>
     </item>
     <item>
-      <title>LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans</title>
-      <link>https://arxiv.org/abs/2612.34577</link>
-      <guid isPermaLink="false">2612.34577</guid>
-      <description>[Trending HF] We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates th... (PDF: https://arxiv.org/pdf/2612.34577.pdf)</description>
+      <title>BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout</title>
+      <link>https://arxiv.org/abs/2612.35410</link>
+      <guid isPermaLink="false">2612.35410</guid>
+      <description>[Trending HF] A new benchmark evaluates LLM-generated analog circuit layouts beyond basic verification, showing that most passing layouts still degrade under physical stress tests, while concise guidelines reduce these losses more effectively than visual feedback or in-loop diagnostics. (PDF: https://arxiv.org/pdf/2612.35410.pdf)</description>
     </item>
     <item>
-      <title>Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality</title>
-      <link>https://arxiv.org/abs/2612.33656</link>
-      <guid isPermaLink="false">2612.33656</guid>
-      <description>[Trending HF] A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines. (PDF: https://arxiv.org/pdf/2612.33656.pdf)</description>
+      <title>RwR: Reconstructing High-Resolution Features without Reconstruction Loss</title>
+      <link>https://arxiv.org/abs/2612.36271</link>
+      <guid isPermaLink="false">2612.36271</guid>
+      <description>[Trending HF] Directly supervising predicted upsampling kernels with oracle kernels derived from high-resolution–low-resolution feature affinity produces transferable universal feature upsamplers that prioritize semantic coherence over low-level shortcuts. (PDF: https://arxiv.org/pdf/2612.36271.pdf)</description>
     </item>
     <item>
-      <title>RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories</title>
-      <link>https://arxiv.org/abs/2612.34082</link>
-      <guid isPermaLink="false">2612.34082</guid>
-      <description>[Trending HF] To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data. We introduce RealQ-Bench, a benchmark ... (PDF: https://arxiv.org/pdf/2612.34082.pdf)</description>
+      <title>AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning</title>
+      <link>https://arxiv.org/abs/2612.31345</link>
+      <guid isPermaLink="false">2612.31345</guid>
+      <description>[Trending HF] A robot-use agent trained with a complementary toolset and reflection-guided self-training generalizes from simulation to unseen real-world objects and tasks while achieving high success rates and faster execution. (PDF: https://arxiv.org/pdf/2612.31345.pdf)</description>
     </item>
     <item>
-      <title>ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?</title>
-      <link>https://arxiv.org/abs/2612.33947</link>
-      <guid isPermaLink="false">2612.33947</guid>
-      <description>[Trending HF] Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction to CLI tools, or evaluate isolated UI ren... (PDF: https://arxiv.org/pdf/2612.33947.pdf)</description>
+      <title>VOVR: Effective Vision-Only Video Restoration</title>
+      <link>https://arxiv.org/abs/2612.37737</link>
+      <guid isPermaLink="false">2612.37737</guid>
+      <description>[Trending HF] VOVR trains a vision-only video restoration model using a bidirectional video autoencoder and visually grounded conditions from pretrained vision encoders and optical flow to guide a diffusion transformer, achieving temporally coherent detail-rich restoration with one-step inference. (PDF: https://arxiv.org/pdf/2612.37737.pdf)</description>
     </item>
     <item>
-      <title>Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents</title>
-      <link>https://arxiv.org/abs/2612.35146</link>
-      <guid isPermaLink="false">2612.35146</guid>
-      <description>[Trending HF] We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when w... (PDF: https://arxiv.org/pdf/2612.35146.pdf)</description>
+      <title>Scene-to-Scene Translation in 3D with Video Generative Priors</title>
+      <link>https://arxiv.org/abs/2612.36757</link>
+      <guid isPermaLink="false">2612.36757</guid>
+      <description>[Trending HF] S2S3D edits 3D scenes consistently across viewpoints by combining sparse anchor image editing with a video generative prior and a Gaussian scene memory, avoiding paired multi-view training data. (PDF: https://arxiv.org/pdf/2612.36757.pdf)</description>
     </item>
     <item>
-      <title>SyncStream: Implicit Two-View Video Streaming</title>
-      <link>https://arxiv.org/abs/2612.35477</link>
-      <guid isPermaLink="false">2612.35477</guid>
-      <description>[Trending HF] We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which existing streaming methods treat ... (PDF: https://arxiv.org/pdf/2612.35477.pdf)</description>
+      <title>Exploiting Complementary Item Information for Generative Recommendation</title>
+      <link>https://arxiv.org/abs/2612.35385</link>
+      <guid isPermaLink="false">2612.35385</guid>
+      <description>[Trending HF] CVGR² combines multiple semantic ID views, dense representations, and a Learn-Before-Fuse training strategy with history-aware re-ranking to improve generative recommendation. (PDF: https://arxiv.org/pdf/2612.35385.pdf)</description>
     </item>
     <item>
-      <title>SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing</title>
-      <link>https://arxiv.org/abs/2612.35160</link>
-      <guid isPermaLink="false">2612.35160</guid>
-      <description>[Trending HF] A benchmark evaluates how different academic writing tasks and humanizer rewrites affect the detectability of AI-generated text, revealing low detector recall and complementary evasion strategies. (PDF: https://arxiv.org/pdf/2612.35160.pdf)</description>
+      <title>Mira-Action: Canonical Visual Action Maps for Robotic World Models</title>
+      <link>https://arxiv.org/abs/2612.36781</link>
+      <guid isPermaLink="false">2612.36781</guid>
+      <description>[Trending HF] Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CC... (PDF: https://arxiv.org/pdf/2612.36781.pdf)</description>
     </item>
     <item>
-      <title>Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges</title>
-      <link>https://arxiv.org/abs/2612.31362</link>
-      <guid isPermaLink="false">2612.31362</guid>
-      <description>[Trending HF] The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad ran... (PDF: https://arxiv.org/pdf/2612.31362.pdf)</description>
+      <title>RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents</title>
+      <link>https://arxiv.org/abs/2612.37516</link>
+      <guid isPermaLink="false">2612.37516</guid>
+      <description>[Trending HF] A harness-centric benchmark evaluates robot-use agent harnesses across base models, robots, and indoor scenes, showing that embodied recursive self-improvement transfers strongly on capable models but stalls on weaker ones. (PDF: https://arxiv.org/pdf/2612.37516.pdf)</description>
     </item>
     <item>
-      <title>Measuring progress in embodied AI for autonomous scientific experimentation</title>
-      <link>https://arxiv.org/abs/2612.35038</link>
-      <guid isPermaLink="false">2612.35038</guid>
-      <description>[Trending HF] Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we intro... (PDF: https://arxiv.org/pdf/2612.35038.pdf)</description>
+      <title>Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?</title>
+      <link>https://arxiv.org/abs/2612.31265</link>
+      <guid isPermaLink="false">2612.31265</guid>
+      <description>[Trending HF] Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication, workspace, and integration mechanisms a... (PDF: https://arxiv.org/pdf/2612.31265.pdf)</description>
     </item>
     <item>
-      <title>UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders</title>
-      <link>https://arxiv.org/abs/2612.34300</link>
-      <guid isPermaLink="false">2612.34300</guid>
-      <description>[Trending HF] A unified architecture co-scales feature interaction and sequence modeling for recommender ranking, improving scalability and online serving efficiency with demonstrated gains in advertising and push notification scenarios. (PDF: https://arxiv.org/pdf/2612.34300.pdf)</description>
+      <title>MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning</title>
+      <link>https://arxiv.org/abs/2612.36561</link>
+      <guid isPermaLink="false">2612.36561</guid>
+      <description>[Trending HF] Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward a... (PDF: https://arxiv.org/pdf/2612.36561.pdf)</description>
     </item>
     <item>
-      <title>Reframing GUI Grounding as Intent-Level Object Detection</title>
-      <link>https://arxiv.org/abs/2612.32063</link>
-      <guid isPermaLink="false">2612.32063</guid>
-      <description>[Trending HF] An intent-level object detection approach with semantic queries and Crosshair Attention improves GUI grounding and end-to-end GUI task success compared with coordinate-prediction baselines, with a new benchmark for atypical visual conditions. (PDF: https://arxiv.org/pdf/2612.32063.pdf)</description>
+      <title>Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing</title>
+      <link>https://arxiv.org/abs/2612.37715</link>
+      <guid isPermaLink="false">2612.37715</guid>
+      <description>[Trending HF] A training-free method improves consistency in unobserved regions of camera-controlled video diffusion by using a grounding gate and cross-view attention routing without explicit geometry estimation. (PDF: https://arxiv.org/pdf/2612.37715.pdf)</description>
     </item>
     <item>
-      <title>Large language models tailor political information to users&#x27; stated and inferred beliefs</title>
-      <link>https://arxiv.org/abs/2612.29217</link>
-      <guid isPermaLink="false">2612.29217</guid>
-      <description>[Trending HF] As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users&#x27; opinions. Treating each response as one random draw from the many claims a model can include in its res... (PDF: https://arxiv.org/pdf/2612.29217.pdf)</description>
+      <title>EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations</title>
+      <link>https://arxiv.org/abs/2612.37754</link>
+      <guid isPermaLink="false">2612.37754</guid>
+      <description>[Trending HF] A unified egocentric world model jointly generates and reconstructs video, camera trajectory, and full-body motion by representing poses as 2D maps and coupling an embodied tower with a pretrained video transformer. (PDF: https://arxiv.org/pdf/2612.37754.pdf)</description>
     </item>
     <item>
-      <title>Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering</title>
-      <link>https://arxiv.org/abs/2612.30011</link>
-      <guid isPermaLink="false">2612.30011</guid>
-      <description>[Trending HF] Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devotes storage and computation to capacity th... (PDF: https://arxiv.org/pdf/2612.30011.pdf)</description>
+      <title>Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?</title>
+      <link>https://arxiv.org/abs/2612.37522</link>
+      <guid isPermaLink="false">2612.37522</guid>
+      <description>[Trending HF] We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move ba... (PDF: https://arxiv.org/pdf/2612.37522.pdf)</description>
     </item>
     <item>
-      <title>GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation</title>
-      <link>https://arxiv.org/abs/2612.31544</link>
-      <guid isPermaLink="false">2612.31544</guid>
-      <description>[Trending HF] Recent advances in generative models and agentic workflows make it increasingly feasible to automate game creation. Existing systems, however, mostly produce isolated assets, scenes, or games built around a single gameplay pattern, and a scene that looks right is often not playable. We present GameCrafter, an agentic framework that turns ... (PDF: https://arxiv.org/pdf/2612.31544.pdf)</description>
+      <title>Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment</title>
+      <link>https://arxiv.org/abs/2612.34425</link>
+      <guid isPermaLink="false">2612.34425</guid>
+      <description>[Trending HF] A reinforcement learning framework couples retained-state reward design with conversation-level credit assignment to improve memory usefulness in multi-turn search agents, yielding higher exact match on question-answering benchmarks. (PDF: https://arxiv.org/pdf/2612.34425.pdf)</description>
     </item>
     <item>
-      <title>LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework</title>
-      <link>https://arxiv.org/abs/2612.32383</link>
-      <guid isPermaLink="false">2612.32383</guid>
-      <description>[Trending HF] LiveAct is a lightweight agentic full-duplex speech framework that separates floor control from asynchronous tool execution and achieves strong real-time, tool-use, and spoken dialogue results with limited training data. (PDF: https://arxiv.org/pdf/2612.32383.pdf)</description>
+      <title>Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction</title>
+      <link>https://arxiv.org/abs/2612.37736</link>
+      <guid isPermaLink="false">2612.37736</guid>
+      <description>[Trending HF] A decentralized multi-agent reinforcement learning approach with a shared latent action space and synthetic demonstrations enables two virtual humans to achieve contact-rich coordination from egocentric observations. (PDF: https://arxiv.org/pdf/2612.37736.pdf)</description>
     </item>
     <item>
-      <title>Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation</title>
-      <link>https://arxiv.org/abs/2612.34622</link>
-      <guid isPermaLink="false">2612.34622</guid>
-      <description>[Trending HF] Hy-World 3 is a multimodal world model that combines generation, reconstruction, and coding-agent composition to create, explore, and edit high-resolution 3D worlds. (PDF: https://arxiv.org/pdf/2612.34622.pdf)</description>
+      <title>VAgentX: Unifying Video Agent Capabilities and Evaluation</title>
+      <link>https://arxiv.org/abs/2612.37373</link>
+      <guid isPermaLink="false">2612.37373</guid>
+      <description>[Trending HF] VAgentX is a process-aware benchmark that evaluates video-generation agents across generation, fault recovery, and defect repair using evidence-bound scoring and separate assessment of plans, prompts, and tool-call ledgers. (PDF: https://arxiv.org/pdf/2612.37373.pdf)</description>
     </item>
     <item>
-      <title>Clicking the Past: When Screen History Misdirects Computer-Use Agents</title>
-      <link>https://arxiv.org/abs/2612.33907</link>
-      <guid isPermaLink="false">2612.33907</guid>
-      <description>[Trending HF] Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI&#x27;s Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be. Discarding history hides targets with vanished cues, yet across 3B-397B open-weight models, cli... (PDF: https://arxiv.org/pdf/2612.33907.pdf)</description>
+      <title>Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels</title>
+      <link>https://arxiv.org/abs/2612.36354</link>
+      <guid isPermaLink="false">2612.36354</guid>
+      <description>[Trending HF] Agreement among panels of LLM judges often exceeds their agreement with human ratings, yet a proposed divergence metric estimates that a substantial share of judges’ shared variation is not explained by human preference, and common mitigation strategies fail to consistently reduce this divergence. (PDF: https://arxiv.org/pdf/2612.36354.pdf)</description>
     </item>
     <item>
-      <title>DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing</title>
-      <link>https://arxiv.org/abs/2612.33102</link>
-      <guid isPermaLink="false">2612.33102</guid>
-      <description>[Trending HF] DNPMorph directly optimizes the noise latents of a diffusion morph path with zero-order optimization to produce smoother image morphs and better FID than existing diffusion-based methods. (PDF: https://arxiv.org/pdf/2612.33102.pdf)</description>
+      <title>Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents</title>
+      <link>https://arxiv.org/abs/2612.33016</link>
+      <guid isPermaLink="false">2612.33016</guid>
+      <description>[Trending HF] A controlled comparison finds that a general-purpose coding agent, Codex, matches or surpasses specialized agents on most non-coding benchmarks, while specialized agents remain advantageous for tasks requiring tailored tools or precise, verifiable procedures. (PDF: https://arxiv.org/pdf/2612.33016.pdf)</description>
     </item>
     <item>
-      <title>Weight-Space Programming Doesn&#x27;t Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding</title>
-      <link>https://arxiv.org/abs/2612.35187</link>
-      <guid isPermaLink="false">2612.35187</guid>
-      <description>[Trending HF] A training-free decoding algorithm, SAND, steers non-thinking drafts with a thinking nudge and selectively invokes reasoning when drafts disagree, closing most of the accuracy gap between hybrid reasoning modes while reducing token generation, with QuickSAND offering faster hardware-aware execution. (PDF: https://arxiv.org/pdf/2612.35187.pdf)</description>
+      <title>NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient</title>
+      <link>https://arxiv.org/abs/2612.36984</link>
+      <guid isPermaLink="false">2612.36984</guid>
+      <description>[Trending HF] NeuraTensor is an open-source PyTorch library for sequence models in which a layer of leaky integrate-and-fire neurons feeds a selective state-space layer: the binary spike vector is the only input of that layer and also sets its step size and projections. We describe the block and its implementation and measure a 414,436-parameter instan... (PDF: https://arxiv.org/pdf/2612.36984.pdf)</description>
     </item>
     <item>
-      <title>Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity</title>
-      <link>https://arxiv.org/abs/2612.35267</link>
-      <guid isPermaLink="false">2612.35267</guid>
-      <description>[Trending HF] One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), and helpers. Current creativity benchmarks for large language models (LLMs) vary none of these factors. Their evaluation either scores correc... (PDF: https://arxiv.org/pdf/2612.35267.pdf)</description>
+      <title>Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents</title>
+      <link>https://arxiv.org/abs/2612.34680</link>
+      <guid isPermaLink="false">2612.34680</guid>
+      <description>[Trending HF] Separating latent content from text generation shows that attaching discrete codes to steps improves answer recovery and bit efficiency over position-based coding, though predicting these codes remains difficult. (PDF: https://arxiv.org/pdf/2612.34680.pdf)</description>
     </item>
     <item>
-      <title>DragAV: Motion-Controllable Joint Audio-Video Generation</title>
-      <link>https://arxiv.org/abs/2612.34078</link>
-      <guid isPermaLink="false">2612.34078</guid>
-      <description>[Trending HF] DragAV is a motion-control framework for joint audio-video generation that aligns motion signals separately with video and audio tokens via motion memory tokens and kinematics tokens, supported by a new dataset and benchmark while outperforming existing methods. (PDF: https://arxiv.org/pdf/2612.34078.pdf)</description>
+      <title>Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support</title>
+      <link>https://arxiv.org/abs/2612.36623</link>
+      <guid isPermaLink="false">2612.36623</guid>
+      <description>[Trending HF] In an experiment with frontier LLMs on operational decision scenarios, adding decision-specific situational context improved recommendation quality more than chain-of-thought prompting, while role framing and self-refinement did not help. (PDF: https://arxiv.org/pdf/2612.36623.pdf)</description>
     </item>
     <item>
-      <title>ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation</title>
-      <link>https://arxiv.org/abs/2612.32148</link>
-      <guid isPermaLink="false">2612.32148</guid>
-      <description>[Trending HF] Synthetic training data for retrieval-augmented generation (RAG) is usually accepted once the passage it was written from answers the generated question, and nothing checks whether that passage&#x27;s neighbors in the corpus answer it just as well. When they do, the retriever is pushed to separate passages that are equally relevant, and the ge... (PDF: https://arxiv.org/pdf/2612.32148.pdf)</description>
+      <title>When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation</title>
+      <link>https://arxiv.org/abs/2612.30107</link>
+      <guid isPermaLink="false">2612.30107</guid>
+      <description>[Trending HF] Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independ... (PDF: https://arxiv.org/pdf/2612.30107.pdf)</description>
     </item>
     <item>
-      <title>From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift</title>
-      <link>https://arxiv.org/abs/2612.31817</link>
-      <guid isPermaLink="false">2612.31817</guid>
-      <description>[Trending HF] LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to... (PDF: https://arxiv.org/pdf/2612.31817.pdf)</description>
+      <title>THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules</title>
+      <link>https://arxiv.org/abs/2612.30616</link>
+      <guid isPermaLink="false">2612.30616</guid>
+      <description>[Trending HF] THIRD-ARC evaluates large language model agents&#x27; action-selection reports against automatically labeled screen changes in interactive ARC-AGI-3 games and finds that correcting unreported or misreported changes can improve reporting accuracy and sometimes task progress. (PDF: https://arxiv.org/pdf/2612.30616.pdf)</description>
     </item>
   </channel>
 </rss>
