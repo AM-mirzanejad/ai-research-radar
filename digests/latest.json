@@ -1,9 +1,38 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "total": 48,
   "hf_count": 25,
   "code_count": 5,
   "papers": [
+    {
+      "id": "2612.41291",
+      "source": "Hugging Face Daily",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "authors": [
+        "Yuanhang Xiao",
+        "Weijia Zhang",
+        "Qiyi Wang",
+        "Dongming Zhang",
+        "Zetao Lian"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-24",
+      "upvotes": 222,
+      "keywords": [],
+      "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark ...",
+      "abs_url": "https://arxiv.org/abs/2612.41291",
+      "pdf_url": "https://arxiv.org/pdf/2612.41291.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.41291",
+      "code_url": null,
+      "bibtex": "@article{xiao2026_2612_41291,\n  title={3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements},\n  author={Yuanhang Xiao and Weijia Zhang and Qiyi Wang and Dongming Zhang and Zetao Lian},\n  journal={arXiv preprint arXiv:2612.41291},\n  year={2026},\n  url={https://arxiv.org/abs/2612.41291}\n}",
+      "matched_topics": [
+        "Agent",
+        "Benchmark"
+      ]
+    },
     {
       "id": "2612.41450",
       "source": "Hugging Face Daily",
@@ -21,7 +50,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-24",
-      "upvotes": 177,
+      "upvotes": 181,
       "keywords": [
         "recursive self-improvement",
         "agent harnesses",
@@ -35,35 +64,6 @@
       "hf_url": "https://huggingface.co/papers/2612.41450",
       "code_url": null,
       "bibtex": "@article{zhang2026_2612_41450,\n  title={RSIBench: Can AI Agents Improve Their Own Harnesses?},\n  author={Yuxuan Zhang and Haoxiang Cao and Weicheng Gu and Weichu Xie and Hao Zhang},\n  journal={arXiv preprint arXiv:2612.41450},\n  year={2026},\n  url={https://arxiv.org/abs/2612.41450}\n}",
-      "matched_topics": [
-        "Agent",
-        "Benchmark"
-      ]
-    },
-    {
-      "id": "2612.41291",
-      "source": "Hugging Face Daily",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "authors": [
-        "Yuanhang Xiao",
-        "Weijia Zhang",
-        "Qiyi Wang",
-        "Dongming Zhang",
-        "Zetao Lian"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-24",
-      "upvotes": 138,
-      "keywords": [],
-      "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark ...",
-      "abs_url": "https://arxiv.org/abs/2612.41291",
-      "pdf_url": "https://arxiv.org/pdf/2612.41291.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.41291",
-      "code_url": null,
-      "bibtex": "@article{xiao2026_2612_41291,\n  title={3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements},\n  author={Yuanhang Xiao and Weijia Zhang and Qiyi Wang and Dongming Zhang and Zetao Lian},\n  journal={arXiv preprint arXiv:2612.41291},\n  year={2026},\n  url={https://arxiv.org/abs/2612.41291}\n}",
       "matched_topics": [
         "Agent",
         "Benchmark"
@@ -85,7 +85,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-24",
-      "upvotes": 32,
+      "upvotes": 34,
       "keywords": [],
       "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framew...",
       "abs_url": "https://arxiv.org/abs/2612.41368",
@@ -96,6 +96,30 @@
       "matched_topics": [
         "LLM",
         "Agent"
+      ]
+    },
+    {
+      "id": "2612.40502",
+      "source": "Hugging Face Daily",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "authors": [
+        "Lucian Bicsi"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-24",
+      "upvotes": 14,
+      "keywords": [],
+      "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and att...",
+      "abs_url": "https://arxiv.org/abs/2612.40502",
+      "pdf_url": "https://arxiv.org/pdf/2612.40502.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.40502",
+      "code_url": null,
+      "bibtex": "@article{bicsi2026_2612_40502,\n  title={The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache},\n  author={Lucian Bicsi},\n  journal={arXiv preprint arXiv:2612.40502},\n  year={2026},\n  url={https://arxiv.org/abs/2612.40502}\n}",
+      "matched_topics": [
+        "LLM"
       ]
     },
     {
@@ -135,30 +159,6 @@
       ]
     },
     {
-      "id": "2612.40502",
-      "source": "Hugging Face Daily",
-      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-      "authors": [
-        "Lucian Bicsi"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-24",
-      "upvotes": 12,
-      "keywords": [],
-      "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and att...",
-      "abs_url": "https://arxiv.org/abs/2612.40502",
-      "pdf_url": "https://arxiv.org/pdf/2612.40502.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.40502",
-      "code_url": null,
-      "bibtex": "@article{bicsi2026_2612_40502,\n  title={The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache},\n  author={Lucian Bicsi},\n  journal={arXiv preprint arXiv:2612.40502},\n  year={2026},\n  url={https://arxiv.org/abs/2612.40502}\n}",
-      "matched_topics": [
-        "LLM"
-      ]
-    },
-    {
       "id": "2612.40097",
       "source": "Hugging Face Daily",
       "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
@@ -174,7 +174,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-24",
-      "upvotes": 10,
+      "upvotes": 11,
       "keywords": [
         "LLM agents",
         "handoffs",
@@ -205,7 +205,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-23",
-      "upvotes": 9,
+      "upvotes": 10,
       "keywords": [],
       "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic...",
       "abs_url": "https://arxiv.org/abs/2612.38130",
@@ -214,6 +214,81 @@
       "code_url": null,
       "bibtex": "@article{divilkovskiy2026_2612_38130,\n  title={Adaptive Gradient Descent Breaks the Silver Rate},\n  author={Maxim Divilkovskiy},\n  journal={arXiv preprint arXiv:2612.38130},\n  year={2026},\n  url={https://arxiv.org/abs/2612.38130}\n}",
       "matched_topics": []
+    },
+    {
+      "id": "2612.41432",
+      "source": "Hugging Face Daily",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "authors": [
+        "Abdelrahman Elsayed",
+        "Ahmed Heakl",
+        "Abdelrahman Shaker",
+        "Fahad Khan",
+        "Salman Khan"
+      ],
+      "categories": [
+        "Trending HF",
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-24",
+      "upvotes": 10,
+      "keywords": [
+        "large language models",
+        "looped transformer",
+        "weight-space programming",
+        "written transformer",
+        "weights"
+      ],
+      "summary": "Writing a single algorithmic step into the weights of a looped transformer enables exact generalization to much larger mazes and strong performance across benchmarks, while gradient descent on the same architecture fails.",
+      "abs_url": "https://arxiv.org/abs/2612.41432",
+      "pdf_url": "https://arxiv.org/pdf/2612.41432.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.41432",
+      "code_url": "https://github.com/mbzuai-oryx/LoopedWSP",
+      "bibtex": "@article{elsayed2026_2612_41432,\n  title={Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning},\n  author={Abdelrahman Elsayed and Ahmed Heakl and Abdelrahman Shaker and Fahad Khan and Salman Khan},\n  journal={arXiv preprint arXiv:2612.41432},\n  year={2026},\n  url={https://arxiv.org/abs/2612.41432}\n}",
+      "matched_topics": [
+        "LLM",
+        "Reasoning",
+        "Transformer",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.41332",
+      "source": "Hugging Face Daily",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "authors": [
+        "Yuchi Wang",
+        "Xinyu Fang",
+        "Rongyao Fang",
+        "Tiancheng Gu",
+        "Weihao Yu"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-24",
+      "upvotes": 10,
+      "keywords": [
+        "multimodal large language models",
+        "visual-spatial reasoning",
+        "long-horizon tool use",
+        "frontier (M)LLMs"
+      ],
+      "summary": "A benchmark of 130 professional computer-aided design tasks shows that even the best multimodal large language model agents struggle to complete long-horizon workflows and meet professional assembly and manufacturing requirements.",
+      "abs_url": "https://arxiv.org/abs/2612.41332",
+      "pdf_url": "https://arxiv.org/pdf/2612.41332.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.41332",
+      "code_url": null,
+      "bibtex": "@article{wang2026_2612_41332,\n  title={CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows},\n  author={Yuchi Wang and Xinyu Fang and Rongyao Fang and Tiancheng Gu and Weihao Yu},\n  journal={arXiv preprint arXiv:2612.41332},\n  year={2026},\n  url={https://arxiv.org/abs/2612.41332}\n}",
+      "matched_topics": [
+        "Agent",
+        "Multimodal",
+        "Benchmark"
+      ]
     },
     {
       "id": "2612.31909",
@@ -242,38 +317,32 @@
       "matched_topics": []
     },
     {
-      "id": "2612.41332",
+      "id": "2612.40749",
       "source": "Hugging Face Daily",
-      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
       "authors": [
-        "Yuchi Wang",
-        "Xinyu Fang",
-        "Rongyao Fang",
-        "Tiancheng Gu",
-        "Weihao Yu"
+        "Yongkang Yang",
+        "Zhezheng Hao",
+        "Jiarui Yu",
+        "Hong Wang",
+        "Lixin Liu"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
       "published": "2026-12-24",
-      "upvotes": 9,
-      "keywords": [
-        "multimodal large language models",
-        "visual-spatial reasoning",
-        "long-horizon tool use",
-        "frontier (M)LLMs"
-      ],
-      "summary": "A benchmark of 130 professional computer-aided design tasks shows that even the best multimodal large language model agents struggle to complete long-horizon workflows and meet professional assembly and manufacturing requirements.",
-      "abs_url": "https://arxiv.org/abs/2612.41332",
-      "pdf_url": "https://arxiv.org/pdf/2612.41332.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.41332",
+      "upvotes": 8,
+      "keywords": [],
+      "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To unde...",
+      "abs_url": "https://arxiv.org/abs/2612.40749",
+      "pdf_url": "https://arxiv.org/pdf/2612.40749.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.40749",
       "code_url": null,
-      "bibtex": "@article{wang2026_2612_41332,\n  title={CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows},\n  author={Yuchi Wang and Xinyu Fang and Rongyao Fang and Tiancheng Gu and Weihao Yu},\n  journal={arXiv preprint arXiv:2612.41332},\n  year={2026},\n  url={https://arxiv.org/abs/2612.41332}\n}",
+      "bibtex": "@article{yang2026_2612_40749,\n  title={What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast},\n  author={Yongkang Yang and Zhezheng Hao and Jiarui Yu and Hong Wang and Lixin Liu},\n  journal={arXiv preprint arXiv:2612.40749},\n  year={2026},\n  url={https://arxiv.org/abs/2612.40749}\n}",
       "matched_topics": [
-        "Agent",
-        "Multimodal",
-        "Benchmark"
+        "Reasoning",
+        "RAG"
       ]
     },
     {
@@ -307,75 +376,6 @@
       "code_url": null,
       "bibtex": "@article{zhou2026_2612_37326,\n  title={SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring},\n  author={Hongjian Zhou and Sean Wu and Jinge Wu and Jaewon Lee and Junchi Yu},\n  journal={arXiv preprint arXiv:2612.37326},\n  year={2026},\n  url={https://arxiv.org/abs/2612.37326}\n}",
       "matched_topics": []
-    },
-    {
-      "id": "2612.41432",
-      "source": "Hugging Face Daily",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "authors": [
-        "Abdelrahman Elsayed",
-        "Ahmed Heakl",
-        "Abdelrahman Shaker",
-        "Fahad Khan",
-        "Salman Khan"
-      ],
-      "categories": [
-        "Trending HF",
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-24",
-      "upvotes": 8,
-      "keywords": [
-        "large language models",
-        "looped transformer",
-        "weight-space programming",
-        "written transformer",
-        "weights"
-      ],
-      "summary": "Writing a single algorithmic step into the weights of a looped transformer enables exact generalization to much larger mazes and strong performance across benchmarks, while gradient descent on the same architecture fails.",
-      "abs_url": "https://arxiv.org/abs/2612.41432",
-      "pdf_url": "https://arxiv.org/pdf/2612.41432.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.41432",
-      "code_url": "https://github.com/mbzuai-oryx/LoopedWSP",
-      "bibtex": "@article{elsayed2026_2612_41432,\n  title={Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning},\n  author={Abdelrahman Elsayed and Ahmed Heakl and Abdelrahman Shaker and Fahad Khan and Salman Khan},\n  journal={arXiv preprint arXiv:2612.41432},\n  year={2026},\n  url={https://arxiv.org/abs/2612.41432}\n}",
-      "matched_topics": [
-        "LLM",
-        "Reasoning",
-        "Transformer",
-        "Benchmark"
-      ]
-    },
-    {
-      "id": "2612.40749",
-      "source": "Hugging Face Daily",
-      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-      "authors": [
-        "Yongkang Yang",
-        "Zhezheng Hao",
-        "Jiarui Yu",
-        "Hong Wang",
-        "Lixin Liu"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-24",
-      "upvotes": 7,
-      "keywords": [],
-      "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To unde...",
-      "abs_url": "https://arxiv.org/abs/2612.40749",
-      "pdf_url": "https://arxiv.org/pdf/2612.40749.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.40749",
-      "code_url": null,
-      "bibtex": "@article{yang2026_2612_40749,\n  title={What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast},\n  author={Yongkang Yang and Zhezheng Hao and Jiarui Yu and Hong Wang and Lixin Liu},\n  journal={arXiv preprint arXiv:2612.40749},\n  year={2026},\n  url={https://arxiv.org/abs/2612.40749}\n}",
-      "matched_topics": [
-        "Reasoning",
-        "RAG"
-      ]
     },
     {
       "id": "2612.37946",
@@ -464,7 +464,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-24",
-      "upvotes": 4,
+      "upvotes": 5,
       "keywords": [],
       "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that ...",
       "abs_url": "https://arxiv.org/abs/2612.39173",
@@ -473,6 +473,65 @@
       "code_url": "https://github.com/robbyant-research/DreamTamer",
       "bibtex": "@article{li2026_2612_39173,\n  title={DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models},\n  author={Haobo Li and Yanhong Zeng and Zeyu Lou and ZePeng Lin and Haoran Qian},\n  journal={arXiv preprint arXiv:2612.39173},\n  year={2026},\n  url={https://arxiv.org/abs/2612.39173}\n}",
       "matched_topics": []
+    },
+    {
+      "id": "2612.41229",
+      "source": "Hugging Face Daily",
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "authors": [
+        "Jie Ying"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-24",
+      "upvotes": 4,
+      "keywords": [
+        "LLMs",
+        "ChatGPT",
+        "AIRBench",
+        "LLM reviewers",
+        "LLM-rewritten manuscripts"
+      ],
+      "summary": "A matched benchmark of accepted papers shows that LLM reviewers tend to favor LLM-rewritten manuscripts over human-written versions, with acceptance-maximizing rewrites shifting scores toward higher Contribution but not clearer Soundness.",
+      "abs_url": "https://arxiv.org/abs/2612.41229",
+      "pdf_url": "https://arxiv.org/pdf/2612.41229.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.41229",
+      "code_url": null,
+      "bibtex": "@article{ying2026_2612_41229,\n  title={Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites},\n  author={Jie Ying},\n  journal={arXiv preprint arXiv:2612.41229},\n  year={2026},\n  url={https://arxiv.org/abs/2612.41229}\n}",
+      "matched_topics": [
+        "LLM",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.40532",
+      "source": "Hugging Face Daily",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "authors": [
+        "WorldEngine AI Inc.",
+        "Boqian Li",
+        "Changhao Song",
+        "Jieyu Zhao",
+        "Haonan Chang"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-24",
+      "upvotes": 4,
+      "keywords": [],
+      "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each a...",
+      "abs_url": "https://arxiv.org/abs/2612.40532",
+      "pdf_url": "https://arxiv.org/pdf/2612.40532.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.40532",
+      "code_url": "https://github.com/worldEngineDev/WEDex-Harness",
+      "bibtex": "@article{inc2026_2612_40532,\n  title={WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?},\n  author={WorldEngine AI Inc. and Boqian Li and Changhao Song and Jieyu Zhao and Haonan Chang},\n  journal={arXiv preprint arXiv:2612.40532},\n  year={2026},\n  url={https://arxiv.org/abs/2612.40532}\n}",
+      "matched_topics": [
+        "Benchmark"
+      ]
     },
     {
       "id": "2612.34280",
@@ -503,11 +562,15 @@
       "matched_topics": []
     },
     {
-      "id": "2612.41229",
+      "id": "2612.41084",
       "source": "Hugging Face Daily",
-      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
       "authors": [
-        "Jie Ying"
+        "Xuechen Wang",
+        "Yangguang Zhang",
+        "Yanming Yang",
+        "Bingshan Hu",
+        "Wenguan Wang"
       ],
       "categories": [
         "Trending HF"
@@ -516,21 +579,20 @@
       "published": "2026-12-24",
       "upvotes": 3,
       "keywords": [
-        "LLMs",
-        "ChatGPT",
-        "AIRBench",
-        "LLM reviewers",
-        "LLM-rewritten manuscripts"
+        "video world models",
+        "video diffusion models",
+        "Code World Models",
+        "inverse code world modeling",
+        "executable code"
       ],
-      "summary": "A matched benchmark of accepted papers shows that LLM reviewers tend to favor LLM-rewritten manuscripts over human-written versions, with acceptance-maximizing rewrites shifting scores toward higher Contribution but not clearer Soundness.",
-      "abs_url": "https://arxiv.org/abs/2612.41229",
-      "pdf_url": "https://arxiv.org/pdf/2612.41229.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.41229",
+      "summary": "World2Code integrates video diffusion generation with inverse code world modeling to produce controllable, causally consistent interactive 3D worlds from monocular or generated videos.",
+      "abs_url": "https://arxiv.org/abs/2612.41084",
+      "pdf_url": "https://arxiv.org/pdf/2612.41084.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.41084",
       "code_url": null,
-      "bibtex": "@article{ying2026_2612_41229,\n  title={Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites},\n  author={Jie Ying},\n  journal={arXiv preprint arXiv:2612.41229},\n  year={2026},\n  url={https://arxiv.org/abs/2612.41229}\n}",
+      "bibtex": "@article{wang2026_2612_41084,\n  title={World2Code: Rethinking the Role of Video Diffusion in Code World Models},\n  author={Xuechen Wang and Yangguang Zhang and Yanming Yang and Bingshan Hu and Wenguan Wang},\n  journal={arXiv preprint arXiv:2612.41084},\n  year={2026},\n  url={https://arxiv.org/abs/2612.41084}\n}",
       "matched_topics": [
-        "LLM",
-        "Benchmark"
+        "Diffusion"
       ]
     },
     {
@@ -568,32 +630,36 @@
       ]
     },
     {
-      "id": "2612.40532",
+      "id": "2507.14503",
       "source": "Hugging Face Daily",
-      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "title": "Knowledge Distillation as Conditional Generation",
       "authors": [
-        "WorldEngine AI Inc.",
-        "Boqian Li",
-        "Changhao Song",
-        "Jieyu Zhao",
-        "Haonan Chang"
+        "Jiequan Cui",
+        "Beier Zhu",
+        "Qingshan Xu",
+        "Pengguang Chen",
+        "Bei Yu"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
       "published": "2026-12-24",
-      "upvotes": 3,
-      "keywords": [],
-      "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each a...",
-      "abs_url": "https://arxiv.org/abs/2612.40532",
-      "pdf_url": "https://arxiv.org/pdf/2612.40532.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.40532",
-      "code_url": "https://github.com/worldEngineDev/WEDex-Harness",
-      "bibtex": "@article{inc2026_2612_40532,\n  title={WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?},\n  author={WorldEngine AI Inc. and Boqian Li and Changhao Song and Jieyu Zhao and Haonan Chang},\n  journal={arXiv preprint arXiv:2612.40532},\n  year={2026},\n  url={https://arxiv.org/abs/2612.40532}\n}",
-      "matched_topics": [
-        "Benchmark"
-      ]
+      "upvotes": 2,
+      "keywords": [
+        "knowledge distillation",
+        "teacher-student representations",
+        "conditional generative problem",
+        "Conditional Generation for Knowledge Distillation",
+        "CondKD"
+      ],
+      "summary": "CondKD reformulates knowledge distillation as conditional generation of teacher representations from student representations, using Split Tokenization and Distribution Contraction to enable stable unsupervised and supervised training, improving accuracy and efficiency.",
+      "abs_url": "https://arxiv.org/abs/2507.14503",
+      "pdf_url": "https://arxiv.org/pdf/2507.14503.pdf",
+      "hf_url": "https://huggingface.co/papers/2507.14503",
+      "code_url": "https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation",
+      "bibtex": "@article{cui2026_2507_14503,\n  title={Knowledge Distillation as Conditional Generation},\n  author={Jiequan Cui and Beier Zhu and Qingshan Xu and Pengguang Chen and Bei Yu},\n  journal={arXiv preprint arXiv:2507.14503},\n  year={2026},\n  url={https://arxiv.org/abs/2507.14503}\n}",
+      "matched_topics": []
     },
     {
       "id": "2612.34295",
@@ -626,40 +692,6 @@
       ]
     },
     {
-      "id": "2612.41084",
-      "source": "Hugging Face Daily",
-      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-      "authors": [
-        "Xuechen Wang",
-        "Yangguang Zhang",
-        "Yanming Yang",
-        "Bingshan Hu",
-        "Wenguan Wang"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-24",
-      "upvotes": 2,
-      "keywords": [
-        "video world models",
-        "video diffusion models",
-        "Code World Models",
-        "inverse code world modeling",
-        "executable code"
-      ],
-      "summary": "World2Code integrates video diffusion generation with inverse code world modeling to produce controllable, causally consistent interactive 3D worlds from monocular or generated videos.",
-      "abs_url": "https://arxiv.org/abs/2612.41084",
-      "pdf_url": "https://arxiv.org/pdf/2612.41084.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.41084",
-      "code_url": null,
-      "bibtex": "@article{wang2026_2612_41084,\n  title={World2Code: Rethinking the Role of Video Diffusion in Code World Models},\n  author={Xuechen Wang and Yangguang Zhang and Yanming Yang and Bingshan Hu and Wenguan Wang},\n  journal={arXiv preprint arXiv:2612.41084},\n  year={2026},\n  url={https://arxiv.org/abs/2612.41084}\n}",
-      "matched_topics": [
-        "Diffusion"
-      ]
-    },
-    {
       "id": "2612.35130",
       "source": "Hugging Face Daily",
       "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
@@ -686,38 +718,6 @@
       "matched_topics": [
         "Agent"
       ]
-    },
-    {
-      "id": "2507.14503",
-      "source": "Hugging Face Daily",
-      "title": "Knowledge Distillation as Conditional Generation",
-      "authors": [
-        "Jiequan Cui",
-        "Beier Zhu",
-        "Qingshan Xu",
-        "Pengguang Chen",
-        "Bei Yu"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-24",
-      "upvotes": 1,
-      "keywords": [
-        "knowledge distillation",
-        "teacher-student representations",
-        "conditional generative problem",
-        "Conditional Generation for Knowledge Distillation",
-        "CondKD"
-      ],
-      "summary": "CondKD reformulates knowledge distillation as conditional generation of teacher representations from student representations, using Split Tokenization and Distribution Contraction to enable stable unsupervised and supervised training, improving accuracy and efficiency.",
-      "abs_url": "https://arxiv.org/abs/2507.14503",
-      "pdf_url": "https://arxiv.org/pdf/2507.14503.pdf",
-      "hf_url": "https://huggingface.co/papers/2507.14503",
-      "code_url": "https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation",
-      "bibtex": "@article{cui2026_2507_14503,\n  title={Knowledge Distillation as Conditional Generation},\n  author={Jiequan Cui and Beier Zhu and Qingshan Xu and Pengguang Chen and Bei Yu},\n  journal={arXiv preprint arXiv:2507.14503},\n  year={2026},\n  url={https://arxiv.org/abs/2507.14503}\n}",
-      "matched_topics": []
     },
     {
       "id": "2612.37025",

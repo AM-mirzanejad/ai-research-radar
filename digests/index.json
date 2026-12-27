@@ -103,5 +103,12 @@
     "code_count": 5,
     "markdown": "digests/2026-12-26.md",
     "bibtex": "digests/2026-12-26.bib"
+  },
+  "2026-12-27": {
+    "count": 48,
+    "hf_count": 25,
+    "code_count": 5,
+    "markdown": "digests/2026-12-27.md",
+    "bibtex": "digests/2026-12-27.bib"
   }
 }
