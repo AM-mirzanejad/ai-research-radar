@@ -4,7 +4,7 @@
   <p>
     <a href="https://am-mirzanejad.github.io/ai-research-radar/"><img src="https://img.shields.io/badge/Live_Web_App-Search_%26_Copy_BibTeX-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Web App" /></a>
     <a href="./feed.xml"><img src="https://img.shields.io/badge/RSS_Feed-Subscribe-F59E0B?style=for-the-badge&logo=rss&logoColor=white" alt="RSS Feed" /></a>
-    <a href="./digests/2026-12-28.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>
+    <a href="./digests/2026-12-29.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>
   </p>
 </div>
 
@@ -17,39 +17,40 @@
 - 🌐 **Interactive Web Radar (`docs/index.html`):** Instant search, topic filters, and `Has Code` filtering on GitHub Pages.
 - 📡 **Zero-Dependency CLI & Forkable Config:** Edit `config.json` to track your own research keywords (`LLM`, `Agent`, `Diffusion`, `ECG`, etc.).
 
-## 🔥 Top Trending AI Papers (2026-12-28)
+## 🔥 Top Trending AI Papers (2026-12-29)
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450) | `Trending HF` | ▲ 191 | — | [PDF](https://arxiv.org/pdf/2612.41450.pdf) |
-| [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/abs/2612.41456) | `Trending HF` | ▲ 81 | — | [PDF](https://arxiv.org/pdf/2612.41456.pdf) |
-| [Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule](https://arxiv.org/abs/2612.34357) | `Trending HF` | ▲ 50 | — | [PDF](https://arxiv.org/pdf/2612.34357.pdf) |
-| [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://arxiv.org/abs/2612.37610) | `Trending HF` | ▲ 30 | — | [PDF](https://arxiv.org/pdf/2612.37610.pdf) |
-| [NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](https://arxiv.org/abs/2612.41334) | `Trending HF` | ▲ 13 | — | [PDF](https://arxiv.org/pdf/2612.41334.pdf) |
-| [Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies](https://arxiv.org/abs/2612.39241) | `Trending HF` | ▲ 13 | — | [PDF](https://arxiv.org/pdf/2612.39241.pdf) |
-| [Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech](https://arxiv.org/abs/2612.27098) | `Trending HF` | ▲ 11 | — | [PDF](https://arxiv.org/pdf/2612.27098.pdf) |
-| [Adaptive Gradient Descent Breaks the Silver Rate](https://arxiv.org/abs/2612.38130) | `Trending HF` | ▲ 10 | — | [PDF](https://arxiv.org/pdf/2612.38130.pdf) |
+| [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721) | `Trending HF` | ▲ 51 | — | [PDF](https://arxiv.org/pdf/2612.44721.pdf) |
+| [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://arxiv.org/abs/2612.45387) | `Trending HF` | ▲ 25 | — | [PDF](https://arxiv.org/pdf/2612.45387.pdf) |
+| [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](https://arxiv.org/abs/2612.42213) | `Trending HF` | ▲ 19 | — | [PDF](https://arxiv.org/pdf/2612.42213.pdf) |
+| [FileMem: Remembering Personal Files at the Right Level of Detail](https://arxiv.org/abs/2612.42665) | `Trending HF` | ▲ 16 | — | [PDF](https://arxiv.org/pdf/2612.42665.pdf) |
+| [Real-Time Computer Use Agents with Asymmetric Self-Play](https://arxiv.org/abs/2612.41976) | `Trending HF` | ▲ 16 | — | [PDF](https://arxiv.org/pdf/2612.41976.pdf) |
+| [Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome](https://arxiv.org/abs/2612.44391) | `Trending HF` | ▲ 12 | — | [PDF](https://arxiv.org/pdf/2612.44391.pdf) |
+| [Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](https://arxiv.org/abs/2612.41890) | `Trending HF` | ▲ 12 | — | [PDF](https://arxiv.org/pdf/2612.41890.pdf) |
+| [C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration](https://arxiv.org/abs/2612.44332) | `Trending HF` | ▲ 11 | — | [PDF](https://arxiv.org/pdf/2612.44332.pdf) |
 
 ## 💻 Papers with Open-Source Code
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [Knowledge Distillation as Conditional Generation](https://arxiv.org/abs/2507.14503) | `Trending HF` | ▲ 2 | [💻 Repo](https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation) | [PDF](https://arxiv.org/pdf/2507.14503.pdf) |
-| [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454) | `Robotics & Agents` | — | [💻 Repo](https://github.com/iPPLab/WAM-vs-VLA) | [PDF](https://arxiv.org/pdf/2612.41454.pdf) |
-| [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://arxiv.org/abs/2612.41432) | `Machine Learning` | — | [💻 Repo](https://github.com/mbzuai-oryx/LoopedWSP) | [PDF](https://arxiv.org/pdf/2612.41432.pdf) |
+| [Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance](https://arxiv.org/abs/2612.42483) | `Trending HF` | ▲ 6 | [💻 Repo](https://github.com/hw082/awesome-team-agents) | [PDF](https://arxiv.org/pdf/2612.42483.pdf) |
+| [LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader](https://arxiv.org/abs/2612.45079) | `Trending HF` | ▲ 3 | [💻 Repo](https://github.com/TUDa-HWAI/LEND) | [PDF](https://arxiv.org/pdf/2612.45079.pdf) |
+| [TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose](https://arxiv.org/abs/2612.44071) | `Trending HF` | ▲ 3 | [💻 Repo](https://github.com/ReaganWu/TouchOrPose) | [PDF](https://arxiv.org/pdf/2612.44071.pdf) |
+| [LexA: Scaling Language Model Adaptation Beyond GPU Memory](https://arxiv.org/abs/2612.45385) | `LLMs & NLP` | — | [💻 Repo](https://github.com/woominsong/LexA) | [PDF](https://arxiv.org/pdf/2612.45385.pdf) |
 
 ## 🆕 Fresh from arXiv
 
 | Title | Category | HF Upvotes | Code | PDF |
 | :--- | :--- | :---: | :---: | :---: |
-| [Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://arxiv.org/abs/2612.41457) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.41457.pdf) |
-| [WorldShop: Training-Free Scene Editing for Interactive World Models](https://arxiv.org/abs/2612.41455) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.41455.pdf) |
-| [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454) | `Robotics & Agents` | — | [💻 Repo](https://github.com/iPPLab/WAM-vs-VLA) | [PDF](https://arxiv.org/pdf/2612.41454.pdf) |
-| [StreamFork: Ultra-Fast Parallel Streaming Video Reasoning](https://arxiv.org/abs/2612.41453) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.41453.pdf) |
-| [RGBX-SR: RGB-Guided Intrinsic Super-Resolution](https://arxiv.org/abs/2612.41449) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.41449.pdf) |
-| [Strongly Language-Centric Causal World Models](https://arxiv.org/abs/2612.41447) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.41447.pdf) |
-| [PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://arxiv.org/abs/2612.41443) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.41443.pdf) |
-| [Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?](https://arxiv.org/abs/2612.41441) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.41441.pdf) |
+| [Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation](https://arxiv.org/abs/2612.45392) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.45392.pdf) |
+| [Reelvolve: Recursively Self-Evolving Code-Video Agents](https://arxiv.org/abs/2612.45391) | `AI & Reasoning` | — | — | [PDF](https://arxiv.org/pdf/2612.45391.pdf) |
+| [Beyond Invariance: Learning Typed Multiview Representations](https://arxiv.org/abs/2612.45388) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.45388.pdf) |
+| [CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images](https://arxiv.org/abs/2612.45386) | `Computer Vision` | — | — | [PDF](https://arxiv.org/pdf/2612.45386.pdf) |
+| [LexA: Scaling Language Model Adaptation Beyond GPU Memory](https://arxiv.org/abs/2612.45385) | `LLMs & NLP` | — | [💻 Repo](https://github.com/woominsong/LexA) | [PDF](https://arxiv.org/pdf/2612.45385.pdf) |
+| [Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models](https://arxiv.org/abs/2612.45380) | `LLMs & NLP` | — | — | [PDF](https://arxiv.org/pdf/2612.45380.pdf) |
+| [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377) | `Robotics & Agents` | — | — | [PDF](https://arxiv.org/pdf/2612.45377.pdf) |
+| [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](https://arxiv.org/abs/2612.45376) | `Machine Learning` | — | — | [PDF](https://arxiv.org/pdf/2612.45376.pdf) |
 
 ## 🛠️ CLI Usage & Customization
 ```bash
@@ -61,4 +62,4 @@ python3 digest.py --topic "agent" --code-only
 ```
 
 ## 📅 Daily Archive
-[2026-12-28](./digests/2026-12-28.md) • [2026-12-27](./digests/2026-12-27.md) • [2026-12-26](./digests/2026-12-26.md) • [2026-12-25](./digests/2026-12-25.md) • [2026-12-24](./digests/2026-12-24.md) • [2026-12-23](./digests/2026-12-23.md) • [2026-12-22](./digests/2026-12-22.md) • [2026-12-21](./digests/2026-12-21.md) • [2026-12-20](./digests/2026-12-20.md) • [2026-12-19](./digests/2026-12-19.md) • [2026-12-18](./digests/2026-12-18.md) • [2026-12-17](./digests/2026-12-17.md) • [2026-12-16](./digests/2026-12-16.md) • [2026-12-15](./digests/2026-12-15.md)
+[2026-12-29](./digests/2026-12-29.md) • [2026-12-28](./digests/2026-12-28.md) • [2026-12-27](./digests/2026-12-27.md) • [2026-12-26](./digests/2026-12-26.md) • [2026-12-25](./digests/2026-12-25.md) • [2026-12-24](./digests/2026-12-24.md) • [2026-12-23](./digests/2026-12-23.md) • [2026-12-22](./digests/2026-12-22.md) • [2026-12-21](./digests/2026-12-21.md) • [2026-12-20](./digests/2026-12-20.md) • [2026-12-19](./digests/2026-12-19.md) • [2026-12-18](./digests/2026-12-18.md) • [2026-12-17](./digests/2026-12-17.md) • [2026-12-16](./digests/2026-12-16.md)
