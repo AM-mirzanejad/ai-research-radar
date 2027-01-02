@@ -1,9 +1,71 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "total": 48,
   "hf_count": 25,
-  "code_count": 1,
+  "code_count": 3,
   "papers": [
+    {
+      "id": "2612.39189",
+      "source": "Hugging Face Daily",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "authors": [
+        "Zihao Li",
+        "Sirui Chen",
+        "Xuying Ning",
+        "Tianxin Wei",
+        "Xiyuan Yang"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-23",
+      "upvotes": 51,
+      "keywords": [],
+      "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecos...",
+      "abs_url": "https://arxiv.org/abs/2612.39189",
+      "pdf_url": "https://arxiv.org/pdf/2612.39189.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.39189",
+      "code_url": null,
+      "bibtex": "@article{li2026_2612_39189,\n  title={MetaEnv: Learning to Build an Agent-Native World},\n  author={Zihao Li and Sirui Chen and Xuying Ning and Tianxin Wei and Xiyuan Yang},\n  journal={arXiv preprint arXiv:2612.39189},\n  year={2026},\n  url={https://arxiv.org/abs/2612.39189}\n}",
+      "matched_topics": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "2612.48539",
+      "source": "Hugging Face Daily",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "authors": [
+        "Yingbo Xiao",
+        "Zhenyu Li",
+        "Bin Hu",
+        "Liujia Ma",
+        "Zhengwentai Sun"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-30",
+      "upvotes": 43,
+      "keywords": [
+        "vision-language models (VLMs)",
+        "open-weight VLMs",
+        "coding agents",
+        "RGB-D observations",
+        "RGB-D views"
+      ],
+      "summary": "A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining scene elements, yielding better rendering and depth accuracy.",
+      "abs_url": "https://arxiv.org/abs/2612.48539",
+      "pdf_url": "https://arxiv.org/pdf/2612.48539.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.48539",
+      "code_url": null,
+      "bibtex": "@article{xiao2026_2612_48539,\n  title={ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction},\n  author={Yingbo Xiao and Zhenyu Li and Bin Hu and Liujia Ma and Zhengwentai Sun},\n  journal={arXiv preprint arXiv:2612.48539},\n  year={2026},\n  url={https://arxiv.org/abs/2612.48539}\n}",
+      "matched_topics": [
+        "Agent"
+      ]
+    },
     {
       "id": "2612.51192",
       "source": "Hugging Face Daily",
@@ -21,7 +83,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-31",
-      "upvotes": 24,
+      "upvotes": 41,
       "keywords": [
         "world-action models",
         "WAMs",
@@ -36,6 +98,66 @@
       "code_url": null,
       "bibtex": "@article{zhang2026_2612_51192,\n  title={DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models},\n  author={Junyu Zhang and Mingtong Zhang and Runpei Dong and Xialin He and Edison Zhu},\n  journal={arXiv preprint arXiv:2612.51192},\n  year={2026},\n  url={https://arxiv.org/abs/2612.51192}\n}",
       "matched_topics": []
+    },
+    {
+      "id": "2612.49973",
+      "source": "Hugging Face Daily",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "authors": [
+        "Cai Xu",
+        "Zheyuan Yang",
+        "Yilun Zhao"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-31",
+      "upvotes": 29,
+      "keywords": [],
+      "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and pre...",
+      "abs_url": "https://arxiv.org/abs/2612.49973",
+      "pdf_url": "https://arxiv.org/pdf/2612.49973.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.49973",
+      "code_url": null,
+      "bibtex": "@article{xu2026_2612_49973,\n  title={ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design},\n  author={Cai Xu and Zheyuan Yang and Yilun Zhao},\n  journal={arXiv preprint arXiv:2612.49973},\n  year={2026},\n  url={https://arxiv.org/abs/2612.49973}\n}",
+      "matched_topics": [
+        "LLM",
+        "Reasoning"
+      ]
+    },
+    {
+      "id": "2612.44359",
+      "source": "Hugging Face Daily",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "authors": [
+        "Xuanwang Zhang",
+        "Yuteng Han",
+        "Xinyu Liu",
+        "Junze Zhu",
+        "Kaiyuan Peng"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-29",
+      "upvotes": 26,
+      "keywords": [
+        "coding agents",
+        "large language models (LLMs)",
+        "frontier LLMs"
+      ],
+      "summary": "A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction.",
+      "abs_url": "https://arxiv.org/abs/2612.44359",
+      "pdf_url": "https://arxiv.org/pdf/2612.44359.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.44359",
+      "code_url": null,
+      "bibtex": "@article{zhang2026_2612_44359,\n  title={webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?},\n  author={Xuanwang Zhang and Yuteng Han and Xinyu Liu and Junze Zhu and Kaiyuan Peng},\n  journal={arXiv preprint arXiv:2612.44359},\n  year={2026},\n  url={https://arxiv.org/abs/2612.44359}\n}",
+      "matched_topics": [
+        "Agent",
+        "Benchmark"
+      ]
     },
     {
       "id": "2612.51119",
@@ -54,7 +176,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-31",
-      "upvotes": 19,
+      "upvotes": 22,
       "keywords": [
         "vision-language-action (VLA) policy",
         "post-training",
@@ -69,39 +191,6 @@
       "code_url": null,
       "bibtex": "@article{wo2026_2612_51119,\n  title={It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers},\n  author={Zengyi Wo and Yukang Cao and Shiyu Zhang and Zeyu Lou and Chengjing Yuan},\n  journal={arXiv preprint arXiv:2612.51119},\n  year={2026},\n  url={https://arxiv.org/abs/2612.51119}\n}",
       "matched_topics": []
-    },
-    {
-      "id": "2612.44359",
-      "source": "Hugging Face Daily",
-      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
-      "authors": [
-        "Xuanwang Zhang",
-        "Yuteng Han",
-        "Xinyu Liu",
-        "Junze Zhu",
-        "Kaiyuan Peng"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-29",
-      "upvotes": 18,
-      "keywords": [
-        "coding agents",
-        "large language models (LLMs)",
-        "frontier LLMs"
-      ],
-      "summary": "A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction.",
-      "abs_url": "https://arxiv.org/abs/2612.44359",
-      "pdf_url": "https://arxiv.org/pdf/2612.44359.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.44359",
-      "code_url": null,
-      "bibtex": "@article{zhang2026_2612_44359,\n  title={webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?},\n  author={Xuanwang Zhang and Yuteng Han and Xinyu Liu and Junze Zhu and Kaiyuan Peng},\n  journal={arXiv preprint arXiv:2612.44359},\n  year={2026},\n  url={https://arxiv.org/abs/2612.44359}\n}",
-      "matched_topics": [
-        "Agent",
-        "Benchmark"
-      ]
     },
     {
       "id": "2612.47935",
@@ -119,7 +208,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-30",
-      "upvotes": 11,
+      "upvotes": 13,
       "keywords": [],
       "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs st...",
       "abs_url": "https://arxiv.org/abs/2612.47935",
@@ -147,7 +236,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-30",
-      "upvotes": 8,
+      "upvotes": 9,
       "keywords": [
         "autoregressive video generators",
         "temporal continuity",
@@ -179,7 +268,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-30",
-      "upvotes": 6,
+      "upvotes": 9,
       "keywords": [
         "multimodal large language models",
         "omni-modality",
@@ -194,6 +283,39 @@
       "code_url": null,
       "bibtex": "@article{li2026_2612_48314,\n  title={Compiling Omni-Modality via Unified Programmatic Representation},\n  author={Yanlin Li and Hongzhan Lin and Meng Luo and Mong-Li Lee and Wynne Hsu},\n  journal={arXiv preprint arXiv:2612.48314},\n  year={2026},\n  url={https://arxiv.org/abs/2612.48314}\n}",
       "matched_topics": []
+    },
+    {
+      "id": "2612.47860",
+      "source": "Hugging Face Daily",
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "authors": [
+        "Yan Jiang",
+        "Yanran Tang",
+        "Ruihong Qiu",
+        "Zi Huang"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-30",
+      "upvotes": 5,
+      "keywords": [
+        "diffusion large language models (dLLMs)",
+        "block-based generation",
+        "fixed-size block decoding",
+        "adaptive block-size methods",
+        "block boundaries"
+      ],
+      "summary": "HiBlock learns to select block sizes through hierarchical policy optimization with Group Relative Policy Optimization, improving diffusion large language models’ cross-domain generalization.",
+      "abs_url": "https://arxiv.org/abs/2612.47860",
+      "pdf_url": "https://arxiv.org/pdf/2612.47860.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.47860",
+      "code_url": null,
+      "bibtex": "@article{jiang2026_2612_47860,\n  title={HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models},\n  author={Yan Jiang and Yanran Tang and Ruihong Qiu and Zi Huang},\n  journal={arXiv preprint arXiv:2612.47860},\n  year={2026},\n  url={https://arxiv.org/abs/2612.47860}\n}",
+      "matched_topics": [
+        "Diffusion"
+      ]
     },
     {
       "id": "2612.48191",
@@ -222,35 +344,6 @@
       "matched_topics": []
     },
     {
-      "id": "2612.41457",
-      "source": "Hugging Face Daily",
-      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-      "authors": [
-        "Shengqiong Wu",
-        "Michael Ying Yang",
-        "Long Chen",
-        "Angela Dai",
-        "Ranjay Krishna"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-24",
-      "upvotes": 4,
-      "keywords": [],
-      "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about obje...",
-      "abs_url": "https://arxiv.org/abs/2612.41457",
-      "pdf_url": "https://arxiv.org/pdf/2612.41457.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.41457",
-      "code_url": null,
-      "bibtex": "@article{wu2026_2612_41457,\n  title={Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions},\n  author={Shengqiong Wu and Michael Ying Yang and Long Chen and Angela Dai and Ranjay Krishna},\n  journal={arXiv preprint arXiv:2612.41457},\n  year={2026},\n  url={https://arxiv.org/abs/2612.41457}\n}",
-      "matched_topics": [
-        "Agent",
-        "Multimodal"
-      ]
-    },
-    {
       "id": "2612.43762",
       "source": "Hugging Face Daily",
       "title": "In Search of Lost Consistency in Dataset Distillation",
@@ -266,7 +359,7 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-24",
-      "upvotes": 3,
+      "upvotes": 4,
       "keywords": [
         "Dataset Distillation",
         "synthetic datasets",
@@ -283,13 +376,41 @@
       "matched_topics": []
     },
     {
-      "id": "2612.47860",
+      "id": "2612.47348",
       "source": "Hugging Face Daily",
-      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
       "authors": [
-        "Yan Jiang",
-        "Yanran Tang",
+        "Yuen Chen",
+        "Hari Sundaram",
+        "Han Zhao"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-29",
+      "upvotes": 3,
+      "keywords": [],
+      "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the ...",
+      "abs_url": "https://arxiv.org/abs/2612.47348",
+      "pdf_url": "https://arxiv.org/pdf/2612.47348.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.47348",
+      "code_url": null,
+      "bibtex": "@article{chen2026_2612_47348,\n  title={CausalMix: Benchmarking Hybrid Causal Discovery with Language Models},\n  author={Yuen Chen and Hari Sundaram and Han Zhao},\n  journal={arXiv preprint arXiv:2612.47348},\n  year={2026},\n  url={https://arxiv.org/abs/2612.47348}\n}",
+      "matched_topics": [
+        "LLM",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2609.37656",
+      "source": "Hugging Face Daily",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "authors": [
+        "Bowen Yuan",
+        "Danny Wang",
         "Ruihong Qiu",
+        "Zijian Wang",
         "Zi Huang"
       ],
       "categories": [
@@ -297,23 +418,69 @@
       ],
       "domain": "Trending HF",
       "published": "2026-12-30",
-      "upvotes": 2,
+      "upvotes": 3,
       "keywords": [
-        "diffusion large language models (dLLMs)",
-        "block-based generation",
-        "fixed-size block decoding",
-        "adaptive block-size methods",
-        "block boundaries"
+        "large vision-language models (LVLMs)",
+        "token attribution",
+        "faithful token attribution",
+        "image-text attribution",
+        "multimodal token-attribution"
       ],
-      "summary": "HiBlock learns to select block sizes through hierarchical policy optimization with Group Relative Policy Optimization, improving diffusion large language models’ cross-domain generalization.",
-      "abs_url": "https://arxiv.org/abs/2612.47860",
-      "pdf_url": "https://arxiv.org/pdf/2612.47860.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.47860",
+      "summary": "VTrace is a multimodal token-attribution framework that traces all forward reasoning paths and calibrates image-text attribution scores to more faithfully rank input tokens in large vision-language models.",
+      "abs_url": "https://arxiv.org/abs/2609.37656",
+      "pdf_url": "https://arxiv.org/pdf/2609.37656.pdf",
+      "hf_url": "https://huggingface.co/papers/2609.37656",
       "code_url": null,
-      "bibtex": "@article{jiang2026_2612_47860,\n  title={HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models},\n  author={Yan Jiang and Yanran Tang and Ruihong Qiu and Zi Huang},\n  journal={arXiv preprint arXiv:2612.47860},\n  year={2026},\n  url={https://arxiv.org/abs/2612.47860}\n}",
+      "bibtex": "@article{yuan2026_2609_37656,\n  title={Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning},\n  author={Bowen Yuan and Danny Wang and Ruihong Qiu and Zijian Wang and Zi Huang},\n  journal={arXiv preprint arXiv:2609.37656},\n  year={2026},\n  url={https://arxiv.org/abs/2609.37656}\n}",
       "matched_topics": [
-        "Diffusion"
+        "Reasoning",
+        "Multimodal"
       ]
+    },
+    {
+      "id": "2612.51060",
+      "source": "Hugging Face Daily",
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "authors": [
+        "Eyüpcan Çelik",
+        "Mehmet Kemal Güllü"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-31",
+      "upvotes": 2,
+      "keywords": [],
+      "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible...",
+      "abs_url": "https://arxiv.org/abs/2612.51060",
+      "pdf_url": "https://arxiv.org/pdf/2612.51060.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.51060",
+      "code_url": "https://github.com/Skyress1/ARM-FAT",
+      "bibtex": "@article{elik2026_2612_51060,\n  title={ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks},\n  author={Eyüpcan Çelik and Mehmet Kemal Güllü},\n  journal={arXiv preprint arXiv:2612.51060},\n  year={2026},\n  url={https://arxiv.org/abs/2612.51060}\n}",
+      "matched_topics": []
+    },
+    {
+      "id": "2612.49429",
+      "source": "Hugging Face Daily",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "authors": [
+        "Dejan Čugalj"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-30",
+      "upvotes": 2,
+      "keywords": [],
+      "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the...",
+      "abs_url": "https://arxiv.org/abs/2612.49429",
+      "pdf_url": "https://arxiv.org/pdf/2612.49429.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.49429",
+      "code_url": null,
+      "bibtex": "@article{ugalj2026_2612_49429,\n  title={Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter},\n  author={Dejan Čugalj},\n  journal={arXiv preprint arXiv:2612.49429},\n  year={2026},\n  url={https://arxiv.org/abs/2612.49429}\n}",
+      "matched_topics": []
     },
     {
       "id": "2612.50249",
@@ -347,118 +514,112 @@
       ]
     },
     {
-      "id": "2612.47348",
+      "id": "2612.36489",
       "source": "Hugging Face Daily",
-      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
       "authors": [
-        "Yuen Chen",
-        "Hari Sundaram",
-        "Han Zhao"
+        "Jie Zhang"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
-      "published": "2026-12-29",
-      "upvotes": 2,
+      "published": "2026-12-22",
+      "upvotes": 1,
       "keywords": [],
-      "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the ...",
-      "abs_url": "https://arxiv.org/abs/2612.47348",
-      "pdf_url": "https://arxiv.org/pdf/2612.47348.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.47348",
+      "summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies under physical shifts. We show that fragile successes are wides...",
+      "abs_url": "https://arxiv.org/abs/2612.36489",
+      "pdf_url": "https://arxiv.org/pdf/2612.36489.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.36489",
       "code_url": null,
-      "bibtex": "@article{chen2026_2612_47348,\n  title={CausalMix: Benchmarking Hybrid Causal Discovery with Language Models},\n  author={Yuen Chen and Hari Sundaram and Han Zhao},\n  journal={arXiv preprint arXiv:2612.47348},\n  year={2026},\n  url={https://arxiv.org/abs/2612.47348}\n}",
+      "bibtex": "@article{zhang2026_2612_36489,\n  title={Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations},\n  author={Jie Zhang},\n  journal={arXiv preprint arXiv:2612.36489},\n  year={2026},\n  url={https://arxiv.org/abs/2612.36489}\n}",
       "matched_topics": [
-        "LLM",
-        "Benchmark"
+        "RAG"
       ]
     },
     {
-      "id": "2609.37656",
+      "id": "2612.49288",
       "source": "Hugging Face Daily",
-      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
       "authors": [
-        "Bowen Yuan",
-        "Danny Wang",
-        "Ruihong Qiu",
-        "Zijian Wang",
-        "Zi Huang"
+        "Chong Zeng",
+        "Xuanda Yang",
+        "Lvmin Zhang",
+        "Miloš Hašan",
+        "Maneesh Agrawala"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
       "published": "2026-12-30",
-      "upvotes": 2,
-      "keywords": [
-        "large vision-language models (LVLMs)",
-        "token attribution",
-        "faithful token attribution",
-        "image-text attribution",
-        "multimodal token-attribution"
-      ],
-      "summary": "VTrace is a multimodal token-attribution framework that traces all forward reasoning paths and calibrates image-text attribution scores to more faithfully rank input tokens in large vision-language models.",
-      "abs_url": "https://arxiv.org/abs/2609.37656",
-      "pdf_url": "https://arxiv.org/pdf/2609.37656.pdf",
-      "hf_url": "https://huggingface.co/papers/2609.37656",
-      "code_url": null,
-      "bibtex": "@article{yuan2026_2609_37656,\n  title={Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning},\n  author={Bowen Yuan and Danny Wang and Ruihong Qiu and Zijian Wang and Zi Huang},\n  journal={arXiv preprint arXiv:2609.37656},\n  year={2026},\n  url={https://arxiv.org/abs/2609.37656}\n}",
-      "matched_topics": [
-        "Reasoning",
-        "Multimodal"
-      ]
-    },
-    {
-      "id": "2612.46643",
-      "source": "Hugging Face Daily",
-      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
-      "authors": [
-        "Zhengyuan Lin",
-        "Xiaojie Xu",
-        "Zhen Li",
-        "Yufei Zheng",
-        "Runyi Li"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-29",
-      "upvotes": 2,
+      "upvotes": 1,
       "keywords": [],
-      "summary": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and t...",
-      "abs_url": "https://arxiv.org/abs/2612.46643",
-      "pdf_url": "https://arxiv.org/pdf/2612.46643.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.46643",
+      "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generates executable procedu...",
+      "abs_url": "https://arxiv.org/abs/2612.49288",
+      "pdf_url": "https://arxiv.org/pdf/2612.49288.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.49288",
       "code_url": null,
-      "bibtex": "@article{lin2026_2612_46643,\n  title={VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds},\n  author={Zhengyuan Lin and Xiaojie Xu and Zhen Li and Yufei Zheng and Runyi Li},\n  journal={arXiv preprint arXiv:2612.46643},\n  year={2026},\n  url={https://arxiv.org/abs/2612.46643}\n}",
+      "bibtex": "@article{zeng2026_2612_49288,\n  title={MatDuet: Agentic Procedural Material Extraction from Generative Video Models},\n  author={Chong Zeng and Xuanda Yang and Lvmin Zhang and Miloš Hašan and Maneesh Agrawala},\n  journal={arXiv preprint arXiv:2612.49288},\n  year={2026},\n  url={https://arxiv.org/abs/2612.49288}\n}",
       "matched_topics": [
         "Agent"
       ]
     },
     {
-      "id": "2612.49053",
+      "id": "2612.41929",
       "source": "Hugging Face Daily",
-      "title": "Image Generation Is Not Pixel Reconstruction",
+      "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
       "authors": [
-        "Kam Woh Ng",
-        "Zhong Ken Hew",
-        "Chee Seng Chan"
+        "Xu Wang",
+        "Haojie Chen",
+        "Lingzhuo Liu",
+        "Qiudan Zhang",
+        "Yun Zhang"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-25",
+      "upvotes": 1,
+      "keywords": [],
+      "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D structure shared by fea...",
+      "abs_url": "https://arxiv.org/abs/2612.41929",
+      "pdf_url": "https://arxiv.org/pdf/2612.41929.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.41929",
+      "code_url": null,
+      "bibtex": "@article{wang2026_2612_41929,\n  title={ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting},\n  author={Xu Wang and Haojie Chen and Lingzhuo Liu and Qiudan Zhang and Yun Zhang},\n  journal={arXiv preprint arXiv:2612.41929},\n  year={2026},\n  url={https://arxiv.org/abs/2612.41929}\n}",
+      "matched_topics": [
+        "RAG"
+      ]
+    },
+    {
+      "id": "2612.48018",
+      "source": "Hugging Face Daily",
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "authors": [
+        "Arya Fayyazi",
+        "Saeid Shokoufa",
+        "Seyedarmin Azizi",
+        "Erfan Baghaei Portaghloo",
+        "Mehdi Kamal"
       ],
       "categories": [
         "Trending HF"
       ],
       "domain": "Trending HF",
       "published": "2026-12-30",
-      "upvotes": 2,
+      "upvotes": 1,
       "keywords": [],
-      "summary": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a generative prior to oper...",
-      "abs_url": "https://arxiv.org/abs/2612.49053",
-      "pdf_url": "https://arxiv.org/pdf/2612.49053.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.49053",
-      "code_url": null,
-      "bibtex": "@article{ng2026_2612_49053,\n  title={Image Generation Is Not Pixel Reconstruction},\n  author={Kam Woh Ng and Zhong Ken Hew and Chee Seng Chan},\n  journal={arXiv preprint arXiv:2612.49053},\n  year={2026},\n  url={https://arxiv.org/abs/2612.49053}\n}",
-      "matched_topics": []
+      "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this ...",
+      "abs_url": "https://arxiv.org/abs/2612.48018",
+      "pdf_url": "https://arxiv.org/pdf/2612.48018.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.48018",
+      "code_url": "https://github.com/AryaFayyazi/RII",
+      "bibtex": "@article{fayyazi2026_2612_48018,\n  title={Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs},\n  author={Arya Fayyazi and Saeid Shokoufa and Seyedarmin Azizi and Erfan Baghaei Portaghloo and Mehdi Kamal},\n  journal={arXiv preprint arXiv:2612.48018},\n  year={2026},\n  url={https://arxiv.org/abs/2612.48018}\n}",
+      "matched_topics": [
+        "LLM"
+      ]
     },
     {
       "id": "2612.49350",
@@ -484,60 +645,6 @@
       "code_url": "https://github.com/Yiming-M/PAVE",
       "bibtex": "@article{ma2026_2612_49350,\n  title={PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning},\n  author={Yiming Ma and Vicky Goh and Sebastien Ourselin and Michela Antonelli},\n  journal={arXiv preprint arXiv:2612.49350},\n  year={2026},\n  url={https://arxiv.org/abs/2612.49350}\n}",
       "matched_topics": []
-    },
-    {
-      "id": "2612.49429",
-      "source": "Hugging Face Daily",
-      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
-      "authors": [
-        "Dejan Čugalj"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-30",
-      "upvotes": 1,
-      "keywords": [],
-      "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the...",
-      "abs_url": "https://arxiv.org/abs/2612.49429",
-      "pdf_url": "https://arxiv.org/pdf/2612.49429.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.49429",
-      "code_url": null,
-      "bibtex": "@article{ugalj2026_2612_49429,\n  title={Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter},\n  author={Dejan Čugalj},\n  journal={arXiv preprint arXiv:2612.49429},\n  year={2026},\n  url={https://arxiv.org/abs/2612.49429}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.35352",
-      "source": "Hugging Face Daily",
-      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
-      "authors": [
-        "Yuyang Liu",
-        "Xueguang Lyu",
-        "Yang Gao"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-21",
-      "upvotes": 1,
-      "keywords": [
-        "visual instruction following",
-        "RoboVIF",
-        "robotic manipulation tasks",
-        "robot policies",
-        "visual demonstrations"
-      ],
-      "summary": "RoboVIF is a benchmark for visual instruction following in robotic manipulation that evaluates whether policies follow visual demonstrations across diverse and unseen environments and tasks.",
-      "abs_url": "https://arxiv.org/abs/2612.35352",
-      "pdf_url": "https://arxiv.org/pdf/2612.35352.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.35352",
-      "code_url": null,
-      "bibtex": "@article{liu2026_2612_35352,\n  title={RoboVIF: Do Robots Follow What They Are Shown?},\n  author={Yuyang Liu and Xueguang Lyu and Yang Gao},\n  journal={arXiv preprint arXiv:2612.35352},\n  year={2026},\n  url={https://arxiv.org/abs/2612.35352}\n}",
-      "matched_topics": [
-        "Benchmark"
-      ]
     },
     {
       "id": "2612.45789",
@@ -611,116 +718,6 @@
       "hf_url": "https://huggingface.co/papers/2612.33914",
       "code_url": null,
       "bibtex": "@article{goswami2026_2612_33914,\n  title={A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration},\n  author={Rohit Goswami},\n  journal={arXiv preprint arXiv:2612.33914},\n  year={2026},\n  url={https://arxiv.org/abs/2612.33914}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.47693",
-      "source": "Hugging Face Daily",
-      "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
-      "authors": [
-        "Daniel Sungho Jung",
-        "Kyoung Mu Lee"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-30",
-      "upvotes": 0,
-      "keywords": [
-        "2D hand pose estimation",
-        "compact networks",
-        "circular correlation",
-        "appearance filter",
-        "joint locations"
-      ],
-      "summary": "ByteHand estimates 2D hand joint locations from small RGB images while fitting code and weights within a shared byte budget, using rotation- and reflection-reused filters and local bone-coordinate refinement.",
-      "abs_url": "https://arxiv.org/abs/2612.47693",
-      "pdf_url": "https://arxiv.org/pdf/2612.47693.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.47693",
-      "code_url": null,
-      "bibtex": "@article{jung2026_2612_47693,\n  title={ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?},\n  author={Daniel Sungho Jung and Kyoung Mu Lee},\n  journal={arXiv preprint arXiv:2612.47693},\n  year={2026},\n  url={https://arxiv.org/abs/2612.47693}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.49042",
-      "source": "Hugging Face Daily",
-      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "authors": [
-        "Zihan Chen",
-        "Di Zhu",
-        "Zixuan Li",
-        "Lei Nico Zheng"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-30",
-      "upvotes": 0,
-      "keywords": [
-        "large language models",
-        "AI agents",
-        "LLM-based user simulators",
-        "assistant bias",
-        "first-option rule"
-      ],
-      "summary": "Large language model agents that ask multiple-choice clarifying questions often get their first option, but simulated users rarely leave the menu, so evaluations should report first-option and fixed-rate baselines.",
-      "abs_url": "https://arxiv.org/abs/2612.49042",
-      "pdf_url": "https://arxiv.org/pdf/2612.49042.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.49042",
-      "code_url": null,
-      "bibtex": "@article{chen2026_2612_49042,\n  title={Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions},\n  author={Zihan Chen and Di Zhu and Zixuan Li and Lei Nico Zheng},\n  journal={arXiv preprint arXiv:2612.49042},\n  year={2026},\n  url={https://arxiv.org/abs/2612.49042}\n}",
-      "matched_topics": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "2612.29415",
-      "source": "Hugging Face Daily",
-      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-      "authors": [
-        "Jungwon Choi",
-        "Saehoon Kim",
-        "Byungseok Roh",
-        "Juho Lee"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-17",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5...",
-      "abs_url": "https://arxiv.org/abs/2612.29415",
-      "pdf_url": "https://arxiv.org/pdf/2612.29415.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.29415",
-      "code_url": null,
-      "bibtex": "@article{choi2026_2612_29415,\n  title={DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models},\n  author={Jungwon Choi and Saehoon Kim and Byungseok Roh and Juho Lee},\n  journal={arXiv preprint arXiv:2612.29415},\n  year={2026},\n  url={https://arxiv.org/abs/2612.29415}\n}",
-      "matched_topics": []
-    },
-    {
-      "id": "2612.44631",
-      "source": "Hugging Face Daily",
-      "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
-      "authors": [
-        "Alexandre Dulaunoy",
-        "Cédric Bonhomme"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-28",
-      "upvotes": 0,
-      "keywords": [],
-      "summary": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had. The MISP standard lets analysts record these as s...",
-      "abs_url": "https://arxiv.org/abs/2612.44631",
-      "pdf_url": "https://arxiv.org/pdf/2612.44631.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.44631",
-      "code_url": null,
-      "bibtex": "@article{dulaunoy2026_2612_44631,\n  title={Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP},\n  author={Alexandre Dulaunoy and Cédric Bonhomme},\n  journal={arXiv preprint arXiv:2612.44631},\n  year={2026},\n  url={https://arxiv.org/abs/2612.44631}\n}",
       "matched_topics": []
     },
     {

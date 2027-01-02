@@ -145,5 +145,12 @@
     "code_count": 1,
     "markdown": "digests/2027-01-01.md",
     "bibtex": "digests/2027-01-01.bib"
+  },
+  "2027-01-02": {
+    "count": 48,
+    "hf_count": 25,
+    "code_count": 3,
+    "markdown": "digests/2027-01-02.md",
+    "bibtex": "digests/2027-01-02.bib"
   }
 }
